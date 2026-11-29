@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-11-28 05:40:56
-# Total Domains: 7,481
+# Last Updated: 2026-11-29 04:48:31
+# Total Domains: 7,485
 # ==========================================
 127.0.0.1 localhost
 ::1 localhost
@@ -44,6 +44,7 @@
 0.0.0.0 7bpeople.com
 0.0.0.0 7cnq.net
 0.0.0.0 82o9v830.com
+0.0.0.0 914trk.com
 0.0.0.0 a-ads.com
 0.0.0.0 a-ring-fallback.msedge.net
 0.0.0.0 a-ring.msedge.net
@@ -4204,6 +4205,7 @@
 0.0.0.0 ludicrousarch.com
 0.0.0.0 lv-ad-lgsmartad-com.aws-prd.net
 0.0.0.0 lv-info-lgsmartad-com.aws-prd.net
+0.0.0.0 lv-rdx2-lgtvsdp-com.aws-prd.net
 0.0.0.0 lxcdn.dl.files.xiaomi.net
 0.0.0.0 ly-ad-lgsmartad-com.aws-prd.net
 0.0.0.0 ly-info-lgsmartad-com.aws-prd.net
@@ -6129,6 +6131,7 @@
 0.0.0.0 sec-cdn.static.xiaomi.net
 0.0.0.0 sec.resource.xiaomi.net
 0.0.0.0 secre.jp
+0.0.0.0 secretnot.com
 0.0.0.0 secretspiders.com
 0.0.0.0 secure.report.iss.xiaomi.com
 0.0.0.0 secure.webconnect.net
@@ -6997,6 +7000,7 @@
 0.0.0.0 ua-info-lgsmartad-com.aws-prd.net
 0.0.0.0 ua-rdx2-lgtvsdp-com.aws-prd.net
 0.0.0.0 ua.tv.global.mi.com
+0.0.0.0 uads.cc
 0.0.0.0 uarating.com
 0.0.0.0 uba.huaweicloud.com
 0.0.0.0 ubacollect-drcn.cloud.dbankcloud.cn

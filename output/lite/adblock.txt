@@ -1,6 +1,6 @@
 ! Title: RifqyShield Lite
-! Last Updated: 2026-11-28 05:40:56
-! Total Domains: 7,481
+! Last Updated: 2026-11-29 04:48:31
+! Total Domains: 7,485
 ! ==========================================
 ||0001-metrics1-data-hicloud-com.geac.dbankedge.cn^
 ||0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn^
@@ -42,6 +42,7 @@
 ||7bpeople.com^
 ||7cnq.net^
 ||82o9v830.com^
+||914trk.com^
 ||a-ads.com^
 ||a-ring-fallback.msedge.net^
 ||a-ring.msedge.net^
@@ -4202,6 +4203,7 @@
 ||ludicrousarch.com^
 ||lv-ad-lgsmartad-com.aws-prd.net^
 ||lv-info-lgsmartad-com.aws-prd.net^
+||lv-rdx2-lgtvsdp-com.aws-prd.net^
 ||lxcdn.dl.files.xiaomi.net^
 ||ly-ad-lgsmartad-com.aws-prd.net^
 ||ly-info-lgsmartad-com.aws-prd.net^
@@ -6127,6 +6129,7 @@
 ||sec-cdn.static.xiaomi.net^
 ||sec.resource.xiaomi.net^
 ||secre.jp^
+||secretnot.com^
 ||secretspiders.com^
 ||secure.report.iss.xiaomi.com^
 ||secure.webconnect.net^
@@ -6995,6 +6998,7 @@
 ||ua-info-lgsmartad-com.aws-prd.net^
 ||ua-rdx2-lgtvsdp-com.aws-prd.net^
 ||ua.tv.global.mi.com^
+||uads.cc^
 ||uarating.com^
 ||uba.huaweicloud.com^
 ||ubacollect-drcn.cloud.dbankcloud.cn^

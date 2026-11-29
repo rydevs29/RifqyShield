@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-11-28 05:40:56
-# Total Domains: 7,481
+# Last Updated: 2026-11-29 04:48:31
+# Total Domains: 7,485
 # ==========================================
 /ip dns static
 add name="0001-metrics1-data-hicloud-com.geac.dbankedge.cn" address=0.0.0.0
@@ -43,6 +43,7 @@ add name="77tracking.com" address=0.0.0.0
 add name="7bpeople.com" address=0.0.0.0
 add name="7cnq.net" address=0.0.0.0
 add name="82o9v830.com" address=0.0.0.0
+add name="914trk.com" address=0.0.0.0
 add name="a-ads.com" address=0.0.0.0
 add name="a-ring-fallback.msedge.net" address=0.0.0.0
 add name="a-ring.msedge.net" address=0.0.0.0
@@ -4203,6 +4204,7 @@ add name="luckyorange.com" address=0.0.0.0
 add name="ludicrousarch.com" address=0.0.0.0
 add name="lv-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="lv-info-lgsmartad-com.aws-prd.net" address=0.0.0.0
+add name="lv-rdx2-lgtvsdp-com.aws-prd.net" address=0.0.0.0
 add name="lxcdn.dl.files.xiaomi.net" address=0.0.0.0
 add name="ly-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="ly-info-lgsmartad-com.aws-prd.net" address=0.0.0.0
@@ -6128,6 +6130,7 @@ add name="sec-cdn.static.intl.xiaomi.net" address=0.0.0.0
 add name="sec-cdn.static.xiaomi.net" address=0.0.0.0
 add name="sec.resource.xiaomi.net" address=0.0.0.0
 add name="secre.jp" address=0.0.0.0
+add name="secretnot.com" address=0.0.0.0
 add name="secretspiders.com" address=0.0.0.0
 add name="secure.report.iss.xiaomi.com" address=0.0.0.0
 add name="secure.webconnect.net" address=0.0.0.0
@@ -6996,6 +6999,7 @@ add name="ua-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="ua-info-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="ua-rdx2-lgtvsdp-com.aws-prd.net" address=0.0.0.0
 add name="ua.tv.global.mi.com" address=0.0.0.0
+add name="uads.cc" address=0.0.0.0
 add name="uarating.com" address=0.0.0.0
 add name="uba.huaweicloud.com" address=0.0.0.0
 add name="ubacollect-drcn.cloud.dbankcloud.cn" address=0.0.0.0

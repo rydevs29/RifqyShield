@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-11-28 05:40:56
-# Total Domains: 7,481
+# Last Updated: 2026-11-29 04:48:31
+# Total Domains: 7,485
 # ==========================================
 payload:
   - DOMAIN-SUFFIX,0001-metrics1-data-hicloud-com.geac.dbankedge.cn
@@ -43,6 +43,7 @@ payload:
   - DOMAIN-SUFFIX,7bpeople.com
   - DOMAIN-SUFFIX,7cnq.net
   - DOMAIN-SUFFIX,82o9v830.com
+  - DOMAIN-SUFFIX,914trk.com
   - DOMAIN-SUFFIX,a-ads.com
   - DOMAIN-SUFFIX,a-ring-fallback.msedge.net
   - DOMAIN-SUFFIX,a-ring.msedge.net
@@ -4203,6 +4204,7 @@ payload:
   - DOMAIN-SUFFIX,ludicrousarch.com
   - DOMAIN-SUFFIX,lv-ad-lgsmartad-com.aws-prd.net
   - DOMAIN-SUFFIX,lv-info-lgsmartad-com.aws-prd.net
+  - DOMAIN-SUFFIX,lv-rdx2-lgtvsdp-com.aws-prd.net
   - DOMAIN-SUFFIX,lxcdn.dl.files.xiaomi.net
   - DOMAIN-SUFFIX,ly-ad-lgsmartad-com.aws-prd.net
   - DOMAIN-SUFFIX,ly-info-lgsmartad-com.aws-prd.net
@@ -6128,6 +6130,7 @@ payload:
   - DOMAIN-SUFFIX,sec-cdn.static.xiaomi.net
   - DOMAIN-SUFFIX,sec.resource.xiaomi.net
   - DOMAIN-SUFFIX,secre.jp
+  - DOMAIN-SUFFIX,secretnot.com
   - DOMAIN-SUFFIX,secretspiders.com
   - DOMAIN-SUFFIX,secure.report.iss.xiaomi.com
   - DOMAIN-SUFFIX,secure.webconnect.net
@@ -6996,6 +6999,7 @@ payload:
   - DOMAIN-SUFFIX,ua-info-lgsmartad-com.aws-prd.net
   - DOMAIN-SUFFIX,ua-rdx2-lgtvsdp-com.aws-prd.net
   - DOMAIN-SUFFIX,ua.tv.global.mi.com
+  - DOMAIN-SUFFIX,uads.cc
   - DOMAIN-SUFFIX,uarating.com
   - DOMAIN-SUFFIX,uba.huaweicloud.com
   - DOMAIN-SUFFIX,ubacollect-drcn.cloud.dbankcloud.cn
