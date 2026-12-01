@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-11-30 05:23:40
-# Total Domains: 7,486
+# Last Updated: 2026-12-01 13:18:16
+# Total Domains: 7,491
 # ==========================================
 /ip dns static
 add name="0001-metrics1-data-hicloud-com.geac.dbankedge.cn" address=0.0.0.0
@@ -4329,6 +4329,7 @@ add name="mcs16-normal-no1a.tiktokw.eu.edgesuite.net" address=0.0.0.0
 add name="mcs16-normal-us-ttp.capcutapi.us" address=0.0.0.0
 add name="mcs16-normal-useastred.tiktokw.eu" address=0.0.0.0
 add name="mcs16-normal-useastred.tiktokw.eu.edgesuite.net" address=0.0.0.0
+add name="mcs16-normal-useastred.tiktokw.eu.homeonair.net" address=0.0.0.0
 add name="mcs16-normal-ycru.tiktok.com" address=0.0.0.0
 add name="md-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="md-info-lgsmartad-com.aws-prd.net" address=0.0.0.0
@@ -4667,6 +4668,7 @@ add name="mon16-normal-useast5.tiktokv.us" address=0.0.0.0
 add name="mon16-normal-useast8.tiktokv.us" address=0.0.0.0
 add name="mon16-normal-useast8.us.tiktokv.com" address=0.0.0.0
 add name="mon16-normal-useastred.tiktokv.eu" address=0.0.0.0
+add name="mon16-normal-useastred.tiktokv.eu.homeonair.net" address=0.0.0.0
 add name="mon16-normal-zr-alisg.tiktokv.com" address=0.0.0.0
 add name="mon16-normal-zr-useast1a.tiktokv.com" address=0.0.0.0
 add name="mon16-normal-zr.tiktokv.com" address=0.0.0.0
@@ -7228,6 +7230,9 @@ add name="visitbox.de" address=0.0.0.0
 add name="visual-pagerank.fr" address=0.0.0.0
 add name="visualrevenue.com" address=0.0.0.0
 add name="vivads.net" address=0.0.0.0
+add name="vmweb-sg.byteoversea.com" address=0.0.0.0
+add name="vmweb-sg.byteoversea.com.edgekey.net" address=0.0.0.0
+add name="vmweb-va.byteoversea.com" address=0.0.0.0
 add name="vn-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="vn-info-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="vn-miuilog.sms.intl.xiaomi.com" address=0.0.0.0

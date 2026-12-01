@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-11-30 05:23:40
-# Total Domains: 7,486
+# Last Updated: 2026-12-01 13:18:16
+# Total Domains: 7,491
 # ==========================================
 0001-metrics1-data-hicloud-com.geac.dbankedge.cn CNAME .
 0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn CNAME .
@@ -4328,6 +4328,7 @@ mcs16-normal-no1a.tiktokw.eu.edgesuite.net CNAME .
 mcs16-normal-us-ttp.capcutapi.us CNAME .
 mcs16-normal-useastred.tiktokw.eu CNAME .
 mcs16-normal-useastred.tiktokw.eu.edgesuite.net CNAME .
+mcs16-normal-useastred.tiktokw.eu.homeonair.net CNAME .
 mcs16-normal-ycru.tiktok.com CNAME .
 md-ad-lgsmartad-com.aws-prd.net CNAME .
 md-info-lgsmartad-com.aws-prd.net CNAME .
@@ -4666,6 +4667,7 @@ mon16-normal-useast5.tiktokv.us CNAME .
 mon16-normal-useast8.tiktokv.us CNAME .
 mon16-normal-useast8.us.tiktokv.com CNAME .
 mon16-normal-useastred.tiktokv.eu CNAME .
+mon16-normal-useastred.tiktokv.eu.homeonair.net CNAME .
 mon16-normal-zr-alisg.tiktokv.com CNAME .
 mon16-normal-zr-useast1a.tiktokv.com CNAME .
 mon16-normal-zr.tiktokv.com CNAME .
@@ -7227,6 +7229,9 @@ visitbox.de CNAME .
 visual-pagerank.fr CNAME .
 visualrevenue.com CNAME .
 vivads.net CNAME .
+vmweb-sg.byteoversea.com CNAME .
+vmweb-sg.byteoversea.com.edgekey.net CNAME .
+vmweb-va.byteoversea.com CNAME .
 vn-ad-lgsmartad-com.aws-prd.net CNAME .
 vn-info-lgsmartad-com.aws-prd.net CNAME .
 vn-miuilog.sms.intl.xiaomi.com CNAME .
