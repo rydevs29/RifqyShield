@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-01 13:18:16
-# Total Domains: 7,491
+# Last Updated: 2026-12-02 19:24:10
+# Total Domains: 7,498
 # ==========================================
 0001-metrics1-data-hicloud-com.geac.dbankedge.cn CNAME .
 0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn CNAME .
@@ -1136,7 +1136,9 @@ ag-rdx2-lgtvsdp-com.aws-prd.net CNAME .
 agencysignals.com CNAME .
 agkn.com CNAME .
 agps-location-livenet.trafficmanager.net CNAME .
+agt.p.360.cn CNAME .
 ah-ha.com CNAME .
+ahacdn.me CNAME .
 ahalogy.com CNAME .
 aheadday.com CNAME .
 ai-rdx2-lgtvsdp-com.aws-prd.net CNAME .
@@ -3221,6 +3223,7 @@ gr-info-lgsmartad-com.aws-prd.net CNAME .
 gr-rdx2-lgtvsdp-com.aws-prd.net CNAME .
 gr.tv.global.mi.com CNAME .
 graffiti-tags.apple.com CNAME .
+grammarbaby.com CNAME .
 grandfatherguitar.com CNAME .
 granlite.com CNAME .
 grapeshot.co.uk CNAME .
@@ -5185,6 +5188,7 @@ ota.cdn.pandora.xiaomi.com CNAME .
 ota.foreign.coloros.com CNAME .
 ota.ptqy.gitv.tv CNAME .
 otheve.beacon.qq.com CNAME .
+otidapi.com CNAME .
 ottl7-l2.pandora.xiaomi.com CNAME .
 otto-images.developershed.com CNAME .
 ourdreamstaticpages.pages.dev CNAME .
@@ -5239,6 +5243,7 @@ pageranktop.com CNAME .
 painstakingpickle.com CNAME .
 paleleaf.com CNAME .
 pandora.mi.com CNAME .
+pangle.io CNAME .
 pangolin.snssdk.com CNAME .
 panickypancake.com CNAME .
 panoramicplane.com CNAME .
@@ -6165,6 +6170,7 @@ servedbyadbutler.com CNAME .
 servedbyopenx.com CNAME .
 servethis.com CNAME .
 services.hearstmags.com CNAME .
+session-replay.browser-intake-datadoghq.com CNAME .
 session.bugsnag.kindle.amazon.dev CNAME .
 sessioncam.com CNAME .
 sexcounter.com CNAME .
@@ -7070,6 +7076,7 @@ unbecominglamp.com CNAME .
 understoodocean.com CNAME .
 undertone.com CNAME .
 unidentifiedanalytics.web.app CNAME .
+unifybots.com CNAME .
 unloadyourself.com CNAME .
 unruly.co CNAME .
 unrulymedia.com CNAME .

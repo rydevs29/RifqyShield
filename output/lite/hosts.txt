@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-01 13:18:16
-# Total Domains: 7,491
+# Last Updated: 2026-12-02 19:24:10
+# Total Domains: 7,498
 # ==========================================
 127.0.0.1 localhost
 ::1 localhost
@@ -1138,7 +1138,9 @@
 0.0.0.0 agencysignals.com
 0.0.0.0 agkn.com
 0.0.0.0 agps-location-livenet.trafficmanager.net
+0.0.0.0 agt.p.360.cn
 0.0.0.0 ah-ha.com
+0.0.0.0 ahacdn.me
 0.0.0.0 ahalogy.com
 0.0.0.0 aheadday.com
 0.0.0.0 ai-rdx2-lgtvsdp-com.aws-prd.net
@@ -3223,6 +3225,7 @@
 0.0.0.0 gr-rdx2-lgtvsdp-com.aws-prd.net
 0.0.0.0 gr.tv.global.mi.com
 0.0.0.0 graffiti-tags.apple.com
+0.0.0.0 grammarbaby.com
 0.0.0.0 grandfatherguitar.com
 0.0.0.0 granlite.com
 0.0.0.0 grapeshot.co.uk
@@ -5187,6 +5190,7 @@
 0.0.0.0 ota.foreign.coloros.com
 0.0.0.0 ota.ptqy.gitv.tv
 0.0.0.0 otheve.beacon.qq.com
+0.0.0.0 otidapi.com
 0.0.0.0 ottl7-l2.pandora.xiaomi.com
 0.0.0.0 otto-images.developershed.com
 0.0.0.0 ourdreamstaticpages.pages.dev
@@ -5241,6 +5245,7 @@
 0.0.0.0 painstakingpickle.com
 0.0.0.0 paleleaf.com
 0.0.0.0 pandora.mi.com
+0.0.0.0 pangle.io
 0.0.0.0 pangolin.snssdk.com
 0.0.0.0 panickypancake.com
 0.0.0.0 panoramicplane.com
@@ -6167,6 +6172,7 @@
 0.0.0.0 servedbyopenx.com
 0.0.0.0 servethis.com
 0.0.0.0 services.hearstmags.com
+0.0.0.0 session-replay.browser-intake-datadoghq.com
 0.0.0.0 session.bugsnag.kindle.amazon.dev
 0.0.0.0 sessioncam.com
 0.0.0.0 sexcounter.com
@@ -7072,6 +7078,7 @@
 0.0.0.0 understoodocean.com
 0.0.0.0 undertone.com
 0.0.0.0 unidentifiedanalytics.web.app
+0.0.0.0 unifybots.com
 0.0.0.0 unloadyourself.com
 0.0.0.0 unruly.co
 0.0.0.0 unrulymedia.com

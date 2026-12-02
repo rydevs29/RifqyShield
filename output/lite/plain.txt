@@ -1132,7 +1132,9 @@ ag-rdx2-lgtvsdp-com.aws-prd.net
 agencysignals.com
 agkn.com
 agps-location-livenet.trafficmanager.net
+agt.p.360.cn
 ah-ha.com
+ahacdn.me
 ahalogy.com
 aheadday.com
 ai-rdx2-lgtvsdp-com.aws-prd.net
@@ -3217,6 +3219,7 @@ gr-info-lgsmartad-com.aws-prd.net
 gr-rdx2-lgtvsdp-com.aws-prd.net
 gr.tv.global.mi.com
 graffiti-tags.apple.com
+grammarbaby.com
 grandfatherguitar.com
 granlite.com
 grapeshot.co.uk
@@ -5181,6 +5184,7 @@ ota.cdn.pandora.xiaomi.com
 ota.foreign.coloros.com
 ota.ptqy.gitv.tv
 otheve.beacon.qq.com
+otidapi.com
 ottl7-l2.pandora.xiaomi.com
 otto-images.developershed.com
 ourdreamstaticpages.pages.dev
@@ -5235,6 +5239,7 @@ pageranktop.com
 painstakingpickle.com
 paleleaf.com
 pandora.mi.com
+pangle.io
 pangolin.snssdk.com
 panickypancake.com
 panoramicplane.com
@@ -6161,6 +6166,7 @@ servedbyadbutler.com
 servedbyopenx.com
 servethis.com
 services.hearstmags.com
+session-replay.browser-intake-datadoghq.com
 session.bugsnag.kindle.amazon.dev
 sessioncam.com
 sexcounter.com
@@ -7066,6 +7072,7 @@ unbecominglamp.com
 understoodocean.com
 undertone.com
 unidentifiedanalytics.web.app
+unifybots.com
 unloadyourself.com
 unruly.co
 unrulymedia.com

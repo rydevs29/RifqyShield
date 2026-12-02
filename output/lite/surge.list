@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-01 13:18:16
-# Total Domains: 7,491
+# Last Updated: 2026-12-02 19:24:10
+# Total Domains: 7,498
 # ==========================================
 DOMAIN-SUFFIX,0001-metrics1-data-hicloud-com.geac.dbankedge.cn,REJECT
 DOMAIN-SUFFIX,0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn,REJECT
@@ -1136,7 +1136,9 @@ DOMAIN-SUFFIX,ag-rdx2-lgtvsdp-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,agencysignals.com,REJECT
 DOMAIN-SUFFIX,agkn.com,REJECT
 DOMAIN-SUFFIX,agps-location-livenet.trafficmanager.net,REJECT
+DOMAIN-SUFFIX,agt.p.360.cn,REJECT
 DOMAIN-SUFFIX,ah-ha.com,REJECT
+DOMAIN-SUFFIX,ahacdn.me,REJECT
 DOMAIN-SUFFIX,ahalogy.com,REJECT
 DOMAIN-SUFFIX,aheadday.com,REJECT
 DOMAIN-SUFFIX,ai-rdx2-lgtvsdp-com.aws-prd.net,REJECT
@@ -3221,6 +3223,7 @@ DOMAIN-SUFFIX,gr-info-lgsmartad-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,gr-rdx2-lgtvsdp-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,gr.tv.global.mi.com,REJECT
 DOMAIN-SUFFIX,graffiti-tags.apple.com,REJECT
+DOMAIN-SUFFIX,grammarbaby.com,REJECT
 DOMAIN-SUFFIX,grandfatherguitar.com,REJECT
 DOMAIN-SUFFIX,granlite.com,REJECT
 DOMAIN-SUFFIX,grapeshot.co.uk,REJECT
@@ -5185,6 +5188,7 @@ DOMAIN-SUFFIX,ota.cdn.pandora.xiaomi.com,REJECT
 DOMAIN-SUFFIX,ota.foreign.coloros.com,REJECT
 DOMAIN-SUFFIX,ota.ptqy.gitv.tv,REJECT
 DOMAIN-SUFFIX,otheve.beacon.qq.com,REJECT
+DOMAIN-SUFFIX,otidapi.com,REJECT
 DOMAIN-SUFFIX,ottl7-l2.pandora.xiaomi.com,REJECT
 DOMAIN-SUFFIX,otto-images.developershed.com,REJECT
 DOMAIN-SUFFIX,ourdreamstaticpages.pages.dev,REJECT
@@ -5239,6 +5243,7 @@ DOMAIN-SUFFIX,pageranktop.com,REJECT
 DOMAIN-SUFFIX,painstakingpickle.com,REJECT
 DOMAIN-SUFFIX,paleleaf.com,REJECT
 DOMAIN-SUFFIX,pandora.mi.com,REJECT
+DOMAIN-SUFFIX,pangle.io,REJECT
 DOMAIN-SUFFIX,pangolin.snssdk.com,REJECT
 DOMAIN-SUFFIX,panickypancake.com,REJECT
 DOMAIN-SUFFIX,panoramicplane.com,REJECT
@@ -6165,6 +6170,7 @@ DOMAIN-SUFFIX,servedbyadbutler.com,REJECT
 DOMAIN-SUFFIX,servedbyopenx.com,REJECT
 DOMAIN-SUFFIX,servethis.com,REJECT
 DOMAIN-SUFFIX,services.hearstmags.com,REJECT
+DOMAIN-SUFFIX,session-replay.browser-intake-datadoghq.com,REJECT
 DOMAIN-SUFFIX,session.bugsnag.kindle.amazon.dev,REJECT
 DOMAIN-SUFFIX,sessioncam.com,REJECT
 DOMAIN-SUFFIX,sexcounter.com,REJECT
@@ -7070,6 +7076,7 @@ DOMAIN-SUFFIX,unbecominglamp.com,REJECT
 DOMAIN-SUFFIX,understoodocean.com,REJECT
 DOMAIN-SUFFIX,undertone.com,REJECT
 DOMAIN-SUFFIX,unidentifiedanalytics.web.app,REJECT
+DOMAIN-SUFFIX,unifybots.com,REJECT
 DOMAIN-SUFFIX,unloadyourself.com,REJECT
 DOMAIN-SUFFIX,unruly.co,REJECT
 DOMAIN-SUFFIX,unrulymedia.com,REJECT

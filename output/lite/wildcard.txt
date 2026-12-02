@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-01 13:18:16
-# Total Domains: 7,491
+# Last Updated: 2026-12-02 19:24:10
+# Total Domains: 7,498
 # ==========================================
 *.0001-metrics1-data-hicloud-com.geac.dbankedge.cn
 *.0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
@@ -1136,7 +1136,9 @@
 *.agencysignals.com
 *.agkn.com
 *.agps-location-livenet.trafficmanager.net
+*.agt.p.360.cn
 *.ah-ha.com
+*.ahacdn.me
 *.ahalogy.com
 *.aheadday.com
 *.ai-rdx2-lgtvsdp-com.aws-prd.net
@@ -3221,6 +3223,7 @@
 *.gr-rdx2-lgtvsdp-com.aws-prd.net
 *.gr.tv.global.mi.com
 *.graffiti-tags.apple.com
+*.grammarbaby.com
 *.grandfatherguitar.com
 *.granlite.com
 *.grapeshot.co.uk
@@ -5185,6 +5188,7 @@
 *.ota.foreign.coloros.com
 *.ota.ptqy.gitv.tv
 *.otheve.beacon.qq.com
+*.otidapi.com
 *.ottl7-l2.pandora.xiaomi.com
 *.otto-images.developershed.com
 *.ourdreamstaticpages.pages.dev
@@ -5239,6 +5243,7 @@
 *.painstakingpickle.com
 *.paleleaf.com
 *.pandora.mi.com
+*.pangle.io
 *.pangolin.snssdk.com
 *.panickypancake.com
 *.panoramicplane.com
@@ -6165,6 +6170,7 @@
 *.servedbyopenx.com
 *.servethis.com
 *.services.hearstmags.com
+*.session-replay.browser-intake-datadoghq.com
 *.session.bugsnag.kindle.amazon.dev
 *.sessioncam.com
 *.sexcounter.com
@@ -7070,6 +7076,7 @@
 *.understoodocean.com
 *.undertone.com
 *.unidentifiedanalytics.web.app
+*.unifybots.com
 *.unloadyourself.com
 *.unruly.co
 *.unrulymedia.com

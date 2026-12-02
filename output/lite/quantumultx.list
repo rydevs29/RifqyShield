@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-01 13:18:16
-# Total Domains: 7,491
+# Last Updated: 2026-12-02 19:24:10
+# Total Domains: 7,498
 # ==========================================
 HOST-SUFFIX,0001-metrics1-data-hicloud-com.geac.dbankedge.cn,reject
 HOST-SUFFIX,0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn,reject
@@ -1136,7 +1136,9 @@ HOST-SUFFIX,ag-rdx2-lgtvsdp-com.aws-prd.net,reject
 HOST-SUFFIX,agencysignals.com,reject
 HOST-SUFFIX,agkn.com,reject
 HOST-SUFFIX,agps-location-livenet.trafficmanager.net,reject
+HOST-SUFFIX,agt.p.360.cn,reject
 HOST-SUFFIX,ah-ha.com,reject
+HOST-SUFFIX,ahacdn.me,reject
 HOST-SUFFIX,ahalogy.com,reject
 HOST-SUFFIX,aheadday.com,reject
 HOST-SUFFIX,ai-rdx2-lgtvsdp-com.aws-prd.net,reject
@@ -3221,6 +3223,7 @@ HOST-SUFFIX,gr-info-lgsmartad-com.aws-prd.net,reject
 HOST-SUFFIX,gr-rdx2-lgtvsdp-com.aws-prd.net,reject
 HOST-SUFFIX,gr.tv.global.mi.com,reject
 HOST-SUFFIX,graffiti-tags.apple.com,reject
+HOST-SUFFIX,grammarbaby.com,reject
 HOST-SUFFIX,grandfatherguitar.com,reject
 HOST-SUFFIX,granlite.com,reject
 HOST-SUFFIX,grapeshot.co.uk,reject
@@ -5185,6 +5188,7 @@ HOST-SUFFIX,ota.cdn.pandora.xiaomi.com,reject
 HOST-SUFFIX,ota.foreign.coloros.com,reject
 HOST-SUFFIX,ota.ptqy.gitv.tv,reject
 HOST-SUFFIX,otheve.beacon.qq.com,reject
+HOST-SUFFIX,otidapi.com,reject
 HOST-SUFFIX,ottl7-l2.pandora.xiaomi.com,reject
 HOST-SUFFIX,otto-images.developershed.com,reject
 HOST-SUFFIX,ourdreamstaticpages.pages.dev,reject
@@ -5239,6 +5243,7 @@ HOST-SUFFIX,pageranktop.com,reject
 HOST-SUFFIX,painstakingpickle.com,reject
 HOST-SUFFIX,paleleaf.com,reject
 HOST-SUFFIX,pandora.mi.com,reject
+HOST-SUFFIX,pangle.io,reject
 HOST-SUFFIX,pangolin.snssdk.com,reject
 HOST-SUFFIX,panickypancake.com,reject
 HOST-SUFFIX,panoramicplane.com,reject
@@ -6165,6 +6170,7 @@ HOST-SUFFIX,servedbyadbutler.com,reject
 HOST-SUFFIX,servedbyopenx.com,reject
 HOST-SUFFIX,servethis.com,reject
 HOST-SUFFIX,services.hearstmags.com,reject
+HOST-SUFFIX,session-replay.browser-intake-datadoghq.com,reject
 HOST-SUFFIX,session.bugsnag.kindle.amazon.dev,reject
 HOST-SUFFIX,sessioncam.com,reject
 HOST-SUFFIX,sexcounter.com,reject
@@ -7070,6 +7076,7 @@ HOST-SUFFIX,unbecominglamp.com,reject
 HOST-SUFFIX,understoodocean.com,reject
 HOST-SUFFIX,undertone.com,reject
 HOST-SUFFIX,unidentifiedanalytics.web.app,reject
+HOST-SUFFIX,unifybots.com,reject
 HOST-SUFFIX,unloadyourself.com,reject
 HOST-SUFFIX,unruly.co,reject
 HOST-SUFFIX,unrulymedia.com,reject

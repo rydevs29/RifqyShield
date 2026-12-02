@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-01 13:18:16
-# Total Domains: 7,491
+# Last Updated: 2026-12-02 19:24:10
+# Total Domains: 7,498
 # ==========================================
 /ip dns static
 add name="0001-metrics1-data-hicloud-com.geac.dbankedge.cn" address=0.0.0.0
@@ -1137,7 +1137,9 @@ add name="ag-rdx2-lgtvsdp-com.aws-prd.net" address=0.0.0.0
 add name="agencysignals.com" address=0.0.0.0
 add name="agkn.com" address=0.0.0.0
 add name="agps-location-livenet.trafficmanager.net" address=0.0.0.0
+add name="agt.p.360.cn" address=0.0.0.0
 add name="ah-ha.com" address=0.0.0.0
+add name="ahacdn.me" address=0.0.0.0
 add name="ahalogy.com" address=0.0.0.0
 add name="aheadday.com" address=0.0.0.0
 add name="ai-rdx2-lgtvsdp-com.aws-prd.net" address=0.0.0.0
@@ -3222,6 +3224,7 @@ add name="gr-info-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="gr-rdx2-lgtvsdp-com.aws-prd.net" address=0.0.0.0
 add name="gr.tv.global.mi.com" address=0.0.0.0
 add name="graffiti-tags.apple.com" address=0.0.0.0
+add name="grammarbaby.com" address=0.0.0.0
 add name="grandfatherguitar.com" address=0.0.0.0
 add name="granlite.com" address=0.0.0.0
 add name="grapeshot.co.uk" address=0.0.0.0
@@ -5186,6 +5189,7 @@ add name="ota.cdn.pandora.xiaomi.com" address=0.0.0.0
 add name="ota.foreign.coloros.com" address=0.0.0.0
 add name="ota.ptqy.gitv.tv" address=0.0.0.0
 add name="otheve.beacon.qq.com" address=0.0.0.0
+add name="otidapi.com" address=0.0.0.0
 add name="ottl7-l2.pandora.xiaomi.com" address=0.0.0.0
 add name="otto-images.developershed.com" address=0.0.0.0
 add name="ourdreamstaticpages.pages.dev" address=0.0.0.0
@@ -5240,6 +5244,7 @@ add name="pageranktop.com" address=0.0.0.0
 add name="painstakingpickle.com" address=0.0.0.0
 add name="paleleaf.com" address=0.0.0.0
 add name="pandora.mi.com" address=0.0.0.0
+add name="pangle.io" address=0.0.0.0
 add name="pangolin.snssdk.com" address=0.0.0.0
 add name="panickypancake.com" address=0.0.0.0
 add name="panoramicplane.com" address=0.0.0.0
@@ -6166,6 +6171,7 @@ add name="servedbyadbutler.com" address=0.0.0.0
 add name="servedbyopenx.com" address=0.0.0.0
 add name="servethis.com" address=0.0.0.0
 add name="services.hearstmags.com" address=0.0.0.0
+add name="session-replay.browser-intake-datadoghq.com" address=0.0.0.0
 add name="session.bugsnag.kindle.amazon.dev" address=0.0.0.0
 add name="sessioncam.com" address=0.0.0.0
 add name="sexcounter.com" address=0.0.0.0
@@ -7071,6 +7077,7 @@ add name="unbecominglamp.com" address=0.0.0.0
 add name="understoodocean.com" address=0.0.0.0
 add name="undertone.com" address=0.0.0.0
 add name="unidentifiedanalytics.web.app" address=0.0.0.0
+add name="unifybots.com" address=0.0.0.0
 add name="unloadyourself.com" address=0.0.0.0
 add name="unruly.co" address=0.0.0.0
 add name="unrulymedia.com" address=0.0.0.0
