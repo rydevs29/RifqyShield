@@ -1134,7 +1134,6 @@ agkn.com
 agps-location-livenet.trafficmanager.net
 agt.p.360.cn
 ah-ha.com
-ahacdn.me
 ahalogy.com
 aheadday.com
 ai-rdx2-lgtvsdp-com.aws-prd.net
@@ -6539,6 +6538,7 @@ swingslip.com
 swordgoose.com
 sy-ad-lgsmartad-com.aws-prd.net
 sy-rdx2-lgtvsdp-com.aws-prd.net
+synctrack.io
 synonymoussticks.com
 sys.intl.xiaomi.com
 sys.tv.india.xiaomi.com
@@ -6873,6 +6873,7 @@ tracker.cdnbye.com
 tracker.colatv88xb.cc
 tracker.flightview.com.trafficmanager.net
 tracker.icerocket.com
+tracker.metricool.com
 tracker.mmdlv.it
 tracker.optin-lead.com
 tracker.samplicio.us
@@ -6886,6 +6887,7 @@ tracking.americas.business.samsung.com
 tracking.apac.business.samsung.com
 tracking.casheddy.com
 tracking.cybertips.uk
+tracking.effinity.fr
 tracking.epicgames.com
 tracking.eu.miui.com
 tracking.europe.business.samsung.com

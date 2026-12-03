@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-02 19:24:10
-# Total Domains: 7,498
+# Last Updated: 2026-12-03 22:59:51
+# Total Domains: 7,500
 # ==========================================
 DOMAIN-SUFFIX,0001-metrics1-data-hicloud-com.geac.dbankedge.cn,REJECT
 DOMAIN-SUFFIX,0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn,REJECT
@@ -1138,7 +1138,6 @@ DOMAIN-SUFFIX,agkn.com,REJECT
 DOMAIN-SUFFIX,agps-location-livenet.trafficmanager.net,REJECT
 DOMAIN-SUFFIX,agt.p.360.cn,REJECT
 DOMAIN-SUFFIX,ah-ha.com,REJECT
-DOMAIN-SUFFIX,ahacdn.me,REJECT
 DOMAIN-SUFFIX,ahalogy.com,REJECT
 DOMAIN-SUFFIX,aheadday.com,REJECT
 DOMAIN-SUFFIX,ai-rdx2-lgtvsdp-com.aws-prd.net,REJECT
@@ -6543,6 +6542,7 @@ DOMAIN-SUFFIX,swingslip.com,REJECT
 DOMAIN-SUFFIX,swordgoose.com,REJECT
 DOMAIN-SUFFIX,sy-ad-lgsmartad-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,sy-rdx2-lgtvsdp-com.aws-prd.net,REJECT
+DOMAIN-SUFFIX,synctrack.io,REJECT
 DOMAIN-SUFFIX,synonymoussticks.com,REJECT
 DOMAIN-SUFFIX,sys.intl.xiaomi.com,REJECT
 DOMAIN-SUFFIX,sys.tv.india.xiaomi.com,REJECT
@@ -6877,6 +6877,7 @@ DOMAIN-SUFFIX,tracker.cdnbye.com,REJECT
 DOMAIN-SUFFIX,tracker.colatv88xb.cc,REJECT
 DOMAIN-SUFFIX,tracker.flightview.com.trafficmanager.net,REJECT
 DOMAIN-SUFFIX,tracker.icerocket.com,REJECT
+DOMAIN-SUFFIX,tracker.metricool.com,REJECT
 DOMAIN-SUFFIX,tracker.mmdlv.it,REJECT
 DOMAIN-SUFFIX,tracker.optin-lead.com,REJECT
 DOMAIN-SUFFIX,tracker.samplicio.us,REJECT
@@ -6890,6 +6891,7 @@ DOMAIN-SUFFIX,tracking.americas.business.samsung.com,REJECT
 DOMAIN-SUFFIX,tracking.apac.business.samsung.com,REJECT
 DOMAIN-SUFFIX,tracking.casheddy.com,REJECT
 DOMAIN-SUFFIX,tracking.cybertips.uk,REJECT
+DOMAIN-SUFFIX,tracking.effinity.fr,REJECT
 DOMAIN-SUFFIX,tracking.epicgames.com,REJECT
 DOMAIN-SUFFIX,tracking.eu.miui.com,REJECT
 DOMAIN-SUFFIX,tracking.europe.business.samsung.com,REJECT

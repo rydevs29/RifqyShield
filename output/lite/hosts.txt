@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-02 19:24:10
-# Total Domains: 7,498
+# Last Updated: 2026-12-03 22:59:51
+# Total Domains: 7,500
 # ==========================================
 127.0.0.1 localhost
 ::1 localhost
@@ -1140,7 +1140,6 @@
 0.0.0.0 agps-location-livenet.trafficmanager.net
 0.0.0.0 agt.p.360.cn
 0.0.0.0 ah-ha.com
-0.0.0.0 ahacdn.me
 0.0.0.0 ahalogy.com
 0.0.0.0 aheadday.com
 0.0.0.0 ai-rdx2-lgtvsdp-com.aws-prd.net
@@ -6545,6 +6544,7 @@
 0.0.0.0 swordgoose.com
 0.0.0.0 sy-ad-lgsmartad-com.aws-prd.net
 0.0.0.0 sy-rdx2-lgtvsdp-com.aws-prd.net
+0.0.0.0 synctrack.io
 0.0.0.0 synonymoussticks.com
 0.0.0.0 sys.intl.xiaomi.com
 0.0.0.0 sys.tv.india.xiaomi.com
@@ -6879,6 +6879,7 @@
 0.0.0.0 tracker.colatv88xb.cc
 0.0.0.0 tracker.flightview.com.trafficmanager.net
 0.0.0.0 tracker.icerocket.com
+0.0.0.0 tracker.metricool.com
 0.0.0.0 tracker.mmdlv.it
 0.0.0.0 tracker.optin-lead.com
 0.0.0.0 tracker.samplicio.us
@@ -6892,6 +6893,7 @@
 0.0.0.0 tracking.apac.business.samsung.com
 0.0.0.0 tracking.casheddy.com
 0.0.0.0 tracking.cybertips.uk
+0.0.0.0 tracking.effinity.fr
 0.0.0.0 tracking.epicgames.com
 0.0.0.0 tracking.eu.miui.com
 0.0.0.0 tracking.europe.business.samsung.com

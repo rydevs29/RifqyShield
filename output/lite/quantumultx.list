@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-02 19:24:10
-# Total Domains: 7,498
+# Last Updated: 2026-12-03 22:59:51
+# Total Domains: 7,500
 # ==========================================
 HOST-SUFFIX,0001-metrics1-data-hicloud-com.geac.dbankedge.cn,reject
 HOST-SUFFIX,0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn,reject
@@ -1138,7 +1138,6 @@ HOST-SUFFIX,agkn.com,reject
 HOST-SUFFIX,agps-location-livenet.trafficmanager.net,reject
 HOST-SUFFIX,agt.p.360.cn,reject
 HOST-SUFFIX,ah-ha.com,reject
-HOST-SUFFIX,ahacdn.me,reject
 HOST-SUFFIX,ahalogy.com,reject
 HOST-SUFFIX,aheadday.com,reject
 HOST-SUFFIX,ai-rdx2-lgtvsdp-com.aws-prd.net,reject
@@ -6543,6 +6542,7 @@ HOST-SUFFIX,swingslip.com,reject
 HOST-SUFFIX,swordgoose.com,reject
 HOST-SUFFIX,sy-ad-lgsmartad-com.aws-prd.net,reject
 HOST-SUFFIX,sy-rdx2-lgtvsdp-com.aws-prd.net,reject
+HOST-SUFFIX,synctrack.io,reject
 HOST-SUFFIX,synonymoussticks.com,reject
 HOST-SUFFIX,sys.intl.xiaomi.com,reject
 HOST-SUFFIX,sys.tv.india.xiaomi.com,reject
@@ -6877,6 +6877,7 @@ HOST-SUFFIX,tracker.cdnbye.com,reject
 HOST-SUFFIX,tracker.colatv88xb.cc,reject
 HOST-SUFFIX,tracker.flightview.com.trafficmanager.net,reject
 HOST-SUFFIX,tracker.icerocket.com,reject
+HOST-SUFFIX,tracker.metricool.com,reject
 HOST-SUFFIX,tracker.mmdlv.it,reject
 HOST-SUFFIX,tracker.optin-lead.com,reject
 HOST-SUFFIX,tracker.samplicio.us,reject
@@ -6890,6 +6891,7 @@ HOST-SUFFIX,tracking.americas.business.samsung.com,reject
 HOST-SUFFIX,tracking.apac.business.samsung.com,reject
 HOST-SUFFIX,tracking.casheddy.com,reject
 HOST-SUFFIX,tracking.cybertips.uk,reject
+HOST-SUFFIX,tracking.effinity.fr,reject
 HOST-SUFFIX,tracking.epicgames.com,reject
 HOST-SUFFIX,tracking.eu.miui.com,reject
 HOST-SUFFIX,tracking.europe.business.samsung.com,reject

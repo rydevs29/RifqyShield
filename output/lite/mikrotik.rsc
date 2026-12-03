@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-02 19:24:10
-# Total Domains: 7,498
+# Last Updated: 2026-12-03 22:59:51
+# Total Domains: 7,500
 # ==========================================
 /ip dns static
 add name="0001-metrics1-data-hicloud-com.geac.dbankedge.cn" address=0.0.0.0
@@ -1139,7 +1139,6 @@ add name="agkn.com" address=0.0.0.0
 add name="agps-location-livenet.trafficmanager.net" address=0.0.0.0
 add name="agt.p.360.cn" address=0.0.0.0
 add name="ah-ha.com" address=0.0.0.0
-add name="ahacdn.me" address=0.0.0.0
 add name="ahalogy.com" address=0.0.0.0
 add name="aheadday.com" address=0.0.0.0
 add name="ai-rdx2-lgtvsdp-com.aws-prd.net" address=0.0.0.0
@@ -6544,6 +6543,7 @@ add name="swingslip.com" address=0.0.0.0
 add name="swordgoose.com" address=0.0.0.0
 add name="sy-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="sy-rdx2-lgtvsdp-com.aws-prd.net" address=0.0.0.0
+add name="synctrack.io" address=0.0.0.0
 add name="synonymoussticks.com" address=0.0.0.0
 add name="sys.intl.xiaomi.com" address=0.0.0.0
 add name="sys.tv.india.xiaomi.com" address=0.0.0.0
@@ -6878,6 +6878,7 @@ add name="tracker.cdnbye.com" address=0.0.0.0
 add name="tracker.colatv88xb.cc" address=0.0.0.0
 add name="tracker.flightview.com.trafficmanager.net" address=0.0.0.0
 add name="tracker.icerocket.com" address=0.0.0.0
+add name="tracker.metricool.com" address=0.0.0.0
 add name="tracker.mmdlv.it" address=0.0.0.0
 add name="tracker.optin-lead.com" address=0.0.0.0
 add name="tracker.samplicio.us" address=0.0.0.0
@@ -6891,6 +6892,7 @@ add name="tracking.americas.business.samsung.com" address=0.0.0.0
 add name="tracking.apac.business.samsung.com" address=0.0.0.0
 add name="tracking.casheddy.com" address=0.0.0.0
 add name="tracking.cybertips.uk" address=0.0.0.0
+add name="tracking.effinity.fr" address=0.0.0.0
 add name="tracking.epicgames.com" address=0.0.0.0
 add name="tracking.eu.miui.com" address=0.0.0.0
 add name="tracking.europe.business.samsung.com" address=0.0.0.0

@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-02 19:24:10
-# Total Domains: 7,498
+# Last Updated: 2026-12-03 22:59:51
+# Total Domains: 7,500
 # ==========================================
 *.0001-metrics1-data-hicloud-com.geac.dbankedge.cn
 *.0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
@@ -1138,7 +1138,6 @@
 *.agps-location-livenet.trafficmanager.net
 *.agt.p.360.cn
 *.ah-ha.com
-*.ahacdn.me
 *.ahalogy.com
 *.aheadday.com
 *.ai-rdx2-lgtvsdp-com.aws-prd.net
@@ -6543,6 +6542,7 @@
 *.swordgoose.com
 *.sy-ad-lgsmartad-com.aws-prd.net
 *.sy-rdx2-lgtvsdp-com.aws-prd.net
+*.synctrack.io
 *.synonymoussticks.com
 *.sys.intl.xiaomi.com
 *.sys.tv.india.xiaomi.com
@@ -6877,6 +6877,7 @@
 *.tracker.colatv88xb.cc
 *.tracker.flightview.com.trafficmanager.net
 *.tracker.icerocket.com
+*.tracker.metricool.com
 *.tracker.mmdlv.it
 *.tracker.optin-lead.com
 *.tracker.samplicio.us
@@ -6890,6 +6891,7 @@
 *.tracking.apac.business.samsung.com
 *.tracking.casheddy.com
 *.tracking.cybertips.uk
+*.tracking.effinity.fr
 *.tracking.epicgames.com
 *.tracking.eu.miui.com
 *.tracking.europe.business.samsung.com

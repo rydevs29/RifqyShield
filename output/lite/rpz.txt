@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-02 19:24:10
-# Total Domains: 7,498
+# Last Updated: 2026-12-03 22:59:51
+# Total Domains: 7,500
 # ==========================================
 0001-metrics1-data-hicloud-com.geac.dbankedge.cn CNAME .
 0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn CNAME .
@@ -1138,7 +1138,6 @@ agkn.com CNAME .
 agps-location-livenet.trafficmanager.net CNAME .
 agt.p.360.cn CNAME .
 ah-ha.com CNAME .
-ahacdn.me CNAME .
 ahalogy.com CNAME .
 aheadday.com CNAME .
 ai-rdx2-lgtvsdp-com.aws-prd.net CNAME .
@@ -6543,6 +6542,7 @@ swingslip.com CNAME .
 swordgoose.com CNAME .
 sy-ad-lgsmartad-com.aws-prd.net CNAME .
 sy-rdx2-lgtvsdp-com.aws-prd.net CNAME .
+synctrack.io CNAME .
 synonymoussticks.com CNAME .
 sys.intl.xiaomi.com CNAME .
 sys.tv.india.xiaomi.com CNAME .
@@ -6877,6 +6877,7 @@ tracker.cdnbye.com CNAME .
 tracker.colatv88xb.cc CNAME .
 tracker.flightview.com.trafficmanager.net CNAME .
 tracker.icerocket.com CNAME .
+tracker.metricool.com CNAME .
 tracker.mmdlv.it CNAME .
 tracker.optin-lead.com CNAME .
 tracker.samplicio.us CNAME .
@@ -6890,6 +6891,7 @@ tracking.americas.business.samsung.com CNAME .
 tracking.apac.business.samsung.com CNAME .
 tracking.casheddy.com CNAME .
 tracking.cybertips.uk CNAME .
+tracking.effinity.fr CNAME .
 tracking.epicgames.com CNAME .
 tracking.eu.miui.com CNAME .
 tracking.europe.business.samsung.com CNAME .
