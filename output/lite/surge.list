@@ -1,5 +1,5 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-03 22:59:51
+# Last Updated: 2026-12-04 12:14:19
 # Total Domains: 7,500
 # ==========================================
 DOMAIN-SUFFIX,0001-metrics1-data-hicloud-com.geac.dbankedge.cn,REJECT
@@ -2174,6 +2174,7 @@ DOMAIN-SUFFIX,cloudconf-app-kz.heytapmobile.com,REJECT
 DOMAIN-SUFFIX,cloudconf-app-la.heytapmobile.com,REJECT
 DOMAIN-SUFFIX,cloudconf-app-lb.heytapmobile.com,REJECT
 DOMAIN-SUFFIX,cloudconf-app-lk.heytapmobile.com,REJECT
+DOMAIN-SUFFIX,cloudconf-app-lu.heytapmobile.com,REJECT
 DOMAIN-SUFFIX,cloudconf-app-ly.heytapmobile.com,REJECT
 DOMAIN-SUFFIX,cloudconf-app-ma.heytapmobile.com,REJECT
 DOMAIN-SUFFIX,cloudconf-app-md.heytapmobile.com,REJECT
@@ -2553,7 +2554,6 @@ DOMAIN-SUFFIX,dhfs-my.heytapimage.com,REJECT
 DOMAIN-SUFFIX,dhfs-ph.heytapimage.com,REJECT
 DOMAIN-SUFFIX,dhfs-th.oppomobile.com,REJECT
 DOMAIN-SUFFIX,dhfs-vn.oppomobile.com,REJECT
-DOMAIN-SUFFIX,dhfsf.oppomobile.com,REJECT
 DOMAIN-SUFFIX,diagassets.apple.com,REJECT
 DOMAIN-SUFFIX,diagassets.g.aaplimg.com,REJECT
 DOMAIN-SUFFIX,diagmon-policy.samsungdm.com,REJECT

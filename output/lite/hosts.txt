@@ -1,5 +1,5 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-03 22:59:51
+# Last Updated: 2026-12-04 12:14:19
 # Total Domains: 7,500
 # ==========================================
 127.0.0.1 localhost
@@ -2176,6 +2176,7 @@
 0.0.0.0 cloudconf-app-la.heytapmobile.com
 0.0.0.0 cloudconf-app-lb.heytapmobile.com
 0.0.0.0 cloudconf-app-lk.heytapmobile.com
+0.0.0.0 cloudconf-app-lu.heytapmobile.com
 0.0.0.0 cloudconf-app-ly.heytapmobile.com
 0.0.0.0 cloudconf-app-ma.heytapmobile.com
 0.0.0.0 cloudconf-app-md.heytapmobile.com
@@ -2555,7 +2556,6 @@
 0.0.0.0 dhfs-ph.heytapimage.com
 0.0.0.0 dhfs-th.oppomobile.com
 0.0.0.0 dhfs-vn.oppomobile.com
-0.0.0.0 dhfsf.oppomobile.com
 0.0.0.0 diagassets.apple.com
 0.0.0.0 diagassets.g.aaplimg.com
 0.0.0.0 diagmon-policy.samsungdm.com

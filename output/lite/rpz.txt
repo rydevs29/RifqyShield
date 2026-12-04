@@ -1,5 +1,5 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-03 22:59:51
+# Last Updated: 2026-12-04 12:14:19
 # Total Domains: 7,500
 # ==========================================
 0001-metrics1-data-hicloud-com.geac.dbankedge.cn CNAME .
@@ -2174,6 +2174,7 @@ cloudconf-app-kz.heytapmobile.com CNAME .
 cloudconf-app-la.heytapmobile.com CNAME .
 cloudconf-app-lb.heytapmobile.com CNAME .
 cloudconf-app-lk.heytapmobile.com CNAME .
+cloudconf-app-lu.heytapmobile.com CNAME .
 cloudconf-app-ly.heytapmobile.com CNAME .
 cloudconf-app-ma.heytapmobile.com CNAME .
 cloudconf-app-md.heytapmobile.com CNAME .
@@ -2553,7 +2554,6 @@ dhfs-my.heytapimage.com CNAME .
 dhfs-ph.heytapimage.com CNAME .
 dhfs-th.oppomobile.com CNAME .
 dhfs-vn.oppomobile.com CNAME .
-dhfsf.oppomobile.com CNAME .
 diagassets.apple.com CNAME .
 diagassets.g.aaplimg.com CNAME .
 diagmon-policy.samsungdm.com CNAME .

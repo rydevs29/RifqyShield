@@ -1,5 +1,5 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-03 22:59:51
+# Last Updated: 2026-12-04 12:14:19
 # Total Domains: 7,500
 # ==========================================
 /ip dns static
@@ -2175,6 +2175,7 @@ add name="cloudconf-app-kz.heytapmobile.com" address=0.0.0.0
 add name="cloudconf-app-la.heytapmobile.com" address=0.0.0.0
 add name="cloudconf-app-lb.heytapmobile.com" address=0.0.0.0
 add name="cloudconf-app-lk.heytapmobile.com" address=0.0.0.0
+add name="cloudconf-app-lu.heytapmobile.com" address=0.0.0.0
 add name="cloudconf-app-ly.heytapmobile.com" address=0.0.0.0
 add name="cloudconf-app-ma.heytapmobile.com" address=0.0.0.0
 add name="cloudconf-app-md.heytapmobile.com" address=0.0.0.0
@@ -2554,7 +2555,6 @@ add name="dhfs-my.heytapimage.com" address=0.0.0.0
 add name="dhfs-ph.heytapimage.com" address=0.0.0.0
 add name="dhfs-th.oppomobile.com" address=0.0.0.0
 add name="dhfs-vn.oppomobile.com" address=0.0.0.0
-add name="dhfsf.oppomobile.com" address=0.0.0.0
 add name="diagassets.apple.com" address=0.0.0.0
 add name="diagassets.g.aaplimg.com" address=0.0.0.0
 add name="diagmon-policy.samsungdm.com" address=0.0.0.0

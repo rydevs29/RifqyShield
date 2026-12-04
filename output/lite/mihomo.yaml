@@ -1,5 +1,5 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-03 22:59:51
+# Last Updated: 2026-12-04 12:14:19
 # Total Domains: 7,500
 # ==========================================
 payload:
@@ -2175,6 +2175,7 @@ payload:
   - DOMAIN-SUFFIX,cloudconf-app-la.heytapmobile.com
   - DOMAIN-SUFFIX,cloudconf-app-lb.heytapmobile.com
   - DOMAIN-SUFFIX,cloudconf-app-lk.heytapmobile.com
+  - DOMAIN-SUFFIX,cloudconf-app-lu.heytapmobile.com
   - DOMAIN-SUFFIX,cloudconf-app-ly.heytapmobile.com
   - DOMAIN-SUFFIX,cloudconf-app-ma.heytapmobile.com
   - DOMAIN-SUFFIX,cloudconf-app-md.heytapmobile.com
@@ -2554,7 +2555,6 @@ payload:
   - DOMAIN-SUFFIX,dhfs-ph.heytapimage.com
   - DOMAIN-SUFFIX,dhfs-th.oppomobile.com
   - DOMAIN-SUFFIX,dhfs-vn.oppomobile.com
-  - DOMAIN-SUFFIX,dhfsf.oppomobile.com
   - DOMAIN-SUFFIX,diagassets.apple.com
   - DOMAIN-SUFFIX,diagassets.g.aaplimg.com
   - DOMAIN-SUFFIX,diagmon-policy.samsungdm.com
