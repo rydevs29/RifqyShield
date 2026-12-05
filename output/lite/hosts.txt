@@ -1,12 +1,13 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-04 12:14:19
-# Total Domains: 7,500
+# Last Updated: 2026-12-05 05:25:55
+# Total Domains: 7,491
 # ==========================================
 127.0.0.1 localhost
 ::1 localhost
 0.0.0.0 0001-metrics1-data-hicloud-com.geac.dbankedge.cn
 0.0.0.0 0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 0.0.0.0 0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
+0.0.0.0 1-1ads.com
 0.0.0.0 101com.com
 0.0.0.0 11-c3.bigdata.ctc.neo.xiaomi.com
 0.0.0.0 180hits.de
@@ -39,6 +40,7 @@
 0.0.0.0 51.la
 0.0.0.0 518ad.com
 0.0.0.0 6sc.co
+0.0.0.0 75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net
 0.0.0.0 777partner.com
 0.0.0.0 77tracking.com
 0.0.0.0 7bpeople.com
@@ -499,7 +501,6 @@
 0.0.0.0 adreporting.com
 0.0.0.0 adrevolver.com
 0.0.0.0 adriver.ru
-0.0.0.0 adrolays.de
 0.0.0.0 adrotate.de
 0.0.0.0 adrotic.girlonthenet.com
 0.0.0.0 adrta.com
@@ -964,7 +965,6 @@
 0.0.0.0 adswizz.com
 0.0.0.0 adsxyz.com
 0.0.0.0 adsyndication.msn.com
-0.0.0.0 adsyndication.msn.com.nsatc.net
 0.0.0.0 adsynergy.com
 0.0.0.0 adsys.townnews.com
 0.0.0.0 adsystem.simplemachines.org
@@ -1871,7 +1871,6 @@
 0.0.0.0 c212.net
 0.0.0.0 c3-bgp.pandora.xiaomi.com
 0.0.0.0 c3mini.pandora.xiaomi.com
-0.0.0.0 c455dbf95c4eb328dc8d756c607727e2.fp.measure.office.com.homeonair.net
 0.0.0.0 ca-ad-lgsmartad-com.aws-prd.net
 0.0.0.0 ca-info-lgsmartad-com.aws-prd.net
 0.0.0.0 ca-rdx2-lgtvsdp-com.aws-prd.net
@@ -1919,7 +1918,6 @@
 0.0.0.0 causecherry.com
 0.0.0.0 cautiouscredit.com
 0.0.0.0 cbanners.virtuagirlhd.com
-0.0.0.0 cbzxy.com
 0.0.0.0 cc.sys.miui.com
 0.0.0.0 cc2.sys.miui.com
 0.0.0.0 ccc.sys.miui.com
@@ -2084,6 +2082,7 @@
 0.0.0.0 clickbrokers.com
 0.0.0.0 clickcease.com
 0.0.0.0 clickdensity.com
+0.0.0.0 clickedyclick.com
 0.0.0.0 clickfuse.com
 0.0.0.0 clickhereforcellphones.com
 0.0.0.0 clickngo.top
@@ -2314,7 +2313,6 @@
 0.0.0.0 confiant-integrations.net
 0.0.0.0 confiant.msn.com
 0.0.0.0 confidencetalks.com
-0.0.0.0 config.fp.measure.office.com.homeonair.net
 0.0.0.0 configv2.unityads.unity3d.com
 0.0.0.0 conn-service-cn-03.allawntech.com
 0.0.0.0 conn-service-cn-04.allawntech.com
@@ -2411,7 +2409,6 @@
 0.0.0.0 cr-info-lgsmartad-com.aws-prd.net
 0.0.0.0 cr-rdx2-lgtvsdp-com.aws-prd.net
 0.0.0.0 cr.tv.global.mi.com
-0.0.0.0 crabbychin.com
 0.0.0.0 craktraffic.com
 0.0.0.0 crashchance.com
 0.0.0.0 crashlytics.com
@@ -2677,8 +2674,6 @@
 0.0.0.0 eclicks.deliveroo.com
 0.0.0.0 eclkspbn.com
 0.0.0.0 ecoupons.com
-0.0.0.0 ecs.nel.measure.office.net.edf.fr
-0.0.0.0 ecs.nel.measure.office.net.grt.edf.fr
 0.0.0.0 ecs.nel.measure.office.net.homeonair.net
 0.0.0.0 edaa.eu
 0.0.0.0 edgexads.com
@@ -2850,7 +2845,6 @@
 0.0.0.0 exit76.com
 0.0.0.0 exitexchange.com
 0.0.0.0 exitfuel.com
-0.0.0.0 exo.nel.measure.office.net.homeonair.net
 0.0.0.0 exoclick.com
 0.0.0.0 exosrv.com
 0.0.0.0 experianmarketingservices.digital
@@ -3548,6 +3542,7 @@
 0.0.0.0 in-apport-stsdk.vivoglobal.com
 0.0.0.0 in-apppnrt-stsdk.vivoglobal.com
 0.0.0.0 in-appprt-stsdk.vivoglobal.com
+0.0.0.0 in-asimov-leafs-events-data.trafficmanager.net
 0.0.0.0 in-cfg-stsdk.vivoglobal.com
 0.0.0.0 in-cota.vivoglobal.com
 0.0.0.0 in-ctdbonrt-stsdk.vivoglobal.com
@@ -3570,6 +3565,8 @@
 0.0.0.0 in-prt-stsdk.vivoglobal.com
 0.0.0.0 in-rdx2-lgtvsdp-com.aws-prd.net
 0.0.0.0 in-rt-stsdk.vivoglobal.com
+0.0.0.0 in-st-exappupgrade.vivoglobal.com
+0.0.0.0 in-stsdk.vivoglobal.com
 0.0.0.0 in-third-appstore.vivoglobal.com
 0.0.0.0 in-timesync.vivoglobal.com
 0.0.0.0 in-vcode-api.vivoglobal.com
@@ -3712,7 +3709,6 @@
 0.0.0.0 js.cdn.applicationinsights.io
 0.0.0.0 js.iterable.com
 0.0.0.0 js.monitor.azure.com
-0.0.0.0 js.monitor.azure.com.homeonair.net
 0.0.0.0 js.users.51.la
 0.0.0.0 js0.cdn.applicationinsights.io
 0.0.0.0 js0.tst.applicationinsights.io
@@ -3970,7 +3966,6 @@
 0.0.0.0 lnks.gd
 0.0.0.0 loading321.com
 0.0.0.0 loadsurprise.com
-0.0.0.0 location-i18n.tiktok.com
 0.0.0.0 location-i18n.tiktokv.com
 0.0.0.0 location-ie.tiktokv.eu
 0.0.0.0 location-microsoft-com.b-0005.b-msedge.net
@@ -5323,9 +5318,11 @@
 0.0.0.0 pgmediaserve.com
 0.0.0.0 pgpartner.com
 0.0.0.0 pgtbr1-excel-telemetry-vip.officeapps.live.com
+0.0.0.0 pgtbr1-powerpoint-telemetry-vip.officeapps.live.com
 0.0.0.0 pgtbr2-excel-telemetry-vip.officeapps.live.com
 0.0.0.0 pgtbr2-word-telemetry-vip.officeapps.live.com
 0.0.0.0 pgtca1-excel-telemetry-vip.officeapps.live.com
+0.0.0.0 pgtca1-word-telemetry-vip.officeapps.live.com
 0.0.0.0 pgteu1-excel-telemetry-vip.officeapps.live.com
 0.0.0.0 pgteu1-powerpoint-telemetry-vip.officeapps.live.com
 0.0.0.0 pgteu1-word-telemetry-vip.officeapps.live.com
@@ -5835,6 +5832,7 @@
 0.0.0.0 rtlog16-platform-useast5.us.tiktokv.com
 0.0.0.0 rtlog16-tmp-normal-useast1a.tiktokv.com
 0.0.0.0 rtlog17-normal-alisg.tiktokv.com
+0.0.0.0 rtlog17-normal-alisg.tiktokv.com.www.sterenwifi.com
 0.0.0.0 rtlog17-normal-useast1a.tiktokv.com
 0.0.0.0 rtlog17-normal-useast2a.tiktokv.com
 0.0.0.0 rtlog17-normal.tiktokv.com
@@ -5920,7 +5918,6 @@
 0.0.0.0 ru-rdx2-lgtvsdp-com.aws-prd.net
 0.0.0.0 ru-register.xmpush.global.xiaomi.com
 0.0.0.0 ru-romsp-unifyconfig.vivoglobal.com
-0.0.0.0 ru-rt-stsdk.vivoglobal.com
 0.0.0.0 ru-st-exappupgrade.vivoglobal.com
 0.0.0.0 ru-st-sl.vivoglobal.com
 0.0.0.0 ru-stsdk.vivoglobal.com
@@ -6551,6 +6548,7 @@
 0.0.0.0 systemssummit.com
 0.0.0.0 sz-ad-lgsmartad-com.aws-prd.net
 0.0.0.0 sz-info-lgsmartad-com.aws-prd.net
+0.0.0.0 t-ring-fallback-s2.msedge.net
 0.0.0.0 t-ring-fallback.msedge.net
 0.0.0.0 t-ring-fallbacks1.msedge.net
 0.0.0.0 t-ring-s2.msedge.net
@@ -6599,7 +6597,6 @@
 0.0.0.0 tagtoo.com
 0.0.0.0 tailsweep.com
 0.0.0.0 tailsweep.se
-0.0.0.0 takethatad.com
 0.0.0.0 tamgrt.com
 0.0.0.0 tangibleteam.com
 0.0.0.0 tangyamount.com
@@ -6718,7 +6715,6 @@
 0.0.0.0 tk-gamma.amazon-adsystem.com
 0.0.0.0 tk.amazon-adsystem.com
 0.0.0.0 tkbo.com
-0.0.0.0 tls.telemetry.swe.quicinc.com
 0.0.0.0 tlvmedia.com
 0.0.0.0 tm-ad-lgsmartad-com.aws-prd.net
 0.0.0.0 tm-analytics-pr.trafficmanager.net
@@ -7091,8 +7087,6 @@
 0.0.0.0 update.avlyun.sec.miui.com
 0.0.0.0 upgrade.pandora.xiaomi.com
 0.0.0.0 upgradeyoga.com
-0.0.0.0 upload.fp.measure.office.com.homeonair.net
-0.0.0.0 upload2.fp.measure.office.com.homeonair.net
 0.0.0.0 upu.samsungelectronics.com
 0.0.0.0 urbanlaurel.com
 0.0.0.0 ureca.samsungapps.com
@@ -7101,9 +7095,7 @@
 0.0.0.0 us-ad-lgsmartad-com.aws-prd.net
 0.0.0.0 us-east.ono.axp.amazon-adsystem.com
 0.0.0.0 us-info-lgsmartad-com.aws-prd.net
-0.0.0.0 us-mesh-events-data-leafs.trafficmanager.net
 0.0.0.0 us-rdx2-lgtvsdp-com.aws-prd.net
-0.0.0.0 us-report.gras.samsungdm.com
 0.0.0.0 us.a1.yimg.com
 0.0.0.0 us.ekatox.com
 0.0.0.0 us.tv.global.mi.com
@@ -7368,7 +7360,6 @@
 0.0.0.0 www.photo-ads.co.uk
 0.0.0.0 www8.glam.com
 0.0.0.0 wwwpromoter.com
-0.0.0.0 x-traceur.com
 0.0.0.0 x6.yakiuchi.com
 0.0.0.0 xad.com
 0.0.0.0 xadx.file.market.xiaomi.com

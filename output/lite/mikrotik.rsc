@@ -1,11 +1,12 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-04 12:14:19
-# Total Domains: 7,500
+# Last Updated: 2026-12-05 05:25:55
+# Total Domains: 7,491
 # ==========================================
 /ip dns static
 add name="0001-metrics1-data-hicloud-com.geac.dbankedge.cn" address=0.0.0.0
 add name="0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn" address=0.0.0.0
 add name="0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn" address=0.0.0.0
+add name="1-1ads.com" address=0.0.0.0
 add name="101com.com" address=0.0.0.0
 add name="11-c3.bigdata.ctc.neo.xiaomi.com" address=0.0.0.0
 add name="180hits.de" address=0.0.0.0
@@ -38,6 +39,7 @@ add name="50websads.com" address=0.0.0.0
 add name="51.la" address=0.0.0.0
 add name="518ad.com" address=0.0.0.0
 add name="6sc.co" address=0.0.0.0
+add name="75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net" address=0.0.0.0
 add name="777partner.com" address=0.0.0.0
 add name="77tracking.com" address=0.0.0.0
 add name="7bpeople.com" address=0.0.0.0
@@ -498,7 +500,6 @@ add name="adremedy.com" address=0.0.0.0
 add name="adreporting.com" address=0.0.0.0
 add name="adrevolver.com" address=0.0.0.0
 add name="adriver.ru" address=0.0.0.0
-add name="adrolays.de" address=0.0.0.0
 add name="adrotate.de" address=0.0.0.0
 add name="adrotic.girlonthenet.com" address=0.0.0.0
 add name="adrta.com" address=0.0.0.0
@@ -963,7 +964,6 @@ add name="adsupply.com" address=0.0.0.0
 add name="adswizz.com" address=0.0.0.0
 add name="adsxyz.com" address=0.0.0.0
 add name="adsyndication.msn.com" address=0.0.0.0
-add name="adsyndication.msn.com.nsatc.net" address=0.0.0.0
 add name="adsynergy.com" address=0.0.0.0
 add name="adsys.townnews.com" address=0.0.0.0
 add name="adsystem.simplemachines.org" address=0.0.0.0
@@ -1870,7 +1870,6 @@ add name="c1exchange.com" address=0.0.0.0
 add name="c212.net" address=0.0.0.0
 add name="c3-bgp.pandora.xiaomi.com" address=0.0.0.0
 add name="c3mini.pandora.xiaomi.com" address=0.0.0.0
-add name="c455dbf95c4eb328dc8d756c607727e2.fp.measure.office.com.homeonair.net" address=0.0.0.0
 add name="ca-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="ca-info-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="ca-rdx2-lgtvsdp-com.aws-prd.net" address=0.0.0.0
@@ -1918,7 +1917,6 @@ add name="cattlecommittee.com" address=0.0.0.0
 add name="causecherry.com" address=0.0.0.0
 add name="cautiouscredit.com" address=0.0.0.0
 add name="cbanners.virtuagirlhd.com" address=0.0.0.0
-add name="cbzxy.com" address=0.0.0.0
 add name="cc.sys.miui.com" address=0.0.0.0
 add name="cc2.sys.miui.com" address=0.0.0.0
 add name="ccc.sys.miui.com" address=0.0.0.0
@@ -2083,6 +2081,7 @@ add name="clickboothlnk.com" address=0.0.0.0
 add name="clickbrokers.com" address=0.0.0.0
 add name="clickcease.com" address=0.0.0.0
 add name="clickdensity.com" address=0.0.0.0
+add name="clickedyclick.com" address=0.0.0.0
 add name="clickfuse.com" address=0.0.0.0
 add name="clickhereforcellphones.com" address=0.0.0.0
 add name="clickngo.top" address=0.0.0.0
@@ -2313,7 +2312,6 @@ add name="conf-sg-dc.heytapdl.com" address=0.0.0.0
 add name="confiant-integrations.net" address=0.0.0.0
 add name="confiant.msn.com" address=0.0.0.0
 add name="confidencetalks.com" address=0.0.0.0
-add name="config.fp.measure.office.com.homeonair.net" address=0.0.0.0
 add name="configv2.unityads.unity3d.com" address=0.0.0.0
 add name="conn-service-cn-03.allawntech.com" address=0.0.0.0
 add name="conn-service-cn-04.allawntech.com" address=0.0.0.0
@@ -2410,7 +2408,6 @@ add name="cr-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="cr-info-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="cr-rdx2-lgtvsdp-com.aws-prd.net" address=0.0.0.0
 add name="cr.tv.global.mi.com" address=0.0.0.0
-add name="crabbychin.com" address=0.0.0.0
 add name="craktraffic.com" address=0.0.0.0
 add name="crashchance.com" address=0.0.0.0
 add name="crashlytics.com" address=0.0.0.0
@@ -2676,8 +2673,6 @@ add name="eclick.vn" address=0.0.0.0
 add name="eclicks.deliveroo.com" address=0.0.0.0
 add name="eclkspbn.com" address=0.0.0.0
 add name="ecoupons.com" address=0.0.0.0
-add name="ecs.nel.measure.office.net.edf.fr" address=0.0.0.0
-add name="ecs.nel.measure.office.net.grt.edf.fr" address=0.0.0.0
 add name="ecs.nel.measure.office.net.homeonair.net" address=0.0.0.0
 add name="edaa.eu" address=0.0.0.0
 add name="edgexads.com" address=0.0.0.0
@@ -2849,7 +2844,6 @@ add name="exhibitsneeze.com" address=0.0.0.0
 add name="exit76.com" address=0.0.0.0
 add name="exitexchange.com" address=0.0.0.0
 add name="exitfuel.com" address=0.0.0.0
-add name="exo.nel.measure.office.net.homeonair.net" address=0.0.0.0
 add name="exoclick.com" address=0.0.0.0
 add name="exosrv.com" address=0.0.0.0
 add name="experianmarketingservices.digital" address=0.0.0.0
@@ -3547,6 +3541,7 @@ add name="in-apponrt-stsdk.vivoglobal.com" address=0.0.0.0
 add name="in-apport-stsdk.vivoglobal.com" address=0.0.0.0
 add name="in-apppnrt-stsdk.vivoglobal.com" address=0.0.0.0
 add name="in-appprt-stsdk.vivoglobal.com" address=0.0.0.0
+add name="in-asimov-leafs-events-data.trafficmanager.net" address=0.0.0.0
 add name="in-cfg-stsdk.vivoglobal.com" address=0.0.0.0
 add name="in-cota.vivoglobal.com" address=0.0.0.0
 add name="in-ctdbonrt-stsdk.vivoglobal.com" address=0.0.0.0
@@ -3569,6 +3564,8 @@ add name="in-protect-dev.sec.intl.miui.com" address=0.0.0.0
 add name="in-prt-stsdk.vivoglobal.com" address=0.0.0.0
 add name="in-rdx2-lgtvsdp-com.aws-prd.net" address=0.0.0.0
 add name="in-rt-stsdk.vivoglobal.com" address=0.0.0.0
+add name="in-st-exappupgrade.vivoglobal.com" address=0.0.0.0
+add name="in-stsdk.vivoglobal.com" address=0.0.0.0
 add name="in-third-appstore.vivoglobal.com" address=0.0.0.0
 add name="in-timesync.vivoglobal.com" address=0.0.0.0
 add name="in-vcode-api.vivoglobal.com" address=0.0.0.0
@@ -3711,7 +3708,6 @@ add name="js-tags.otherlevels.com" address=0.0.0.0
 add name="js.cdn.applicationinsights.io" address=0.0.0.0
 add name="js.iterable.com" address=0.0.0.0
 add name="js.monitor.azure.com" address=0.0.0.0
-add name="js.monitor.azure.com.homeonair.net" address=0.0.0.0
 add name="js.users.51.la" address=0.0.0.0
 add name="js0.cdn.applicationinsights.io" address=0.0.0.0
 add name="js0.tst.applicationinsights.io" address=0.0.0.0
@@ -3969,7 +3965,6 @@ add name="ln-ring.msedge.net" address=0.0.0.0
 add name="lnks.gd" address=0.0.0.0
 add name="loading321.com" address=0.0.0.0
 add name="loadsurprise.com" address=0.0.0.0
-add name="location-i18n.tiktok.com" address=0.0.0.0
 add name="location-i18n.tiktokv.com" address=0.0.0.0
 add name="location-ie.tiktokv.eu" address=0.0.0.0
 add name="location-microsoft-com.b-0005.b-msedge.net" address=0.0.0.0
@@ -5322,9 +5317,11 @@ add name="pgl.example.com" address=0.0.0.0
 add name="pgmediaserve.com" address=0.0.0.0
 add name="pgpartner.com" address=0.0.0.0
 add name="pgtbr1-excel-telemetry-vip.officeapps.live.com" address=0.0.0.0
+add name="pgtbr1-powerpoint-telemetry-vip.officeapps.live.com" address=0.0.0.0
 add name="pgtbr2-excel-telemetry-vip.officeapps.live.com" address=0.0.0.0
 add name="pgtbr2-word-telemetry-vip.officeapps.live.com" address=0.0.0.0
 add name="pgtca1-excel-telemetry-vip.officeapps.live.com" address=0.0.0.0
+add name="pgtca1-word-telemetry-vip.officeapps.live.com" address=0.0.0.0
 add name="pgteu1-excel-telemetry-vip.officeapps.live.com" address=0.0.0.0
 add name="pgteu1-powerpoint-telemetry-vip.officeapps.live.com" address=0.0.0.0
 add name="pgteu1-word-telemetry-vip.officeapps.live.com" address=0.0.0.0
@@ -5834,6 +5831,7 @@ add name="rtlog16-normal.tiktokv.com" address=0.0.0.0
 add name="rtlog16-platform-useast5.us.tiktokv.com" address=0.0.0.0
 add name="rtlog16-tmp-normal-useast1a.tiktokv.com" address=0.0.0.0
 add name="rtlog17-normal-alisg.tiktokv.com" address=0.0.0.0
+add name="rtlog17-normal-alisg.tiktokv.com.www.sterenwifi.com" address=0.0.0.0
 add name="rtlog17-normal-useast1a.tiktokv.com" address=0.0.0.0
 add name="rtlog17-normal-useast2a.tiktokv.com" address=0.0.0.0
 add name="rtlog17-normal.tiktokv.com" address=0.0.0.0
@@ -5919,7 +5917,6 @@ add name="ru-prt-stsdk.vivoglobal.com" address=0.0.0.0
 add name="ru-rdx2-lgtvsdp-com.aws-prd.net" address=0.0.0.0
 add name="ru-register.xmpush.global.xiaomi.com" address=0.0.0.0
 add name="ru-romsp-unifyconfig.vivoglobal.com" address=0.0.0.0
-add name="ru-rt-stsdk.vivoglobal.com" address=0.0.0.0
 add name="ru-st-exappupgrade.vivoglobal.com" address=0.0.0.0
 add name="ru-st-sl.vivoglobal.com" address=0.0.0.0
 add name="ru-stsdk.vivoglobal.com" address=0.0.0.0
@@ -6550,6 +6547,7 @@ add name="sys.tv.india.xiaomi.com" address=0.0.0.0
 add name="systemssummit.com" address=0.0.0.0
 add name="sz-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="sz-info-lgsmartad-com.aws-prd.net" address=0.0.0.0
+add name="t-ring-fallback-s2.msedge.net" address=0.0.0.0
 add name="t-ring-fallback.msedge.net" address=0.0.0.0
 add name="t-ring-fallbacks1.msedge.net" address=0.0.0.0
 add name="t-ring-s2.msedge.net" address=0.0.0.0
@@ -6598,7 +6596,6 @@ add name="tags.tiqcdn.com" address=0.0.0.0
 add name="tagtoo.com" address=0.0.0.0
 add name="tailsweep.com" address=0.0.0.0
 add name="tailsweep.se" address=0.0.0.0
-add name="takethatad.com" address=0.0.0.0
 add name="tamgrt.com" address=0.0.0.0
 add name="tangibleteam.com" address=0.0.0.0
 add name="tangyamount.com" address=0.0.0.0
@@ -6717,7 +6714,6 @@ add name="tk-eu.amazon-adsystem.com" address=0.0.0.0
 add name="tk-gamma.amazon-adsystem.com" address=0.0.0.0
 add name="tk.amazon-adsystem.com" address=0.0.0.0
 add name="tkbo.com" address=0.0.0.0
-add name="tls.telemetry.swe.quicinc.com" address=0.0.0.0
 add name="tlvmedia.com" address=0.0.0.0
 add name="tm-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="tm-analytics-pr.trafficmanager.net" address=0.0.0.0
@@ -7090,8 +7086,6 @@ add name="unwieldyimpulse.com" address=0.0.0.0
 add name="update.avlyun.sec.miui.com" address=0.0.0.0
 add name="upgrade.pandora.xiaomi.com" address=0.0.0.0
 add name="upgradeyoga.com" address=0.0.0.0
-add name="upload.fp.measure.office.com.homeonair.net" address=0.0.0.0
-add name="upload2.fp.measure.office.com.homeonair.net" address=0.0.0.0
 add name="upu.samsungelectronics.com" address=0.0.0.0
 add name="urbanlaurel.com" address=0.0.0.0
 add name="ureca.samsungapps.com" address=0.0.0.0
@@ -7100,9 +7094,7 @@ add name="urlcash.net" address=0.0.0.0
 add name="us-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="us-east.ono.axp.amazon-adsystem.com" address=0.0.0.0
 add name="us-info-lgsmartad-com.aws-prd.net" address=0.0.0.0
-add name="us-mesh-events-data-leafs.trafficmanager.net" address=0.0.0.0
 add name="us-rdx2-lgtvsdp-com.aws-prd.net" address=0.0.0.0
-add name="us-report.gras.samsungdm.com" address=0.0.0.0
 add name="us.a1.yimg.com" address=0.0.0.0
 add name="us.ekatox.com" address=0.0.0.0
 add name="us.tv.global.mi.com" address=0.0.0.0
@@ -7367,7 +7359,6 @@ add name="www.kaplanindex.com" address=0.0.0.0
 add name="www.photo-ads.co.uk" address=0.0.0.0
 add name="www8.glam.com" address=0.0.0.0
 add name="wwwpromoter.com" address=0.0.0.0
-add name="x-traceur.com" address=0.0.0.0
 add name="x6.yakiuchi.com" address=0.0.0.0
 add name="xad.com" address=0.0.0.0
 add name="xadx.file.market.xiaomi.com" address=0.0.0.0

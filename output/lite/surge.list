@@ -1,10 +1,11 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-04 12:14:19
-# Total Domains: 7,500
+# Last Updated: 2026-12-05 05:25:55
+# Total Domains: 7,491
 # ==========================================
 DOMAIN-SUFFIX,0001-metrics1-data-hicloud-com.geac.dbankedge.cn,REJECT
 DOMAIN-SUFFIX,0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn,REJECT
 DOMAIN-SUFFIX,0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn,REJECT
+DOMAIN-SUFFIX,1-1ads.com,REJECT
 DOMAIN-SUFFIX,101com.com,REJECT
 DOMAIN-SUFFIX,11-c3.bigdata.ctc.neo.xiaomi.com,REJECT
 DOMAIN-SUFFIX,180hits.de,REJECT
@@ -37,6 +38,7 @@ DOMAIN-SUFFIX,50websads.com,REJECT
 DOMAIN-SUFFIX,51.la,REJECT
 DOMAIN-SUFFIX,518ad.com,REJECT
 DOMAIN-SUFFIX,6sc.co,REJECT
+DOMAIN-SUFFIX,75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net,REJECT
 DOMAIN-SUFFIX,777partner.com,REJECT
 DOMAIN-SUFFIX,77tracking.com,REJECT
 DOMAIN-SUFFIX,7bpeople.com,REJECT
@@ -497,7 +499,6 @@ DOMAIN-SUFFIX,adremedy.com,REJECT
 DOMAIN-SUFFIX,adreporting.com,REJECT
 DOMAIN-SUFFIX,adrevolver.com,REJECT
 DOMAIN-SUFFIX,adriver.ru,REJECT
-DOMAIN-SUFFIX,adrolays.de,REJECT
 DOMAIN-SUFFIX,adrotate.de,REJECT
 DOMAIN-SUFFIX,adrotic.girlonthenet.com,REJECT
 DOMAIN-SUFFIX,adrta.com,REJECT
@@ -962,7 +963,6 @@ DOMAIN-SUFFIX,adsupply.com,REJECT
 DOMAIN-SUFFIX,adswizz.com,REJECT
 DOMAIN-SUFFIX,adsxyz.com,REJECT
 DOMAIN-SUFFIX,adsyndication.msn.com,REJECT
-DOMAIN-SUFFIX,adsyndication.msn.com.nsatc.net,REJECT
 DOMAIN-SUFFIX,adsynergy.com,REJECT
 DOMAIN-SUFFIX,adsys.townnews.com,REJECT
 DOMAIN-SUFFIX,adsystem.simplemachines.org,REJECT
@@ -1869,7 +1869,6 @@ DOMAIN-SUFFIX,c1exchange.com,REJECT
 DOMAIN-SUFFIX,c212.net,REJECT
 DOMAIN-SUFFIX,c3-bgp.pandora.xiaomi.com,REJECT
 DOMAIN-SUFFIX,c3mini.pandora.xiaomi.com,REJECT
-DOMAIN-SUFFIX,c455dbf95c4eb328dc8d756c607727e2.fp.measure.office.com.homeonair.net,REJECT
 DOMAIN-SUFFIX,ca-ad-lgsmartad-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,ca-info-lgsmartad-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,ca-rdx2-lgtvsdp-com.aws-prd.net,REJECT
@@ -1917,7 +1916,6 @@ DOMAIN-SUFFIX,cattlecommittee.com,REJECT
 DOMAIN-SUFFIX,causecherry.com,REJECT
 DOMAIN-SUFFIX,cautiouscredit.com,REJECT
 DOMAIN-SUFFIX,cbanners.virtuagirlhd.com,REJECT
-DOMAIN-SUFFIX,cbzxy.com,REJECT
 DOMAIN-SUFFIX,cc.sys.miui.com,REJECT
 DOMAIN-SUFFIX,cc2.sys.miui.com,REJECT
 DOMAIN-SUFFIX,ccc.sys.miui.com,REJECT
@@ -2082,6 +2080,7 @@ DOMAIN-SUFFIX,clickboothlnk.com,REJECT
 DOMAIN-SUFFIX,clickbrokers.com,REJECT
 DOMAIN-SUFFIX,clickcease.com,REJECT
 DOMAIN-SUFFIX,clickdensity.com,REJECT
+DOMAIN-SUFFIX,clickedyclick.com,REJECT
 DOMAIN-SUFFIX,clickfuse.com,REJECT
 DOMAIN-SUFFIX,clickhereforcellphones.com,REJECT
 DOMAIN-SUFFIX,clickngo.top,REJECT
@@ -2312,7 +2311,6 @@ DOMAIN-SUFFIX,conf-sg-dc.heytapdl.com,REJECT
 DOMAIN-SUFFIX,confiant-integrations.net,REJECT
 DOMAIN-SUFFIX,confiant.msn.com,REJECT
 DOMAIN-SUFFIX,confidencetalks.com,REJECT
-DOMAIN-SUFFIX,config.fp.measure.office.com.homeonair.net,REJECT
 DOMAIN-SUFFIX,configv2.unityads.unity3d.com,REJECT
 DOMAIN-SUFFIX,conn-service-cn-03.allawntech.com,REJECT
 DOMAIN-SUFFIX,conn-service-cn-04.allawntech.com,REJECT
@@ -2409,7 +2407,6 @@ DOMAIN-SUFFIX,cr-ad-lgsmartad-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,cr-info-lgsmartad-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,cr-rdx2-lgtvsdp-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,cr.tv.global.mi.com,REJECT
-DOMAIN-SUFFIX,crabbychin.com,REJECT
 DOMAIN-SUFFIX,craktraffic.com,REJECT
 DOMAIN-SUFFIX,crashchance.com,REJECT
 DOMAIN-SUFFIX,crashlytics.com,REJECT
@@ -2675,8 +2672,6 @@ DOMAIN-SUFFIX,eclick.vn,REJECT
 DOMAIN-SUFFIX,eclicks.deliveroo.com,REJECT
 DOMAIN-SUFFIX,eclkspbn.com,REJECT
 DOMAIN-SUFFIX,ecoupons.com,REJECT
-DOMAIN-SUFFIX,ecs.nel.measure.office.net.edf.fr,REJECT
-DOMAIN-SUFFIX,ecs.nel.measure.office.net.grt.edf.fr,REJECT
 DOMAIN-SUFFIX,ecs.nel.measure.office.net.homeonair.net,REJECT
 DOMAIN-SUFFIX,edaa.eu,REJECT
 DOMAIN-SUFFIX,edgexads.com,REJECT
@@ -2848,7 +2843,6 @@ DOMAIN-SUFFIX,exhibitsneeze.com,REJECT
 DOMAIN-SUFFIX,exit76.com,REJECT
 DOMAIN-SUFFIX,exitexchange.com,REJECT
 DOMAIN-SUFFIX,exitfuel.com,REJECT
-DOMAIN-SUFFIX,exo.nel.measure.office.net.homeonair.net,REJECT
 DOMAIN-SUFFIX,exoclick.com,REJECT
 DOMAIN-SUFFIX,exosrv.com,REJECT
 DOMAIN-SUFFIX,experianmarketingservices.digital,REJECT
@@ -3546,6 +3540,7 @@ DOMAIN-SUFFIX,in-apponrt-stsdk.vivoglobal.com,REJECT
 DOMAIN-SUFFIX,in-apport-stsdk.vivoglobal.com,REJECT
 DOMAIN-SUFFIX,in-apppnrt-stsdk.vivoglobal.com,REJECT
 DOMAIN-SUFFIX,in-appprt-stsdk.vivoglobal.com,REJECT
+DOMAIN-SUFFIX,in-asimov-leafs-events-data.trafficmanager.net,REJECT
 DOMAIN-SUFFIX,in-cfg-stsdk.vivoglobal.com,REJECT
 DOMAIN-SUFFIX,in-cota.vivoglobal.com,REJECT
 DOMAIN-SUFFIX,in-ctdbonrt-stsdk.vivoglobal.com,REJECT
@@ -3568,6 +3563,8 @@ DOMAIN-SUFFIX,in-protect-dev.sec.intl.miui.com,REJECT
 DOMAIN-SUFFIX,in-prt-stsdk.vivoglobal.com,REJECT
 DOMAIN-SUFFIX,in-rdx2-lgtvsdp-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,in-rt-stsdk.vivoglobal.com,REJECT
+DOMAIN-SUFFIX,in-st-exappupgrade.vivoglobal.com,REJECT
+DOMAIN-SUFFIX,in-stsdk.vivoglobal.com,REJECT
 DOMAIN-SUFFIX,in-third-appstore.vivoglobal.com,REJECT
 DOMAIN-SUFFIX,in-timesync.vivoglobal.com,REJECT
 DOMAIN-SUFFIX,in-vcode-api.vivoglobal.com,REJECT
@@ -3710,7 +3707,6 @@ DOMAIN-SUFFIX,js-tags.otherlevels.com,REJECT
 DOMAIN-SUFFIX,js.cdn.applicationinsights.io,REJECT
 DOMAIN-SUFFIX,js.iterable.com,REJECT
 DOMAIN-SUFFIX,js.monitor.azure.com,REJECT
-DOMAIN-SUFFIX,js.monitor.azure.com.homeonair.net,REJECT
 DOMAIN-SUFFIX,js.users.51.la,REJECT
 DOMAIN-SUFFIX,js0.cdn.applicationinsights.io,REJECT
 DOMAIN-SUFFIX,js0.tst.applicationinsights.io,REJECT
@@ -3968,7 +3964,6 @@ DOMAIN-SUFFIX,ln-ring.msedge.net,REJECT
 DOMAIN-SUFFIX,lnks.gd,REJECT
 DOMAIN-SUFFIX,loading321.com,REJECT
 DOMAIN-SUFFIX,loadsurprise.com,REJECT
-DOMAIN-SUFFIX,location-i18n.tiktok.com,REJECT
 DOMAIN-SUFFIX,location-i18n.tiktokv.com,REJECT
 DOMAIN-SUFFIX,location-ie.tiktokv.eu,REJECT
 DOMAIN-SUFFIX,location-microsoft-com.b-0005.b-msedge.net,REJECT
@@ -5321,9 +5316,11 @@ DOMAIN-SUFFIX,pgl.example.com,REJECT
 DOMAIN-SUFFIX,pgmediaserve.com,REJECT
 DOMAIN-SUFFIX,pgpartner.com,REJECT
 DOMAIN-SUFFIX,pgtbr1-excel-telemetry-vip.officeapps.live.com,REJECT
+DOMAIN-SUFFIX,pgtbr1-powerpoint-telemetry-vip.officeapps.live.com,REJECT
 DOMAIN-SUFFIX,pgtbr2-excel-telemetry-vip.officeapps.live.com,REJECT
 DOMAIN-SUFFIX,pgtbr2-word-telemetry-vip.officeapps.live.com,REJECT
 DOMAIN-SUFFIX,pgtca1-excel-telemetry-vip.officeapps.live.com,REJECT
+DOMAIN-SUFFIX,pgtca1-word-telemetry-vip.officeapps.live.com,REJECT
 DOMAIN-SUFFIX,pgteu1-excel-telemetry-vip.officeapps.live.com,REJECT
 DOMAIN-SUFFIX,pgteu1-powerpoint-telemetry-vip.officeapps.live.com,REJECT
 DOMAIN-SUFFIX,pgteu1-word-telemetry-vip.officeapps.live.com,REJECT
@@ -5833,6 +5830,7 @@ DOMAIN-SUFFIX,rtlog16-normal.tiktokv.com,REJECT
 DOMAIN-SUFFIX,rtlog16-platform-useast5.us.tiktokv.com,REJECT
 DOMAIN-SUFFIX,rtlog16-tmp-normal-useast1a.tiktokv.com,REJECT
 DOMAIN-SUFFIX,rtlog17-normal-alisg.tiktokv.com,REJECT
+DOMAIN-SUFFIX,rtlog17-normal-alisg.tiktokv.com.www.sterenwifi.com,REJECT
 DOMAIN-SUFFIX,rtlog17-normal-useast1a.tiktokv.com,REJECT
 DOMAIN-SUFFIX,rtlog17-normal-useast2a.tiktokv.com,REJECT
 DOMAIN-SUFFIX,rtlog17-normal.tiktokv.com,REJECT
@@ -5918,7 +5916,6 @@ DOMAIN-SUFFIX,ru-prt-stsdk.vivoglobal.com,REJECT
 DOMAIN-SUFFIX,ru-rdx2-lgtvsdp-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,ru-register.xmpush.global.xiaomi.com,REJECT
 DOMAIN-SUFFIX,ru-romsp-unifyconfig.vivoglobal.com,REJECT
-DOMAIN-SUFFIX,ru-rt-stsdk.vivoglobal.com,REJECT
 DOMAIN-SUFFIX,ru-st-exappupgrade.vivoglobal.com,REJECT
 DOMAIN-SUFFIX,ru-st-sl.vivoglobal.com,REJECT
 DOMAIN-SUFFIX,ru-stsdk.vivoglobal.com,REJECT
@@ -6549,6 +6546,7 @@ DOMAIN-SUFFIX,sys.tv.india.xiaomi.com,REJECT
 DOMAIN-SUFFIX,systemssummit.com,REJECT
 DOMAIN-SUFFIX,sz-ad-lgsmartad-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,sz-info-lgsmartad-com.aws-prd.net,REJECT
+DOMAIN-SUFFIX,t-ring-fallback-s2.msedge.net,REJECT
 DOMAIN-SUFFIX,t-ring-fallback.msedge.net,REJECT
 DOMAIN-SUFFIX,t-ring-fallbacks1.msedge.net,REJECT
 DOMAIN-SUFFIX,t-ring-s2.msedge.net,REJECT
@@ -6597,7 +6595,6 @@ DOMAIN-SUFFIX,tags.tiqcdn.com,REJECT
 DOMAIN-SUFFIX,tagtoo.com,REJECT
 DOMAIN-SUFFIX,tailsweep.com,REJECT
 DOMAIN-SUFFIX,tailsweep.se,REJECT
-DOMAIN-SUFFIX,takethatad.com,REJECT
 DOMAIN-SUFFIX,tamgrt.com,REJECT
 DOMAIN-SUFFIX,tangibleteam.com,REJECT
 DOMAIN-SUFFIX,tangyamount.com,REJECT
@@ -6716,7 +6713,6 @@ DOMAIN-SUFFIX,tk-eu.amazon-adsystem.com,REJECT
 DOMAIN-SUFFIX,tk-gamma.amazon-adsystem.com,REJECT
 DOMAIN-SUFFIX,tk.amazon-adsystem.com,REJECT
 DOMAIN-SUFFIX,tkbo.com,REJECT
-DOMAIN-SUFFIX,tls.telemetry.swe.quicinc.com,REJECT
 DOMAIN-SUFFIX,tlvmedia.com,REJECT
 DOMAIN-SUFFIX,tm-ad-lgsmartad-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,tm-analytics-pr.trafficmanager.net,REJECT
@@ -7089,8 +7085,6 @@ DOMAIN-SUFFIX,unwieldyimpulse.com,REJECT
 DOMAIN-SUFFIX,update.avlyun.sec.miui.com,REJECT
 DOMAIN-SUFFIX,upgrade.pandora.xiaomi.com,REJECT
 DOMAIN-SUFFIX,upgradeyoga.com,REJECT
-DOMAIN-SUFFIX,upload.fp.measure.office.com.homeonair.net,REJECT
-DOMAIN-SUFFIX,upload2.fp.measure.office.com.homeonair.net,REJECT
 DOMAIN-SUFFIX,upu.samsungelectronics.com,REJECT
 DOMAIN-SUFFIX,urbanlaurel.com,REJECT
 DOMAIN-SUFFIX,ureca.samsungapps.com,REJECT
@@ -7099,9 +7093,7 @@ DOMAIN-SUFFIX,urlcash.net,REJECT
 DOMAIN-SUFFIX,us-ad-lgsmartad-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,us-east.ono.axp.amazon-adsystem.com,REJECT
 DOMAIN-SUFFIX,us-info-lgsmartad-com.aws-prd.net,REJECT
-DOMAIN-SUFFIX,us-mesh-events-data-leafs.trafficmanager.net,REJECT
 DOMAIN-SUFFIX,us-rdx2-lgtvsdp-com.aws-prd.net,REJECT
-DOMAIN-SUFFIX,us-report.gras.samsungdm.com,REJECT
 DOMAIN-SUFFIX,us.a1.yimg.com,REJECT
 DOMAIN-SUFFIX,us.ekatox.com,REJECT
 DOMAIN-SUFFIX,us.tv.global.mi.com,REJECT
@@ -7366,7 +7358,6 @@ DOMAIN-SUFFIX,www.kaplanindex.com,REJECT
 DOMAIN-SUFFIX,www.photo-ads.co.uk,REJECT
 DOMAIN-SUFFIX,www8.glam.com,REJECT
 DOMAIN-SUFFIX,wwwpromoter.com,REJECT
-DOMAIN-SUFFIX,x-traceur.com,REJECT
 DOMAIN-SUFFIX,x6.yakiuchi.com,REJECT
 DOMAIN-SUFFIX,xad.com,REJECT
 DOMAIN-SUFFIX,xadx.file.market.xiaomi.com,REJECT

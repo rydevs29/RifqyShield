@@ -1,10 +1,11 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-04 12:14:19
-# Total Domains: 7,500
+# Last Updated: 2026-12-05 05:25:55
+# Total Domains: 7,491
 # ==========================================
 0001-metrics1-data-hicloud-com.geac.dbankedge.cn CNAME .
 0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn CNAME .
 0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn CNAME .
+1-1ads.com CNAME .
 101com.com CNAME .
 11-c3.bigdata.ctc.neo.xiaomi.com CNAME .
 180hits.de CNAME .
@@ -37,6 +38,7 @@
 51.la CNAME .
 518ad.com CNAME .
 6sc.co CNAME .
+75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net CNAME .
 777partner.com CNAME .
 77tracking.com CNAME .
 7bpeople.com CNAME .
@@ -497,7 +499,6 @@ adremedy.com CNAME .
 adreporting.com CNAME .
 adrevolver.com CNAME .
 adriver.ru CNAME .
-adrolays.de CNAME .
 adrotate.de CNAME .
 adrotic.girlonthenet.com CNAME .
 adrta.com CNAME .
@@ -962,7 +963,6 @@ adsupply.com CNAME .
 adswizz.com CNAME .
 adsxyz.com CNAME .
 adsyndication.msn.com CNAME .
-adsyndication.msn.com.nsatc.net CNAME .
 adsynergy.com CNAME .
 adsys.townnews.com CNAME .
 adsystem.simplemachines.org CNAME .
@@ -1869,7 +1869,6 @@ c1exchange.com CNAME .
 c212.net CNAME .
 c3-bgp.pandora.xiaomi.com CNAME .
 c3mini.pandora.xiaomi.com CNAME .
-c455dbf95c4eb328dc8d756c607727e2.fp.measure.office.com.homeonair.net CNAME .
 ca-ad-lgsmartad-com.aws-prd.net CNAME .
 ca-info-lgsmartad-com.aws-prd.net CNAME .
 ca-rdx2-lgtvsdp-com.aws-prd.net CNAME .
@@ -1917,7 +1916,6 @@ cattlecommittee.com CNAME .
 causecherry.com CNAME .
 cautiouscredit.com CNAME .
 cbanners.virtuagirlhd.com CNAME .
-cbzxy.com CNAME .
 cc.sys.miui.com CNAME .
 cc2.sys.miui.com CNAME .
 ccc.sys.miui.com CNAME .
@@ -2082,6 +2080,7 @@ clickboothlnk.com CNAME .
 clickbrokers.com CNAME .
 clickcease.com CNAME .
 clickdensity.com CNAME .
+clickedyclick.com CNAME .
 clickfuse.com CNAME .
 clickhereforcellphones.com CNAME .
 clickngo.top CNAME .
@@ -2312,7 +2311,6 @@ conf-sg-dc.heytapdl.com CNAME .
 confiant-integrations.net CNAME .
 confiant.msn.com CNAME .
 confidencetalks.com CNAME .
-config.fp.measure.office.com.homeonair.net CNAME .
 configv2.unityads.unity3d.com CNAME .
 conn-service-cn-03.allawntech.com CNAME .
 conn-service-cn-04.allawntech.com CNAME .
@@ -2409,7 +2407,6 @@ cr-ad-lgsmartad-com.aws-prd.net CNAME .
 cr-info-lgsmartad-com.aws-prd.net CNAME .
 cr-rdx2-lgtvsdp-com.aws-prd.net CNAME .
 cr.tv.global.mi.com CNAME .
-crabbychin.com CNAME .
 craktraffic.com CNAME .
 crashchance.com CNAME .
 crashlytics.com CNAME .
@@ -2675,8 +2672,6 @@ eclick.vn CNAME .
 eclicks.deliveroo.com CNAME .
 eclkspbn.com CNAME .
 ecoupons.com CNAME .
-ecs.nel.measure.office.net.edf.fr CNAME .
-ecs.nel.measure.office.net.grt.edf.fr CNAME .
 ecs.nel.measure.office.net.homeonair.net CNAME .
 edaa.eu CNAME .
 edgexads.com CNAME .
@@ -2848,7 +2843,6 @@ exhibitsneeze.com CNAME .
 exit76.com CNAME .
 exitexchange.com CNAME .
 exitfuel.com CNAME .
-exo.nel.measure.office.net.homeonair.net CNAME .
 exoclick.com CNAME .
 exosrv.com CNAME .
 experianmarketingservices.digital CNAME .
@@ -3546,6 +3540,7 @@ in-apponrt-stsdk.vivoglobal.com CNAME .
 in-apport-stsdk.vivoglobal.com CNAME .
 in-apppnrt-stsdk.vivoglobal.com CNAME .
 in-appprt-stsdk.vivoglobal.com CNAME .
+in-asimov-leafs-events-data.trafficmanager.net CNAME .
 in-cfg-stsdk.vivoglobal.com CNAME .
 in-cota.vivoglobal.com CNAME .
 in-ctdbonrt-stsdk.vivoglobal.com CNAME .
@@ -3568,6 +3563,8 @@ in-protect-dev.sec.intl.miui.com CNAME .
 in-prt-stsdk.vivoglobal.com CNAME .
 in-rdx2-lgtvsdp-com.aws-prd.net CNAME .
 in-rt-stsdk.vivoglobal.com CNAME .
+in-st-exappupgrade.vivoglobal.com CNAME .
+in-stsdk.vivoglobal.com CNAME .
 in-third-appstore.vivoglobal.com CNAME .
 in-timesync.vivoglobal.com CNAME .
 in-vcode-api.vivoglobal.com CNAME .
@@ -3710,7 +3707,6 @@ js-tags.otherlevels.com CNAME .
 js.cdn.applicationinsights.io CNAME .
 js.iterable.com CNAME .
 js.monitor.azure.com CNAME .
-js.monitor.azure.com.homeonair.net CNAME .
 js.users.51.la CNAME .
 js0.cdn.applicationinsights.io CNAME .
 js0.tst.applicationinsights.io CNAME .
@@ -3968,7 +3964,6 @@ ln-ring.msedge.net CNAME .
 lnks.gd CNAME .
 loading321.com CNAME .
 loadsurprise.com CNAME .
-location-i18n.tiktok.com CNAME .
 location-i18n.tiktokv.com CNAME .
 location-ie.tiktokv.eu CNAME .
 location-microsoft-com.b-0005.b-msedge.net CNAME .
@@ -5321,9 +5316,11 @@ pgl.example.com CNAME .
 pgmediaserve.com CNAME .
 pgpartner.com CNAME .
 pgtbr1-excel-telemetry-vip.officeapps.live.com CNAME .
+pgtbr1-powerpoint-telemetry-vip.officeapps.live.com CNAME .
 pgtbr2-excel-telemetry-vip.officeapps.live.com CNAME .
 pgtbr2-word-telemetry-vip.officeapps.live.com CNAME .
 pgtca1-excel-telemetry-vip.officeapps.live.com CNAME .
+pgtca1-word-telemetry-vip.officeapps.live.com CNAME .
 pgteu1-excel-telemetry-vip.officeapps.live.com CNAME .
 pgteu1-powerpoint-telemetry-vip.officeapps.live.com CNAME .
 pgteu1-word-telemetry-vip.officeapps.live.com CNAME .
@@ -5833,6 +5830,7 @@ rtlog16-normal.tiktokv.com CNAME .
 rtlog16-platform-useast5.us.tiktokv.com CNAME .
 rtlog16-tmp-normal-useast1a.tiktokv.com CNAME .
 rtlog17-normal-alisg.tiktokv.com CNAME .
+rtlog17-normal-alisg.tiktokv.com.www.sterenwifi.com CNAME .
 rtlog17-normal-useast1a.tiktokv.com CNAME .
 rtlog17-normal-useast2a.tiktokv.com CNAME .
 rtlog17-normal.tiktokv.com CNAME .
@@ -5918,7 +5916,6 @@ ru-prt-stsdk.vivoglobal.com CNAME .
 ru-rdx2-lgtvsdp-com.aws-prd.net CNAME .
 ru-register.xmpush.global.xiaomi.com CNAME .
 ru-romsp-unifyconfig.vivoglobal.com CNAME .
-ru-rt-stsdk.vivoglobal.com CNAME .
 ru-st-exappupgrade.vivoglobal.com CNAME .
 ru-st-sl.vivoglobal.com CNAME .
 ru-stsdk.vivoglobal.com CNAME .
@@ -6549,6 +6546,7 @@ sys.tv.india.xiaomi.com CNAME .
 systemssummit.com CNAME .
 sz-ad-lgsmartad-com.aws-prd.net CNAME .
 sz-info-lgsmartad-com.aws-prd.net CNAME .
+t-ring-fallback-s2.msedge.net CNAME .
 t-ring-fallback.msedge.net CNAME .
 t-ring-fallbacks1.msedge.net CNAME .
 t-ring-s2.msedge.net CNAME .
@@ -6597,7 +6595,6 @@ tags.tiqcdn.com CNAME .
 tagtoo.com CNAME .
 tailsweep.com CNAME .
 tailsweep.se CNAME .
-takethatad.com CNAME .
 tamgrt.com CNAME .
 tangibleteam.com CNAME .
 tangyamount.com CNAME .
@@ -6716,7 +6713,6 @@ tk-eu.amazon-adsystem.com CNAME .
 tk-gamma.amazon-adsystem.com CNAME .
 tk.amazon-adsystem.com CNAME .
 tkbo.com CNAME .
-tls.telemetry.swe.quicinc.com CNAME .
 tlvmedia.com CNAME .
 tm-ad-lgsmartad-com.aws-prd.net CNAME .
 tm-analytics-pr.trafficmanager.net CNAME .
@@ -7089,8 +7085,6 @@ unwieldyimpulse.com CNAME .
 update.avlyun.sec.miui.com CNAME .
 upgrade.pandora.xiaomi.com CNAME .
 upgradeyoga.com CNAME .
-upload.fp.measure.office.com.homeonair.net CNAME .
-upload2.fp.measure.office.com.homeonair.net CNAME .
 upu.samsungelectronics.com CNAME .
 urbanlaurel.com CNAME .
 ureca.samsungapps.com CNAME .
@@ -7099,9 +7093,7 @@ urlcash.net CNAME .
 us-ad-lgsmartad-com.aws-prd.net CNAME .
 us-east.ono.axp.amazon-adsystem.com CNAME .
 us-info-lgsmartad-com.aws-prd.net CNAME .
-us-mesh-events-data-leafs.trafficmanager.net CNAME .
 us-rdx2-lgtvsdp-com.aws-prd.net CNAME .
-us-report.gras.samsungdm.com CNAME .
 us.a1.yimg.com CNAME .
 us.ekatox.com CNAME .
 us.tv.global.mi.com CNAME .
@@ -7366,7 +7358,6 @@ www.kaplanindex.com CNAME .
 www.photo-ads.co.uk CNAME .
 www8.glam.com CNAME .
 wwwpromoter.com CNAME .
-x-traceur.com CNAME .
 x6.yakiuchi.com CNAME .
 xad.com CNAME .
 xadx.file.market.xiaomi.com CNAME .
