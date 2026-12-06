@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-05 05:25:55
-# Total Domains: 7,491
+# Last Updated: 2026-12-06 05:00:57
+# Total Domains: 7,494
 # ==========================================
 DOMAIN-SUFFIX,0001-metrics1-data-hicloud-com.geac.dbankedge.cn,REJECT
 DOMAIN-SUFFIX,0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn,REJECT
@@ -912,6 +912,8 @@ DOMAIN-SUFFIX,adserver.twitpic.com,REJECT
 DOMAIN-SUFFIX,adserver.virginmedia.com,REJECT
 DOMAIN-SUFFIX,adserver.waggonerguide.com,REJECT
 DOMAIN-SUFFIX,adserver01.de,REJECT
+DOMAIN-SUFFIX,adserver1-images.backbeatmedia.com,REJECT
+DOMAIN-SUFFIX,adserver1.backbeatmedia.com,REJECT
 DOMAIN-SUFFIX,adserverplus.com,REJECT
 DOMAIN-SUFFIX,adserverpub.com,REJECT
 DOMAIN-SUFFIX,adserversolutions.com,REJECT
@@ -1559,7 +1561,6 @@ DOMAIN-SUFFIX,ba-ad-lgsmartad-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,ba-info-lgsmartad-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,ba-rdx2-lgtvsdp-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,ba.afl.rakuten.co.jp,REJECT
-DOMAIN-SUFFIX,backbeatmedia.com,REJECT
 DOMAIN-SUFFIX,backtension.com,REJECT
 DOMAIN-SUFFIX,bagave.com,REJECT
 DOMAIN-SUFFIX,bagsurprise.com,REJECT
@@ -1804,6 +1805,7 @@ DOMAIN-SUFFIX,bugpuk.ru,REJECT
 DOMAIN-SUFFIX,bugreport.pt.xiaomi.com,REJECT
 DOMAIN-SUFFIX,bugreport.xiaomi.net,REJECT
 DOMAIN-SUFFIX,bugs.firebat.prime-video.amazon.dev,REJECT
+DOMAIN-SUFFIX,bullseye.backbeatmedia.com,REJECT
 DOMAIN-SUFFIX,business-api.tiktok.com,REJECT
 DOMAIN-SUFFIX,business.samsungusa.com,REJECT
 DOMAIN-SUFFIX,buysellads.com,REJECT
@@ -5963,6 +5965,7 @@ DOMAIN-SUFFIX,s.amazon-adsystem.com,REJECT
 DOMAIN-SUFFIX,s.appreports.net,REJECT
 DOMAIN-SUFFIX,s.click.aliexpress.com,REJECT
 DOMAIN-SUFFIX,s.dmmew.com,REJECT
+DOMAIN-SUFFIX,s.onlinharshmadia.com,REJECT
 DOMAIN-SUFFIX,s.uuidksinc.net,REJECT
 DOMAIN-SUFFIX,s20dh7e9dh.com,REJECT
 DOMAIN-SUFFIX,s2d6.com,REJECT

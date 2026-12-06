@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-05 05:25:55
-# Total Domains: 7,491
+# Last Updated: 2026-12-06 05:00:57
+# Total Domains: 7,494
 # ==========================================
 0001-metrics1-data-hicloud-com.geac.dbankedge.cn CNAME .
 0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn CNAME .
@@ -912,6 +912,8 @@ adserver.twitpic.com CNAME .
 adserver.virginmedia.com CNAME .
 adserver.waggonerguide.com CNAME .
 adserver01.de CNAME .
+adserver1-images.backbeatmedia.com CNAME .
+adserver1.backbeatmedia.com CNAME .
 adserverplus.com CNAME .
 adserverpub.com CNAME .
 adserversolutions.com CNAME .
@@ -1559,7 +1561,6 @@ ba-ad-lgsmartad-com.aws-prd.net CNAME .
 ba-info-lgsmartad-com.aws-prd.net CNAME .
 ba-rdx2-lgtvsdp-com.aws-prd.net CNAME .
 ba.afl.rakuten.co.jp CNAME .
-backbeatmedia.com CNAME .
 backtension.com CNAME .
 bagave.com CNAME .
 bagsurprise.com CNAME .
@@ -1804,6 +1805,7 @@ bugpuk.ru CNAME .
 bugreport.pt.xiaomi.com CNAME .
 bugreport.xiaomi.net CNAME .
 bugs.firebat.prime-video.amazon.dev CNAME .
+bullseye.backbeatmedia.com CNAME .
 business-api.tiktok.com CNAME .
 business.samsungusa.com CNAME .
 buysellads.com CNAME .
@@ -5963,6 +5965,7 @@ s.amazon-adsystem.com CNAME .
 s.appreports.net CNAME .
 s.click.aliexpress.com CNAME .
 s.dmmew.com CNAME .
+s.onlinharshmadia.com CNAME .
 s.uuidksinc.net CNAME .
 s20dh7e9dh.com CNAME .
 s2d6.com CNAME .

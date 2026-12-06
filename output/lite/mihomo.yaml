@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-05 05:25:55
-# Total Domains: 7,491
+# Last Updated: 2026-12-06 05:00:57
+# Total Domains: 7,494
 # ==========================================
 payload:
   - DOMAIN-SUFFIX,0001-metrics1-data-hicloud-com.geac.dbankedge.cn
@@ -913,6 +913,8 @@ payload:
   - DOMAIN-SUFFIX,adserver.virginmedia.com
   - DOMAIN-SUFFIX,adserver.waggonerguide.com
   - DOMAIN-SUFFIX,adserver01.de
+  - DOMAIN-SUFFIX,adserver1-images.backbeatmedia.com
+  - DOMAIN-SUFFIX,adserver1.backbeatmedia.com
   - DOMAIN-SUFFIX,adserverplus.com
   - DOMAIN-SUFFIX,adserverpub.com
   - DOMAIN-SUFFIX,adserversolutions.com
@@ -1560,7 +1562,6 @@ payload:
   - DOMAIN-SUFFIX,ba-info-lgsmartad-com.aws-prd.net
   - DOMAIN-SUFFIX,ba-rdx2-lgtvsdp-com.aws-prd.net
   - DOMAIN-SUFFIX,ba.afl.rakuten.co.jp
-  - DOMAIN-SUFFIX,backbeatmedia.com
   - DOMAIN-SUFFIX,backtension.com
   - DOMAIN-SUFFIX,bagave.com
   - DOMAIN-SUFFIX,bagsurprise.com
@@ -1805,6 +1806,7 @@ payload:
   - DOMAIN-SUFFIX,bugreport.pt.xiaomi.com
   - DOMAIN-SUFFIX,bugreport.xiaomi.net
   - DOMAIN-SUFFIX,bugs.firebat.prime-video.amazon.dev
+  - DOMAIN-SUFFIX,bullseye.backbeatmedia.com
   - DOMAIN-SUFFIX,business-api.tiktok.com
   - DOMAIN-SUFFIX,business.samsungusa.com
   - DOMAIN-SUFFIX,buysellads.com
@@ -5964,6 +5966,7 @@ payload:
   - DOMAIN-SUFFIX,s.appreports.net
   - DOMAIN-SUFFIX,s.click.aliexpress.com
   - DOMAIN-SUFFIX,s.dmmew.com
+  - DOMAIN-SUFFIX,s.onlinharshmadia.com
   - DOMAIN-SUFFIX,s.uuidksinc.net
   - DOMAIN-SUFFIX,s20dh7e9dh.com
   - DOMAIN-SUFFIX,s2d6.com

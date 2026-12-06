@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-05 05:25:55
-# Total Domains: 7,491
+# Last Updated: 2026-12-06 05:00:57
+# Total Domains: 7,494
 # ==========================================
 *.0001-metrics1-data-hicloud-com.geac.dbankedge.cn
 *.0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
@@ -912,6 +912,8 @@
 *.adserver.virginmedia.com
 *.adserver.waggonerguide.com
 *.adserver01.de
+*.adserver1-images.backbeatmedia.com
+*.adserver1.backbeatmedia.com
 *.adserverplus.com
 *.adserverpub.com
 *.adserversolutions.com
@@ -1559,7 +1561,6 @@
 *.ba-info-lgsmartad-com.aws-prd.net
 *.ba-rdx2-lgtvsdp-com.aws-prd.net
 *.ba.afl.rakuten.co.jp
-*.backbeatmedia.com
 *.backtension.com
 *.bagave.com
 *.bagsurprise.com
@@ -1804,6 +1805,7 @@
 *.bugreport.pt.xiaomi.com
 *.bugreport.xiaomi.net
 *.bugs.firebat.prime-video.amazon.dev
+*.bullseye.backbeatmedia.com
 *.business-api.tiktok.com
 *.business.samsungusa.com
 *.buysellads.com
@@ -5963,6 +5965,7 @@
 *.s.appreports.net
 *.s.click.aliexpress.com
 *.s.dmmew.com
+*.s.onlinharshmadia.com
 *.s.uuidksinc.net
 *.s20dh7e9dh.com
 *.s2d6.com

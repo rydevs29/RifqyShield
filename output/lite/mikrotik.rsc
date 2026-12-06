@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-05 05:25:55
-# Total Domains: 7,491
+# Last Updated: 2026-12-06 05:00:57
+# Total Domains: 7,494
 # ==========================================
 /ip dns static
 add name="0001-metrics1-data-hicloud-com.geac.dbankedge.cn" address=0.0.0.0
@@ -913,6 +913,8 @@ add name="adserver.twitpic.com" address=0.0.0.0
 add name="adserver.virginmedia.com" address=0.0.0.0
 add name="adserver.waggonerguide.com" address=0.0.0.0
 add name="adserver01.de" address=0.0.0.0
+add name="adserver1-images.backbeatmedia.com" address=0.0.0.0
+add name="adserver1.backbeatmedia.com" address=0.0.0.0
 add name="adserverplus.com" address=0.0.0.0
 add name="adserverpub.com" address=0.0.0.0
 add name="adserversolutions.com" address=0.0.0.0
@@ -1560,7 +1562,6 @@ add name="ba-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="ba-info-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="ba-rdx2-lgtvsdp-com.aws-prd.net" address=0.0.0.0
 add name="ba.afl.rakuten.co.jp" address=0.0.0.0
-add name="backbeatmedia.com" address=0.0.0.0
 add name="backtension.com" address=0.0.0.0
 add name="bagave.com" address=0.0.0.0
 add name="bagsurprise.com" address=0.0.0.0
@@ -1805,6 +1806,7 @@ add name="bugpuk.ru" address=0.0.0.0
 add name="bugreport.pt.xiaomi.com" address=0.0.0.0
 add name="bugreport.xiaomi.net" address=0.0.0.0
 add name="bugs.firebat.prime-video.amazon.dev" address=0.0.0.0
+add name="bullseye.backbeatmedia.com" address=0.0.0.0
 add name="business-api.tiktok.com" address=0.0.0.0
 add name="business.samsungusa.com" address=0.0.0.0
 add name="buysellads.com" address=0.0.0.0
@@ -5964,6 +5966,7 @@ add name="s.amazon-adsystem.com" address=0.0.0.0
 add name="s.appreports.net" address=0.0.0.0
 add name="s.click.aliexpress.com" address=0.0.0.0
 add name="s.dmmew.com" address=0.0.0.0
+add name="s.onlinharshmadia.com" address=0.0.0.0
 add name="s.uuidksinc.net" address=0.0.0.0
 add name="s20dh7e9dh.com" address=0.0.0.0
 add name="s2d6.com" address=0.0.0.0

@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-05 05:25:55
-# Total Domains: 7,491
+# Last Updated: 2026-12-06 05:00:57
+# Total Domains: 7,494
 # ==========================================
 127.0.0.1 localhost
 ::1 localhost
@@ -914,6 +914,8 @@
 0.0.0.0 adserver.virginmedia.com
 0.0.0.0 adserver.waggonerguide.com
 0.0.0.0 adserver01.de
+0.0.0.0 adserver1-images.backbeatmedia.com
+0.0.0.0 adserver1.backbeatmedia.com
 0.0.0.0 adserverplus.com
 0.0.0.0 adserverpub.com
 0.0.0.0 adserversolutions.com
@@ -1561,7 +1563,6 @@
 0.0.0.0 ba-info-lgsmartad-com.aws-prd.net
 0.0.0.0 ba-rdx2-lgtvsdp-com.aws-prd.net
 0.0.0.0 ba.afl.rakuten.co.jp
-0.0.0.0 backbeatmedia.com
 0.0.0.0 backtension.com
 0.0.0.0 bagave.com
 0.0.0.0 bagsurprise.com
@@ -1806,6 +1807,7 @@
 0.0.0.0 bugreport.pt.xiaomi.com
 0.0.0.0 bugreport.xiaomi.net
 0.0.0.0 bugs.firebat.prime-video.amazon.dev
+0.0.0.0 bullseye.backbeatmedia.com
 0.0.0.0 business-api.tiktok.com
 0.0.0.0 business.samsungusa.com
 0.0.0.0 buysellads.com
@@ -5965,6 +5967,7 @@
 0.0.0.0 s.appreports.net
 0.0.0.0 s.click.aliexpress.com
 0.0.0.0 s.dmmew.com
+0.0.0.0 s.onlinharshmadia.com
 0.0.0.0 s.uuidksinc.net
 0.0.0.0 s20dh7e9dh.com
 0.0.0.0 s2d6.com

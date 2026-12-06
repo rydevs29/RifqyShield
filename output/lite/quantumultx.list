@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-05 05:25:55
-# Total Domains: 7,491
+# Last Updated: 2026-12-06 05:00:57
+# Total Domains: 7,494
 # ==========================================
 HOST-SUFFIX,0001-metrics1-data-hicloud-com.geac.dbankedge.cn,reject
 HOST-SUFFIX,0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn,reject
@@ -912,6 +912,8 @@ HOST-SUFFIX,adserver.twitpic.com,reject
 HOST-SUFFIX,adserver.virginmedia.com,reject
 HOST-SUFFIX,adserver.waggonerguide.com,reject
 HOST-SUFFIX,adserver01.de,reject
+HOST-SUFFIX,adserver1-images.backbeatmedia.com,reject
+HOST-SUFFIX,adserver1.backbeatmedia.com,reject
 HOST-SUFFIX,adserverplus.com,reject
 HOST-SUFFIX,adserverpub.com,reject
 HOST-SUFFIX,adserversolutions.com,reject
@@ -1559,7 +1561,6 @@ HOST-SUFFIX,ba-ad-lgsmartad-com.aws-prd.net,reject
 HOST-SUFFIX,ba-info-lgsmartad-com.aws-prd.net,reject
 HOST-SUFFIX,ba-rdx2-lgtvsdp-com.aws-prd.net,reject
 HOST-SUFFIX,ba.afl.rakuten.co.jp,reject
-HOST-SUFFIX,backbeatmedia.com,reject
 HOST-SUFFIX,backtension.com,reject
 HOST-SUFFIX,bagave.com,reject
 HOST-SUFFIX,bagsurprise.com,reject
@@ -1804,6 +1805,7 @@ HOST-SUFFIX,bugpuk.ru,reject
 HOST-SUFFIX,bugreport.pt.xiaomi.com,reject
 HOST-SUFFIX,bugreport.xiaomi.net,reject
 HOST-SUFFIX,bugs.firebat.prime-video.amazon.dev,reject
+HOST-SUFFIX,bullseye.backbeatmedia.com,reject
 HOST-SUFFIX,business-api.tiktok.com,reject
 HOST-SUFFIX,business.samsungusa.com,reject
 HOST-SUFFIX,buysellads.com,reject
@@ -5963,6 +5965,7 @@ HOST-SUFFIX,s.amazon-adsystem.com,reject
 HOST-SUFFIX,s.appreports.net,reject
 HOST-SUFFIX,s.click.aliexpress.com,reject
 HOST-SUFFIX,s.dmmew.com,reject
+HOST-SUFFIX,s.onlinharshmadia.com,reject
 HOST-SUFFIX,s.uuidksinc.net,reject
 HOST-SUFFIX,s20dh7e9dh.com,reject
 HOST-SUFFIX,s2d6.com,reject
