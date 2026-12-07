@@ -1,5 +1,5 @@
 # Title: RifqyShield Mobile-id
-# Last Updated: 2026-12-06 05:01:11
+# Last Updated: 2026-12-07 05:26:47
 # Total Domains: 1,231
 # ==========================================
 /ip dns static

@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-06 05:00:57
-# Total Domains: 7,494
+# Last Updated: 2026-12-07 05:26:37
+# Total Domains: 7,495
 # ==========================================
 127.0.0.1 localhost
 ::1 localhost
@@ -51,6 +51,7 @@
 0.0.0.0 a-ring-fallback.msedge.net
 0.0.0.0 a-ring.msedge.net
 0.0.0.0 a.bestcontentfood.top
+0.0.0.0 a.gdfsnt.com
 0.0.0.0 a.hl.mi.com
 0.0.0.0 a.market.xiaomi.com
 0.0.0.0 a.mktw.net

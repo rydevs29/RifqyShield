@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-06 05:00:57
-# Total Domains: 7,494
+# Last Updated: 2026-12-07 05:26:37
+# Total Domains: 7,495
 # ==========================================
 /ip dns static
 add name="0001-metrics1-data-hicloud-com.geac.dbankedge.cn" address=0.0.0.0
@@ -50,6 +50,7 @@ add name="a-ads.com" address=0.0.0.0
 add name="a-ring-fallback.msedge.net" address=0.0.0.0
 add name="a-ring.msedge.net" address=0.0.0.0
 add name="a.bestcontentfood.top" address=0.0.0.0
+add name="a.gdfsnt.com" address=0.0.0.0
 add name="a.hl.mi.com" address=0.0.0.0
 add name="a.market.xiaomi.com" address=0.0.0.0
 add name="a.mktw.net" address=0.0.0.0
