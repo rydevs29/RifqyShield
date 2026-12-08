@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-07 05:26:37
-# Total Domains: 7,495
+# Last Updated: 2026-12-08 09:10:41
+# Total Domains: 7,474
 # ==========================================
 /ip dns static
 add name="0001-metrics1-data-hicloud-com.geac.dbankedge.cn" address=0.0.0.0
@@ -2316,27 +2316,6 @@ add name="confiant-integrations.net" address=0.0.0.0
 add name="confiant.msn.com" address=0.0.0.0
 add name="confidencetalks.com" address=0.0.0.0
 add name="configv2.unityads.unity3d.com" address=0.0.0.0
-add name="conn-service-cn-03.allawntech.com" address=0.0.0.0
-add name="conn-service-cn-04.allawntech.com" address=0.0.0.0
-add name="conn-service-cn-05.allawntech.com" address=0.0.0.0
-add name="conn-service-cn-07.allawntech.com" address=0.0.0.0
-add name="conn-service-cn-08.allawntech.com" address=0.0.0.0
-add name="conn-service-eu-03.allawnos.com" address=0.0.0.0
-add name="conn-service-eu-04.allawnos.com" address=0.0.0.0
-add name="conn-service-eu-05.allawnos.com" address=0.0.0.0
-add name="conn-service-eu-07.allawnos.com" address=0.0.0.0
-add name="conn-service-eu-08.allawnos.com" address=0.0.0.0
-add name="conn-service-gl-01.allawntech.com" address=0.0.0.0
-add name="conn-service-in-03.allawnos.com" address=0.0.0.0
-add name="conn-service-in-04.allawnos.com" address=0.0.0.0
-add name="conn-service-in-05.allawnos.com" address=0.0.0.0
-add name="conn-service-in-07.allawnos.com" address=0.0.0.0
-add name="conn-service-in-08.allawnos.com" address=0.0.0.0
-add name="conn-service-us-03.allawnos.com" address=0.0.0.0
-add name="conn-service-us-04.allawnos.com" address=0.0.0.0
-add name="conn-service-us-05.allawnos.com" address=0.0.0.0
-add name="conn-service-us-07.allawnos.com" address=0.0.0.0
-add name="conn-service-us-08.allawnos.com" address=0.0.0.0
 add name="conn1.coloros.com" address=0.0.0.0
 add name="conn2.coloros.com" address=0.0.0.0
 add name="conn3.coloros.com" address=0.0.0.0
