@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-09 08:46:26
-# Total Domains: 7,474
+# Last Updated: 2026-12-10 12:16:23
+# Total Domains: 7,475
 # ==========================================
 127.0.0.1 localhost
 ::1 localhost
@@ -1395,7 +1395,6 @@
 0.0.0.0 appconf-sgp.heytapdl.com
 0.0.0.0 appconf.heytapdownload.com
 0.0.0.0 applab-sdk.amazon.com
-0.0.0.0 applemediaservices.com
 0.0.0.0 applicationinsights.azure.com
 0.0.0.0 applicationinsights.microsoft.com
 0.0.0.0 applog-bd-jp.feishu.cn.ttdns2.com
@@ -2874,6 +2873,7 @@
 0.0.0.0 fastclick.com
 0.0.0.0 fastclick.com.edgesuite.net
 0.0.0.0 fastclick.net
+0.0.0.0 fastertrain.com
 0.0.0.0 fastly-insights.com
 0.0.0.0 faultycanvas.com
 0.0.0.0 fave.co
@@ -3890,6 +3890,7 @@
 0.0.0.0 liftdna.com
 0.0.0.0 ligatus.com
 0.0.0.0 ligatus.de
+0.0.0.0 lighteatery.com
 0.0.0.0 lightspeedcash.com
 0.0.0.0 lightstep.medium.systems
 0.0.0.0 lijit.com

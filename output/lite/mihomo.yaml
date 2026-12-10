@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-09 08:46:26
-# Total Domains: 7,474
+# Last Updated: 2026-12-10 12:16:23
+# Total Domains: 7,475
 # ==========================================
 payload:
   - DOMAIN-SUFFIX,0001-metrics1-data-hicloud-com.geac.dbankedge.cn
@@ -1394,7 +1394,6 @@ payload:
   - DOMAIN-SUFFIX,appconf-sgp.heytapdl.com
   - DOMAIN-SUFFIX,appconf.heytapdownload.com
   - DOMAIN-SUFFIX,applab-sdk.amazon.com
-  - DOMAIN-SUFFIX,applemediaservices.com
   - DOMAIN-SUFFIX,applicationinsights.azure.com
   - DOMAIN-SUFFIX,applicationinsights.microsoft.com
   - DOMAIN-SUFFIX,applog-bd-jp.feishu.cn.ttdns2.com
@@ -2873,6 +2872,7 @@ payload:
   - DOMAIN-SUFFIX,fastclick.com
   - DOMAIN-SUFFIX,fastclick.com.edgesuite.net
   - DOMAIN-SUFFIX,fastclick.net
+  - DOMAIN-SUFFIX,fastertrain.com
   - DOMAIN-SUFFIX,fastly-insights.com
   - DOMAIN-SUFFIX,faultycanvas.com
   - DOMAIN-SUFFIX,fave.co
@@ -3889,6 +3889,7 @@ payload:
   - DOMAIN-SUFFIX,liftdna.com
   - DOMAIN-SUFFIX,ligatus.com
   - DOMAIN-SUFFIX,ligatus.de
+  - DOMAIN-SUFFIX,lighteatery.com
   - DOMAIN-SUFFIX,lightspeedcash.com
   - DOMAIN-SUFFIX,lightstep.medium.systems
   - DOMAIN-SUFFIX,lijit.com

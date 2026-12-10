@@ -1389,7 +1389,6 @@ appconf-ocs-us.heytapdl.com
 appconf-sgp.heytapdl.com
 appconf.heytapdownload.com
 applab-sdk.amazon.com
-applemediaservices.com
 applicationinsights.azure.com
 applicationinsights.microsoft.com
 applog-bd-jp.feishu.cn.ttdns2.com
@@ -2868,6 +2867,7 @@ fast.samsungsingapore.demdex.net
 fastclick.com
 fastclick.com.edgesuite.net
 fastclick.net
+fastertrain.com
 fastly-insights.com
 faultycanvas.com
 fave.co
@@ -3884,6 +3884,7 @@ lifeimpressions.net
 liftdna.com
 ligatus.com
 ligatus.de
+lighteatery.com
 lightspeedcash.com
 lightstep.medium.systems
 lijit.com

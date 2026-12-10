@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-09 08:46:26
-# Total Domains: 7,474
+# Last Updated: 2026-12-10 12:16:23
+# Total Domains: 7,475
 # ==========================================
 *.0001-metrics1-data-hicloud-com.geac.dbankedge.cn
 *.0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
@@ -1393,7 +1393,6 @@
 *.appconf-sgp.heytapdl.com
 *.appconf.heytapdownload.com
 *.applab-sdk.amazon.com
-*.applemediaservices.com
 *.applicationinsights.azure.com
 *.applicationinsights.microsoft.com
 *.applog-bd-jp.feishu.cn.ttdns2.com
@@ -2872,6 +2871,7 @@
 *.fastclick.com
 *.fastclick.com.edgesuite.net
 *.fastclick.net
+*.fastertrain.com
 *.fastly-insights.com
 *.faultycanvas.com
 *.fave.co
@@ -3888,6 +3888,7 @@
 *.liftdna.com
 *.ligatus.com
 *.ligatus.de
+*.lighteatery.com
 *.lightspeedcash.com
 *.lightstep.medium.systems
 *.lijit.com

@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-09 08:46:26
-# Total Domains: 7,474
+# Last Updated: 2026-12-10 12:16:23
+# Total Domains: 7,475
 # ==========================================
 0001-metrics1-data-hicloud-com.geac.dbankedge.cn CNAME .
 0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn CNAME .
@@ -1393,7 +1393,6 @@ appconf-ocs-us.heytapdl.com CNAME .
 appconf-sgp.heytapdl.com CNAME .
 appconf.heytapdownload.com CNAME .
 applab-sdk.amazon.com CNAME .
-applemediaservices.com CNAME .
 applicationinsights.azure.com CNAME .
 applicationinsights.microsoft.com CNAME .
 applog-bd-jp.feishu.cn.ttdns2.com CNAME .
@@ -2872,6 +2871,7 @@ fast.samsungsingapore.demdex.net CNAME .
 fastclick.com CNAME .
 fastclick.com.edgesuite.net CNAME .
 fastclick.net CNAME .
+fastertrain.com CNAME .
 fastly-insights.com CNAME .
 faultycanvas.com CNAME .
 fave.co CNAME .
@@ -3888,6 +3888,7 @@ lifeimpressions.net CNAME .
 liftdna.com CNAME .
 ligatus.com CNAME .
 ligatus.de CNAME .
+lighteatery.com CNAME .
 lightspeedcash.com CNAME .
 lightstep.medium.systems CNAME .
 lijit.com CNAME .

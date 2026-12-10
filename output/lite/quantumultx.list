@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-09 08:46:26
-# Total Domains: 7,474
+# Last Updated: 2026-12-10 12:16:23
+# Total Domains: 7,475
 # ==========================================
 HOST-SUFFIX,0001-metrics1-data-hicloud-com.geac.dbankedge.cn,reject
 HOST-SUFFIX,0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn,reject
@@ -1393,7 +1393,6 @@ HOST-SUFFIX,appconf-ocs-us.heytapdl.com,reject
 HOST-SUFFIX,appconf-sgp.heytapdl.com,reject
 HOST-SUFFIX,appconf.heytapdownload.com,reject
 HOST-SUFFIX,applab-sdk.amazon.com,reject
-HOST-SUFFIX,applemediaservices.com,reject
 HOST-SUFFIX,applicationinsights.azure.com,reject
 HOST-SUFFIX,applicationinsights.microsoft.com,reject
 HOST-SUFFIX,applog-bd-jp.feishu.cn.ttdns2.com,reject
@@ -2872,6 +2871,7 @@ HOST-SUFFIX,fast.samsungsingapore.demdex.net,reject
 HOST-SUFFIX,fastclick.com,reject
 HOST-SUFFIX,fastclick.com.edgesuite.net,reject
 HOST-SUFFIX,fastclick.net,reject
+HOST-SUFFIX,fastertrain.com,reject
 HOST-SUFFIX,fastly-insights.com,reject
 HOST-SUFFIX,faultycanvas.com,reject
 HOST-SUFFIX,fave.co,reject
@@ -3888,6 +3888,7 @@ HOST-SUFFIX,lifeimpressions.net,reject
 HOST-SUFFIX,liftdna.com,reject
 HOST-SUFFIX,ligatus.com,reject
 HOST-SUFFIX,ligatus.de,reject
+HOST-SUFFIX,lighteatery.com,reject
 HOST-SUFFIX,lightspeedcash.com,reject
 HOST-SUFFIX,lightstep.medium.systems,reject
 HOST-SUFFIX,lijit.com,reject

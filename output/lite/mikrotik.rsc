@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-09 08:46:26
-# Total Domains: 7,474
+# Last Updated: 2026-12-10 12:16:23
+# Total Domains: 7,475
 # ==========================================
 /ip dns static
 add name="0001-metrics1-data-hicloud-com.geac.dbankedge.cn" address=0.0.0.0
@@ -1394,7 +1394,6 @@ add name="appconf-ocs-us.heytapdl.com" address=0.0.0.0
 add name="appconf-sgp.heytapdl.com" address=0.0.0.0
 add name="appconf.heytapdownload.com" address=0.0.0.0
 add name="applab-sdk.amazon.com" address=0.0.0.0
-add name="applemediaservices.com" address=0.0.0.0
 add name="applicationinsights.azure.com" address=0.0.0.0
 add name="applicationinsights.microsoft.com" address=0.0.0.0
 add name="applog-bd-jp.feishu.cn.ttdns2.com" address=0.0.0.0
@@ -2873,6 +2872,7 @@ add name="fast.samsungsingapore.demdex.net" address=0.0.0.0
 add name="fastclick.com" address=0.0.0.0
 add name="fastclick.com.edgesuite.net" address=0.0.0.0
 add name="fastclick.net" address=0.0.0.0
+add name="fastertrain.com" address=0.0.0.0
 add name="fastly-insights.com" address=0.0.0.0
 add name="faultycanvas.com" address=0.0.0.0
 add name="fave.co" address=0.0.0.0
@@ -3889,6 +3889,7 @@ add name="lifeimpressions.net" address=0.0.0.0
 add name="liftdna.com" address=0.0.0.0
 add name="ligatus.com" address=0.0.0.0
 add name="ligatus.de" address=0.0.0.0
+add name="lighteatery.com" address=0.0.0.0
 add name="lightspeedcash.com" address=0.0.0.0
 add name="lightstep.medium.systems" address=0.0.0.0
 add name="lijit.com" address=0.0.0.0
