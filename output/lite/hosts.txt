@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-10 12:16:23
-# Total Domains: 7,475
+# Last Updated: 2026-12-11 12:58:44
+# Total Domains: 7,469
 # ==========================================
 127.0.0.1 localhost
 ::1 localhost
@@ -364,7 +364,6 @@
 0.0.0.0 adcel.co
 0.0.0.0 adcell.de
 0.0.0.0 adcenter.net
-0.0.0.0 adclick.com
 0.0.0.0 adclient1.tucows.com
 0.0.0.0 adcolony.com
 0.0.0.0 adcomplete.com
@@ -907,7 +906,6 @@
 0.0.0.0 adserver.pubtech.amazon.dev
 0.0.0.0 adserver.sanomawsoy.fi
 0.0.0.0 adserver.sciflicks.com
-0.0.0.0 adserver.scr.sk
 0.0.0.0 adserver.smgfiles.com
 0.0.0.0 adserver.trojaner-info.de
 0.0.0.0 adserver.tupolska.com
@@ -927,6 +925,7 @@
 0.0.0.0 adservingfront.com
 0.0.0.0 adservrs.com
 0.0.0.0 adservrs.com.edgekey.net
+0.0.0.0 adsfac.eu
 0.0.0.0 adsfac.net
 0.0.0.0 adsfs-sdkconfig.heytapimage.com
 0.0.0.0 adsfs.oppomobile.com
@@ -1183,7 +1182,6 @@
 0.0.0.0 amazingcounters.com
 0.0.0.0 amazon-adsystem.com
 0.0.0.0 americash.com
-0.0.0.0 amidsttruly.com
 0.0.0.0 ampscamp.net
 0.0.0.0 amung.us
 0.0.0.0 analytics-api.samsunghealthcn.com
@@ -1240,6 +1238,7 @@
 0.0.0.0 analytics.cloudron.io
 0.0.0.0 analytics.csasecurityapp.com
 0.0.0.0 analytics.ext.go-tellm.com
+0.0.0.0 analytics.falais.com
 0.0.0.0 analytics.ff.avast.sec.miui.com
 0.0.0.0 analytics.google.com
 0.0.0.0 analytics.htmedia.in
@@ -1655,7 +1654,6 @@
 0.0.0.0 belstat.nl
 0.0.0.0 benefits.sovendus.com
 0.0.0.0 benfly.net
-0.0.0.0 berp.com
 0.0.0.0 berrytots.com
 0.0.0.0 bespoke.iln8.net
 0.0.0.0 bestboundary.com
@@ -1982,7 +1980,6 @@
 0.0.0.0 child.sec.miui.com
 0.0.0.0 childlikecrowd.com
 0.0.0.0 chillingtofu.com
-0.0.0.0 chitika.net
 0.0.0.0 chong.sec.miui.com
 0.0.0.0 chubbycreature.com
 0.0.0.0 ci-ad-lgsmartad-com.aws-prd.net
@@ -2306,7 +2303,6 @@
 0.0.0.0 compactbanner.com
 0.0.0.0 comparereaction.com
 0.0.0.0 compilework.com
-0.0.0.0 comprabanner.it
 0.0.0.0 conditionchange.com
 0.0.0.0 conductrics.com
 0.0.0.0 conf-in-dc.heytapdl.com
@@ -2543,7 +2539,6 @@
 0.0.0.0 diagnostics.apple.com.akadns.net
 0.0.0.0 diagnostics.office.com
 0.0.0.0 dianomi.com
-0.0.0.0 dicecandies.com
 0.0.0.0 didtheyreadit.com
 0.0.0.0 digestiondrawer.com
 0.0.0.0 digital-ads.s3.amazonaws.com
@@ -4701,6 +4696,7 @@
 0.0.0.0 monkeyapes.com
 0.0.0.0 monsterpops.com
 0.0.0.0 mookie1.com
+0.0.0.0 moonwager.com
 0.0.0.0 mopub.com
 0.0.0.0 morefolks.com
 0.0.0.0 motionlessmeeting.com
@@ -5432,7 +5428,6 @@
 0.0.0.0 pr-info-lgsmartad-com.aws-prd.net
 0.0.0.0 pr-rdx2-lgtvsdp-com.aws-prd.net
 0.0.0.0 pr-star.de
-0.0.0.0 praddpro.de
 0.0.0.0 prchecker.info
 0.0.0.0 prd-qlik-telemetry.servicebus.windows.net
 0.0.0.0 prd-usw2-requestattribution-iad.apple.com
@@ -6218,7 +6213,6 @@
 0.0.0.0 sidebar-apps-eu.allawnos.com
 0.0.0.0 sidebar-apps-in.allawnos.com
 0.0.0.0 sidebar-apps-sg.allawnos.com
-0.0.0.0 sidebar.angelfire.com
 0.0.0.0 signalayer.com
 0.0.0.0 signalszone.com
 0.0.0.0 sillyscrew.com

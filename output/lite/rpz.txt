@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-10 12:16:23
-# Total Domains: 7,475
+# Last Updated: 2026-12-11 12:58:44
+# Total Domains: 7,469
 # ==========================================
 0001-metrics1-data-hicloud-com.geac.dbankedge.cn CNAME .
 0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn CNAME .
@@ -362,7 +362,6 @@ adcast.deviantart.com CNAME .
 adcel.co CNAME .
 adcell.de CNAME .
 adcenter.net CNAME .
-adclick.com CNAME .
 adclient1.tucows.com CNAME .
 adcolony.com CNAME .
 adcomplete.com CNAME .
@@ -905,7 +904,6 @@ adserver.pressboard.ca CNAME .
 adserver.pubtech.amazon.dev CNAME .
 adserver.sanomawsoy.fi CNAME .
 adserver.sciflicks.com CNAME .
-adserver.scr.sk CNAME .
 adserver.smgfiles.com CNAME .
 adserver.trojaner-info.de CNAME .
 adserver.tupolska.com CNAME .
@@ -925,6 +923,7 @@ adserving.unibet.com CNAME .
 adservingfront.com CNAME .
 adservrs.com CNAME .
 adservrs.com.edgekey.net CNAME .
+adsfac.eu CNAME .
 adsfac.net CNAME .
 adsfs-sdkconfig.heytapimage.com CNAME .
 adsfs.oppomobile.com CNAME .
@@ -1181,7 +1180,6 @@ am-rdx2-lgtvsdp-com.aws-prd.net CNAME .
 amazingcounters.com CNAME .
 amazon-adsystem.com CNAME .
 americash.com CNAME .
-amidsttruly.com CNAME .
 ampscamp.net CNAME .
 amung.us CNAME .
 analytics-api.samsunghealthcn.com CNAME .
@@ -1238,6 +1236,7 @@ analytics.bitrix.info CNAME .
 analytics.cloudron.io CNAME .
 analytics.csasecurityapp.com CNAME .
 analytics.ext.go-tellm.com CNAME .
+analytics.falais.com CNAME .
 analytics.ff.avast.sec.miui.com CNAME .
 analytics.google.com CNAME .
 analytics.htmedia.in CNAME .
@@ -1653,7 +1652,6 @@ belstat.com CNAME .
 belstat.nl CNAME .
 benefits.sovendus.com CNAME .
 benfly.net CNAME .
-berp.com CNAME .
 berrytots.com CNAME .
 bespoke.iln8.net CNAME .
 bestboundary.com CNAME .
@@ -1980,7 +1978,6 @@ cherriescare.com CNAME .
 child.sec.miui.com CNAME .
 childlikecrowd.com CNAME .
 chillingtofu.com CNAME .
-chitika.net CNAME .
 chong.sec.miui.com CNAME .
 chubbycreature.com CNAME .
 ci-ad-lgsmartad-com.aws-prd.net CNAME .
@@ -2304,7 +2301,6 @@ communications.melitaltd.com CNAME .
 compactbanner.com CNAME .
 comparereaction.com CNAME .
 compilework.com CNAME .
-comprabanner.it CNAME .
 conditionchange.com CNAME .
 conductrics.com CNAME .
 conf-in-dc.heytapdl.com CNAME .
@@ -2541,7 +2537,6 @@ diagnostics.apple.com CNAME .
 diagnostics.apple.com.akadns.net CNAME .
 diagnostics.office.com CNAME .
 dianomi.com CNAME .
-dicecandies.com CNAME .
 didtheyreadit.com CNAME .
 digestiondrawer.com CNAME .
 digital-ads.s3.amazonaws.com CNAME .
@@ -4699,6 +4694,7 @@ monitor.scf.pt.xiaomi.com CNAME .
 monkeyapes.com CNAME .
 monsterpops.com CNAME .
 mookie1.com CNAME .
+moonwager.com CNAME .
 mopub.com CNAME .
 morefolks.com CNAME .
 motionlessmeeting.com CNAME .
@@ -5430,7 +5426,6 @@ pr-ad-lgsmartad-com.aws-prd.net CNAME .
 pr-info-lgsmartad-com.aws-prd.net CNAME .
 pr-rdx2-lgtvsdp-com.aws-prd.net CNAME .
 pr-star.de CNAME .
-praddpro.de CNAME .
 prchecker.info CNAME .
 prd-qlik-telemetry.servicebus.windows.net CNAME .
 prd-usw2-requestattribution-iad.apple.com CNAME .
@@ -6216,7 +6211,6 @@ sicksmash.com CNAME .
 sidebar-apps-eu.allawnos.com CNAME .
 sidebar-apps-in.allawnos.com CNAME .
 sidebar-apps-sg.allawnos.com CNAME .
-sidebar.angelfire.com CNAME .
 signalayer.com CNAME .
 signalszone.com CNAME .
 sillyscrew.com CNAME .

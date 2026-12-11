@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-10 12:16:23
-# Total Domains: 7,475
+# Last Updated: 2026-12-11 12:58:44
+# Total Domains: 7,469
 # ==========================================
 payload:
   - DOMAIN-SUFFIX,0001-metrics1-data-hicloud-com.geac.dbankedge.cn
@@ -363,7 +363,6 @@ payload:
   - DOMAIN-SUFFIX,adcel.co
   - DOMAIN-SUFFIX,adcell.de
   - DOMAIN-SUFFIX,adcenter.net
-  - DOMAIN-SUFFIX,adclick.com
   - DOMAIN-SUFFIX,adclient1.tucows.com
   - DOMAIN-SUFFIX,adcolony.com
   - DOMAIN-SUFFIX,adcomplete.com
@@ -906,7 +905,6 @@ payload:
   - DOMAIN-SUFFIX,adserver.pubtech.amazon.dev
   - DOMAIN-SUFFIX,adserver.sanomawsoy.fi
   - DOMAIN-SUFFIX,adserver.sciflicks.com
-  - DOMAIN-SUFFIX,adserver.scr.sk
   - DOMAIN-SUFFIX,adserver.smgfiles.com
   - DOMAIN-SUFFIX,adserver.trojaner-info.de
   - DOMAIN-SUFFIX,adserver.tupolska.com
@@ -926,6 +924,7 @@ payload:
   - DOMAIN-SUFFIX,adservingfront.com
   - DOMAIN-SUFFIX,adservrs.com
   - DOMAIN-SUFFIX,adservrs.com.edgekey.net
+  - DOMAIN-SUFFIX,adsfac.eu
   - DOMAIN-SUFFIX,adsfac.net
   - DOMAIN-SUFFIX,adsfs-sdkconfig.heytapimage.com
   - DOMAIN-SUFFIX,adsfs.oppomobile.com
@@ -1182,7 +1181,6 @@ payload:
   - DOMAIN-SUFFIX,amazingcounters.com
   - DOMAIN-SUFFIX,amazon-adsystem.com
   - DOMAIN-SUFFIX,americash.com
-  - DOMAIN-SUFFIX,amidsttruly.com
   - DOMAIN-SUFFIX,ampscamp.net
   - DOMAIN-SUFFIX,amung.us
   - DOMAIN-SUFFIX,analytics-api.samsunghealthcn.com
@@ -1239,6 +1237,7 @@ payload:
   - DOMAIN-SUFFIX,analytics.cloudron.io
   - DOMAIN-SUFFIX,analytics.csasecurityapp.com
   - DOMAIN-SUFFIX,analytics.ext.go-tellm.com
+  - DOMAIN-SUFFIX,analytics.falais.com
   - DOMAIN-SUFFIX,analytics.ff.avast.sec.miui.com
   - DOMAIN-SUFFIX,analytics.google.com
   - DOMAIN-SUFFIX,analytics.htmedia.in
@@ -1654,7 +1653,6 @@ payload:
   - DOMAIN-SUFFIX,belstat.nl
   - DOMAIN-SUFFIX,benefits.sovendus.com
   - DOMAIN-SUFFIX,benfly.net
-  - DOMAIN-SUFFIX,berp.com
   - DOMAIN-SUFFIX,berrytots.com
   - DOMAIN-SUFFIX,bespoke.iln8.net
   - DOMAIN-SUFFIX,bestboundary.com
@@ -1981,7 +1979,6 @@ payload:
   - DOMAIN-SUFFIX,child.sec.miui.com
   - DOMAIN-SUFFIX,childlikecrowd.com
   - DOMAIN-SUFFIX,chillingtofu.com
-  - DOMAIN-SUFFIX,chitika.net
   - DOMAIN-SUFFIX,chong.sec.miui.com
   - DOMAIN-SUFFIX,chubbycreature.com
   - DOMAIN-SUFFIX,ci-ad-lgsmartad-com.aws-prd.net
@@ -2305,7 +2302,6 @@ payload:
   - DOMAIN-SUFFIX,compactbanner.com
   - DOMAIN-SUFFIX,comparereaction.com
   - DOMAIN-SUFFIX,compilework.com
-  - DOMAIN-SUFFIX,comprabanner.it
   - DOMAIN-SUFFIX,conditionchange.com
   - DOMAIN-SUFFIX,conductrics.com
   - DOMAIN-SUFFIX,conf-in-dc.heytapdl.com
@@ -2542,7 +2538,6 @@ payload:
   - DOMAIN-SUFFIX,diagnostics.apple.com.akadns.net
   - DOMAIN-SUFFIX,diagnostics.office.com
   - DOMAIN-SUFFIX,dianomi.com
-  - DOMAIN-SUFFIX,dicecandies.com
   - DOMAIN-SUFFIX,didtheyreadit.com
   - DOMAIN-SUFFIX,digestiondrawer.com
   - DOMAIN-SUFFIX,digital-ads.s3.amazonaws.com
@@ -4700,6 +4695,7 @@ payload:
   - DOMAIN-SUFFIX,monkeyapes.com
   - DOMAIN-SUFFIX,monsterpops.com
   - DOMAIN-SUFFIX,mookie1.com
+  - DOMAIN-SUFFIX,moonwager.com
   - DOMAIN-SUFFIX,mopub.com
   - DOMAIN-SUFFIX,morefolks.com
   - DOMAIN-SUFFIX,motionlessmeeting.com
@@ -5431,7 +5427,6 @@ payload:
   - DOMAIN-SUFFIX,pr-info-lgsmartad-com.aws-prd.net
   - DOMAIN-SUFFIX,pr-rdx2-lgtvsdp-com.aws-prd.net
   - DOMAIN-SUFFIX,pr-star.de
-  - DOMAIN-SUFFIX,praddpro.de
   - DOMAIN-SUFFIX,prchecker.info
   - DOMAIN-SUFFIX,prd-qlik-telemetry.servicebus.windows.net
   - DOMAIN-SUFFIX,prd-usw2-requestattribution-iad.apple.com
@@ -6217,7 +6212,6 @@ payload:
   - DOMAIN-SUFFIX,sidebar-apps-eu.allawnos.com
   - DOMAIN-SUFFIX,sidebar-apps-in.allawnos.com
   - DOMAIN-SUFFIX,sidebar-apps-sg.allawnos.com
-  - DOMAIN-SUFFIX,sidebar.angelfire.com
   - DOMAIN-SUFFIX,signalayer.com
   - DOMAIN-SUFFIX,signalszone.com
   - DOMAIN-SUFFIX,sillyscrew.com

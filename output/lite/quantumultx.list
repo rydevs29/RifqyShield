@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-10 12:16:23
-# Total Domains: 7,475
+# Last Updated: 2026-12-11 12:58:44
+# Total Domains: 7,469
 # ==========================================
 HOST-SUFFIX,0001-metrics1-data-hicloud-com.geac.dbankedge.cn,reject
 HOST-SUFFIX,0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn,reject
@@ -362,7 +362,6 @@ HOST-SUFFIX,adcast.deviantart.com,reject
 HOST-SUFFIX,adcel.co,reject
 HOST-SUFFIX,adcell.de,reject
 HOST-SUFFIX,adcenter.net,reject
-HOST-SUFFIX,adclick.com,reject
 HOST-SUFFIX,adclient1.tucows.com,reject
 HOST-SUFFIX,adcolony.com,reject
 HOST-SUFFIX,adcomplete.com,reject
@@ -905,7 +904,6 @@ HOST-SUFFIX,adserver.pressboard.ca,reject
 HOST-SUFFIX,adserver.pubtech.amazon.dev,reject
 HOST-SUFFIX,adserver.sanomawsoy.fi,reject
 HOST-SUFFIX,adserver.sciflicks.com,reject
-HOST-SUFFIX,adserver.scr.sk,reject
 HOST-SUFFIX,adserver.smgfiles.com,reject
 HOST-SUFFIX,adserver.trojaner-info.de,reject
 HOST-SUFFIX,adserver.tupolska.com,reject
@@ -925,6 +923,7 @@ HOST-SUFFIX,adserving.unibet.com,reject
 HOST-SUFFIX,adservingfront.com,reject
 HOST-SUFFIX,adservrs.com,reject
 HOST-SUFFIX,adservrs.com.edgekey.net,reject
+HOST-SUFFIX,adsfac.eu,reject
 HOST-SUFFIX,adsfac.net,reject
 HOST-SUFFIX,adsfs-sdkconfig.heytapimage.com,reject
 HOST-SUFFIX,adsfs.oppomobile.com,reject
@@ -1181,7 +1180,6 @@ HOST-SUFFIX,am-rdx2-lgtvsdp-com.aws-prd.net,reject
 HOST-SUFFIX,amazingcounters.com,reject
 HOST-SUFFIX,amazon-adsystem.com,reject
 HOST-SUFFIX,americash.com,reject
-HOST-SUFFIX,amidsttruly.com,reject
 HOST-SUFFIX,ampscamp.net,reject
 HOST-SUFFIX,amung.us,reject
 HOST-SUFFIX,analytics-api.samsunghealthcn.com,reject
@@ -1238,6 +1236,7 @@ HOST-SUFFIX,analytics.bitrix.info,reject
 HOST-SUFFIX,analytics.cloudron.io,reject
 HOST-SUFFIX,analytics.csasecurityapp.com,reject
 HOST-SUFFIX,analytics.ext.go-tellm.com,reject
+HOST-SUFFIX,analytics.falais.com,reject
 HOST-SUFFIX,analytics.ff.avast.sec.miui.com,reject
 HOST-SUFFIX,analytics.google.com,reject
 HOST-SUFFIX,analytics.htmedia.in,reject
@@ -1653,7 +1652,6 @@ HOST-SUFFIX,belstat.com,reject
 HOST-SUFFIX,belstat.nl,reject
 HOST-SUFFIX,benefits.sovendus.com,reject
 HOST-SUFFIX,benfly.net,reject
-HOST-SUFFIX,berp.com,reject
 HOST-SUFFIX,berrytots.com,reject
 HOST-SUFFIX,bespoke.iln8.net,reject
 HOST-SUFFIX,bestboundary.com,reject
@@ -1980,7 +1978,6 @@ HOST-SUFFIX,cherriescare.com,reject
 HOST-SUFFIX,child.sec.miui.com,reject
 HOST-SUFFIX,childlikecrowd.com,reject
 HOST-SUFFIX,chillingtofu.com,reject
-HOST-SUFFIX,chitika.net,reject
 HOST-SUFFIX,chong.sec.miui.com,reject
 HOST-SUFFIX,chubbycreature.com,reject
 HOST-SUFFIX,ci-ad-lgsmartad-com.aws-prd.net,reject
@@ -2304,7 +2301,6 @@ HOST-SUFFIX,communications.melitaltd.com,reject
 HOST-SUFFIX,compactbanner.com,reject
 HOST-SUFFIX,comparereaction.com,reject
 HOST-SUFFIX,compilework.com,reject
-HOST-SUFFIX,comprabanner.it,reject
 HOST-SUFFIX,conditionchange.com,reject
 HOST-SUFFIX,conductrics.com,reject
 HOST-SUFFIX,conf-in-dc.heytapdl.com,reject
@@ -2541,7 +2537,6 @@ HOST-SUFFIX,diagnostics.apple.com,reject
 HOST-SUFFIX,diagnostics.apple.com.akadns.net,reject
 HOST-SUFFIX,diagnostics.office.com,reject
 HOST-SUFFIX,dianomi.com,reject
-HOST-SUFFIX,dicecandies.com,reject
 HOST-SUFFIX,didtheyreadit.com,reject
 HOST-SUFFIX,digestiondrawer.com,reject
 HOST-SUFFIX,digital-ads.s3.amazonaws.com,reject
@@ -4699,6 +4694,7 @@ HOST-SUFFIX,monitor.scf.pt.xiaomi.com,reject
 HOST-SUFFIX,monkeyapes.com,reject
 HOST-SUFFIX,monsterpops.com,reject
 HOST-SUFFIX,mookie1.com,reject
+HOST-SUFFIX,moonwager.com,reject
 HOST-SUFFIX,mopub.com,reject
 HOST-SUFFIX,morefolks.com,reject
 HOST-SUFFIX,motionlessmeeting.com,reject
@@ -5430,7 +5426,6 @@ HOST-SUFFIX,pr-ad-lgsmartad-com.aws-prd.net,reject
 HOST-SUFFIX,pr-info-lgsmartad-com.aws-prd.net,reject
 HOST-SUFFIX,pr-rdx2-lgtvsdp-com.aws-prd.net,reject
 HOST-SUFFIX,pr-star.de,reject
-HOST-SUFFIX,praddpro.de,reject
 HOST-SUFFIX,prchecker.info,reject
 HOST-SUFFIX,prd-qlik-telemetry.servicebus.windows.net,reject
 HOST-SUFFIX,prd-usw2-requestattribution-iad.apple.com,reject
@@ -6216,7 +6211,6 @@ HOST-SUFFIX,sicksmash.com,reject
 HOST-SUFFIX,sidebar-apps-eu.allawnos.com,reject
 HOST-SUFFIX,sidebar-apps-in.allawnos.com,reject
 HOST-SUFFIX,sidebar-apps-sg.allawnos.com,reject
-HOST-SUFFIX,sidebar.angelfire.com,reject
 HOST-SUFFIX,signalayer.com,reject
 HOST-SUFFIX,signalszone.com,reject
 HOST-SUFFIX,sillyscrew.com,reject

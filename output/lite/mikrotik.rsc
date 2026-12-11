@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-10 12:16:23
-# Total Domains: 7,475
+# Last Updated: 2026-12-11 12:58:44
+# Total Domains: 7,469
 # ==========================================
 /ip dns static
 add name="0001-metrics1-data-hicloud-com.geac.dbankedge.cn" address=0.0.0.0
@@ -363,7 +363,6 @@ add name="adcast.deviantart.com" address=0.0.0.0
 add name="adcel.co" address=0.0.0.0
 add name="adcell.de" address=0.0.0.0
 add name="adcenter.net" address=0.0.0.0
-add name="adclick.com" address=0.0.0.0
 add name="adclient1.tucows.com" address=0.0.0.0
 add name="adcolony.com" address=0.0.0.0
 add name="adcomplete.com" address=0.0.0.0
@@ -906,7 +905,6 @@ add name="adserver.pressboard.ca" address=0.0.0.0
 add name="adserver.pubtech.amazon.dev" address=0.0.0.0
 add name="adserver.sanomawsoy.fi" address=0.0.0.0
 add name="adserver.sciflicks.com" address=0.0.0.0
-add name="adserver.scr.sk" address=0.0.0.0
 add name="adserver.smgfiles.com" address=0.0.0.0
 add name="adserver.trojaner-info.de" address=0.0.0.0
 add name="adserver.tupolska.com" address=0.0.0.0
@@ -926,6 +924,7 @@ add name="adserving.unibet.com" address=0.0.0.0
 add name="adservingfront.com" address=0.0.0.0
 add name="adservrs.com" address=0.0.0.0
 add name="adservrs.com.edgekey.net" address=0.0.0.0
+add name="adsfac.eu" address=0.0.0.0
 add name="adsfac.net" address=0.0.0.0
 add name="adsfs-sdkconfig.heytapimage.com" address=0.0.0.0
 add name="adsfs.oppomobile.com" address=0.0.0.0
@@ -1182,7 +1181,6 @@ add name="am-rdx2-lgtvsdp-com.aws-prd.net" address=0.0.0.0
 add name="amazingcounters.com" address=0.0.0.0
 add name="amazon-adsystem.com" address=0.0.0.0
 add name="americash.com" address=0.0.0.0
-add name="amidsttruly.com" address=0.0.0.0
 add name="ampscamp.net" address=0.0.0.0
 add name="amung.us" address=0.0.0.0
 add name="analytics-api.samsunghealthcn.com" address=0.0.0.0
@@ -1239,6 +1237,7 @@ add name="analytics.bitrix.info" address=0.0.0.0
 add name="analytics.cloudron.io" address=0.0.0.0
 add name="analytics.csasecurityapp.com" address=0.0.0.0
 add name="analytics.ext.go-tellm.com" address=0.0.0.0
+add name="analytics.falais.com" address=0.0.0.0
 add name="analytics.ff.avast.sec.miui.com" address=0.0.0.0
 add name="analytics.google.com" address=0.0.0.0
 add name="analytics.htmedia.in" address=0.0.0.0
@@ -1654,7 +1653,6 @@ add name="belstat.com" address=0.0.0.0
 add name="belstat.nl" address=0.0.0.0
 add name="benefits.sovendus.com" address=0.0.0.0
 add name="benfly.net" address=0.0.0.0
-add name="berp.com" address=0.0.0.0
 add name="berrytots.com" address=0.0.0.0
 add name="bespoke.iln8.net" address=0.0.0.0
 add name="bestboundary.com" address=0.0.0.0
@@ -1981,7 +1979,6 @@ add name="cherriescare.com" address=0.0.0.0
 add name="child.sec.miui.com" address=0.0.0.0
 add name="childlikecrowd.com" address=0.0.0.0
 add name="chillingtofu.com" address=0.0.0.0
-add name="chitika.net" address=0.0.0.0
 add name="chong.sec.miui.com" address=0.0.0.0
 add name="chubbycreature.com" address=0.0.0.0
 add name="ci-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
@@ -2305,7 +2302,6 @@ add name="communications.melitaltd.com" address=0.0.0.0
 add name="compactbanner.com" address=0.0.0.0
 add name="comparereaction.com" address=0.0.0.0
 add name="compilework.com" address=0.0.0.0
-add name="comprabanner.it" address=0.0.0.0
 add name="conditionchange.com" address=0.0.0.0
 add name="conductrics.com" address=0.0.0.0
 add name="conf-in-dc.heytapdl.com" address=0.0.0.0
@@ -2542,7 +2538,6 @@ add name="diagnostics.apple.com" address=0.0.0.0
 add name="diagnostics.apple.com.akadns.net" address=0.0.0.0
 add name="diagnostics.office.com" address=0.0.0.0
 add name="dianomi.com" address=0.0.0.0
-add name="dicecandies.com" address=0.0.0.0
 add name="didtheyreadit.com" address=0.0.0.0
 add name="digestiondrawer.com" address=0.0.0.0
 add name="digital-ads.s3.amazonaws.com" address=0.0.0.0
@@ -4700,6 +4695,7 @@ add name="monitor.scf.pt.xiaomi.com" address=0.0.0.0
 add name="monkeyapes.com" address=0.0.0.0
 add name="monsterpops.com" address=0.0.0.0
 add name="mookie1.com" address=0.0.0.0
+add name="moonwager.com" address=0.0.0.0
 add name="mopub.com" address=0.0.0.0
 add name="morefolks.com" address=0.0.0.0
 add name="motionlessmeeting.com" address=0.0.0.0
@@ -5431,7 +5427,6 @@ add name="pr-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="pr-info-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="pr-rdx2-lgtvsdp-com.aws-prd.net" address=0.0.0.0
 add name="pr-star.de" address=0.0.0.0
-add name="praddpro.de" address=0.0.0.0
 add name="prchecker.info" address=0.0.0.0
 add name="prd-qlik-telemetry.servicebus.windows.net" address=0.0.0.0
 add name="prd-usw2-requestattribution-iad.apple.com" address=0.0.0.0
@@ -6217,7 +6212,6 @@ add name="sicksmash.com" address=0.0.0.0
 add name="sidebar-apps-eu.allawnos.com" address=0.0.0.0
 add name="sidebar-apps-in.allawnos.com" address=0.0.0.0
 add name="sidebar-apps-sg.allawnos.com" address=0.0.0.0
-add name="sidebar.angelfire.com" address=0.0.0.0
 add name="signalayer.com" address=0.0.0.0
 add name="signalszone.com" address=0.0.0.0
 add name="sillyscrew.com" address=0.0.0.0

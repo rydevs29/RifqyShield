@@ -1,6 +1,6 @@
 ! Title: RifqyShield Lite
-! Last Updated: 2026-12-10 12:16:23
-! Total Domains: 7,475
+! Last Updated: 2026-12-11 12:58:44
+! Total Domains: 7,469
 ! ==========================================
 ||0001-metrics1-data-hicloud-com.geac.dbankedge.cn^
 ||0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn^
@@ -362,7 +362,6 @@
 ||adcel.co^
 ||adcell.de^
 ||adcenter.net^
-||adclick.com^
 ||adclient1.tucows.com^
 ||adcolony.com^
 ||adcomplete.com^
@@ -905,7 +904,6 @@
 ||adserver.pubtech.amazon.dev^
 ||adserver.sanomawsoy.fi^
 ||adserver.sciflicks.com^
-||adserver.scr.sk^
 ||adserver.smgfiles.com^
 ||adserver.trojaner-info.de^
 ||adserver.tupolska.com^
@@ -925,6 +923,7 @@
 ||adservingfront.com^
 ||adservrs.com^
 ||adservrs.com.edgekey.net^
+||adsfac.eu^
 ||adsfac.net^
 ||adsfs-sdkconfig.heytapimage.com^
 ||adsfs.oppomobile.com^
@@ -1181,7 +1180,6 @@
 ||amazingcounters.com^
 ||amazon-adsystem.com^
 ||americash.com^
-||amidsttruly.com^
 ||ampscamp.net^
 ||amung.us^
 ||analytics-api.samsunghealthcn.com^
@@ -1238,6 +1236,7 @@
 ||analytics.cloudron.io^
 ||analytics.csasecurityapp.com^
 ||analytics.ext.go-tellm.com^
+||analytics.falais.com^
 ||analytics.ff.avast.sec.miui.com^
 ||analytics.google.com^
 ||analytics.htmedia.in^
@@ -1653,7 +1652,6 @@
 ||belstat.nl^
 ||benefits.sovendus.com^
 ||benfly.net^
-||berp.com^
 ||berrytots.com^
 ||bespoke.iln8.net^
 ||bestboundary.com^
@@ -1980,7 +1978,6 @@
 ||child.sec.miui.com^
 ||childlikecrowd.com^
 ||chillingtofu.com^
-||chitika.net^
 ||chong.sec.miui.com^
 ||chubbycreature.com^
 ||ci-ad-lgsmartad-com.aws-prd.net^
@@ -2304,7 +2301,6 @@
 ||compactbanner.com^
 ||comparereaction.com^
 ||compilework.com^
-||comprabanner.it^
 ||conditionchange.com^
 ||conductrics.com^
 ||conf-in-dc.heytapdl.com^
@@ -2541,7 +2537,6 @@
 ||diagnostics.apple.com.akadns.net^
 ||diagnostics.office.com^
 ||dianomi.com^
-||dicecandies.com^
 ||didtheyreadit.com^
 ||digestiondrawer.com^
 ||digital-ads.s3.amazonaws.com^
@@ -4699,6 +4694,7 @@
 ||monkeyapes.com^
 ||monsterpops.com^
 ||mookie1.com^
+||moonwager.com^
 ||mopub.com^
 ||morefolks.com^
 ||motionlessmeeting.com^
@@ -5430,7 +5426,6 @@
 ||pr-info-lgsmartad-com.aws-prd.net^
 ||pr-rdx2-lgtvsdp-com.aws-prd.net^
 ||pr-star.de^
-||praddpro.de^
 ||prchecker.info^
 ||prd-qlik-telemetry.servicebus.windows.net^
 ||prd-usw2-requestattribution-iad.apple.com^
@@ -6216,7 +6211,6 @@
 ||sidebar-apps-eu.allawnos.com^
 ||sidebar-apps-in.allawnos.com^
 ||sidebar-apps-sg.allawnos.com^
-||sidebar.angelfire.com^
 ||signalayer.com^
 ||signalszone.com^
 ||sillyscrew.com^

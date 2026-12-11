@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-10 12:16:23
-# Total Domains: 7,475
+# Last Updated: 2026-12-11 12:58:44
+# Total Domains: 7,469
 # ==========================================
 DOMAIN-SUFFIX,0001-metrics1-data-hicloud-com.geac.dbankedge.cn,REJECT
 DOMAIN-SUFFIX,0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn,REJECT
@@ -362,7 +362,6 @@ DOMAIN-SUFFIX,adcast.deviantart.com,REJECT
 DOMAIN-SUFFIX,adcel.co,REJECT
 DOMAIN-SUFFIX,adcell.de,REJECT
 DOMAIN-SUFFIX,adcenter.net,REJECT
-DOMAIN-SUFFIX,adclick.com,REJECT
 DOMAIN-SUFFIX,adclient1.tucows.com,REJECT
 DOMAIN-SUFFIX,adcolony.com,REJECT
 DOMAIN-SUFFIX,adcomplete.com,REJECT
@@ -905,7 +904,6 @@ DOMAIN-SUFFIX,adserver.pressboard.ca,REJECT
 DOMAIN-SUFFIX,adserver.pubtech.amazon.dev,REJECT
 DOMAIN-SUFFIX,adserver.sanomawsoy.fi,REJECT
 DOMAIN-SUFFIX,adserver.sciflicks.com,REJECT
-DOMAIN-SUFFIX,adserver.scr.sk,REJECT
 DOMAIN-SUFFIX,adserver.smgfiles.com,REJECT
 DOMAIN-SUFFIX,adserver.trojaner-info.de,REJECT
 DOMAIN-SUFFIX,adserver.tupolska.com,REJECT
@@ -925,6 +923,7 @@ DOMAIN-SUFFIX,adserving.unibet.com,REJECT
 DOMAIN-SUFFIX,adservingfront.com,REJECT
 DOMAIN-SUFFIX,adservrs.com,REJECT
 DOMAIN-SUFFIX,adservrs.com.edgekey.net,REJECT
+DOMAIN-SUFFIX,adsfac.eu,REJECT
 DOMAIN-SUFFIX,adsfac.net,REJECT
 DOMAIN-SUFFIX,adsfs-sdkconfig.heytapimage.com,REJECT
 DOMAIN-SUFFIX,adsfs.oppomobile.com,REJECT
@@ -1181,7 +1180,6 @@ DOMAIN-SUFFIX,am-rdx2-lgtvsdp-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,amazingcounters.com,REJECT
 DOMAIN-SUFFIX,amazon-adsystem.com,REJECT
 DOMAIN-SUFFIX,americash.com,REJECT
-DOMAIN-SUFFIX,amidsttruly.com,REJECT
 DOMAIN-SUFFIX,ampscamp.net,REJECT
 DOMAIN-SUFFIX,amung.us,REJECT
 DOMAIN-SUFFIX,analytics-api.samsunghealthcn.com,REJECT
@@ -1238,6 +1236,7 @@ DOMAIN-SUFFIX,analytics.bitrix.info,REJECT
 DOMAIN-SUFFIX,analytics.cloudron.io,REJECT
 DOMAIN-SUFFIX,analytics.csasecurityapp.com,REJECT
 DOMAIN-SUFFIX,analytics.ext.go-tellm.com,REJECT
+DOMAIN-SUFFIX,analytics.falais.com,REJECT
 DOMAIN-SUFFIX,analytics.ff.avast.sec.miui.com,REJECT
 DOMAIN-SUFFIX,analytics.google.com,REJECT
 DOMAIN-SUFFIX,analytics.htmedia.in,REJECT
@@ -1653,7 +1652,6 @@ DOMAIN-SUFFIX,belstat.com,REJECT
 DOMAIN-SUFFIX,belstat.nl,REJECT
 DOMAIN-SUFFIX,benefits.sovendus.com,REJECT
 DOMAIN-SUFFIX,benfly.net,REJECT
-DOMAIN-SUFFIX,berp.com,REJECT
 DOMAIN-SUFFIX,berrytots.com,REJECT
 DOMAIN-SUFFIX,bespoke.iln8.net,REJECT
 DOMAIN-SUFFIX,bestboundary.com,REJECT
@@ -1980,7 +1978,6 @@ DOMAIN-SUFFIX,cherriescare.com,REJECT
 DOMAIN-SUFFIX,child.sec.miui.com,REJECT
 DOMAIN-SUFFIX,childlikecrowd.com,REJECT
 DOMAIN-SUFFIX,chillingtofu.com,REJECT
-DOMAIN-SUFFIX,chitika.net,REJECT
 DOMAIN-SUFFIX,chong.sec.miui.com,REJECT
 DOMAIN-SUFFIX,chubbycreature.com,REJECT
 DOMAIN-SUFFIX,ci-ad-lgsmartad-com.aws-prd.net,REJECT
@@ -2304,7 +2301,6 @@ DOMAIN-SUFFIX,communications.melitaltd.com,REJECT
 DOMAIN-SUFFIX,compactbanner.com,REJECT
 DOMAIN-SUFFIX,comparereaction.com,REJECT
 DOMAIN-SUFFIX,compilework.com,REJECT
-DOMAIN-SUFFIX,comprabanner.it,REJECT
 DOMAIN-SUFFIX,conditionchange.com,REJECT
 DOMAIN-SUFFIX,conductrics.com,REJECT
 DOMAIN-SUFFIX,conf-in-dc.heytapdl.com,REJECT
@@ -2541,7 +2537,6 @@ DOMAIN-SUFFIX,diagnostics.apple.com,REJECT
 DOMAIN-SUFFIX,diagnostics.apple.com.akadns.net,REJECT
 DOMAIN-SUFFIX,diagnostics.office.com,REJECT
 DOMAIN-SUFFIX,dianomi.com,REJECT
-DOMAIN-SUFFIX,dicecandies.com,REJECT
 DOMAIN-SUFFIX,didtheyreadit.com,REJECT
 DOMAIN-SUFFIX,digestiondrawer.com,REJECT
 DOMAIN-SUFFIX,digital-ads.s3.amazonaws.com,REJECT
@@ -4699,6 +4694,7 @@ DOMAIN-SUFFIX,monitor.scf.pt.xiaomi.com,REJECT
 DOMAIN-SUFFIX,monkeyapes.com,REJECT
 DOMAIN-SUFFIX,monsterpops.com,REJECT
 DOMAIN-SUFFIX,mookie1.com,REJECT
+DOMAIN-SUFFIX,moonwager.com,REJECT
 DOMAIN-SUFFIX,mopub.com,REJECT
 DOMAIN-SUFFIX,morefolks.com,REJECT
 DOMAIN-SUFFIX,motionlessmeeting.com,REJECT
@@ -5430,7 +5426,6 @@ DOMAIN-SUFFIX,pr-ad-lgsmartad-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,pr-info-lgsmartad-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,pr-rdx2-lgtvsdp-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,pr-star.de,REJECT
-DOMAIN-SUFFIX,praddpro.de,REJECT
 DOMAIN-SUFFIX,prchecker.info,REJECT
 DOMAIN-SUFFIX,prd-qlik-telemetry.servicebus.windows.net,REJECT
 DOMAIN-SUFFIX,prd-usw2-requestattribution-iad.apple.com,REJECT
@@ -6216,7 +6211,6 @@ DOMAIN-SUFFIX,sicksmash.com,REJECT
 DOMAIN-SUFFIX,sidebar-apps-eu.allawnos.com,REJECT
 DOMAIN-SUFFIX,sidebar-apps-in.allawnos.com,REJECT
 DOMAIN-SUFFIX,sidebar-apps-sg.allawnos.com,REJECT
-DOMAIN-SUFFIX,sidebar.angelfire.com,REJECT
 DOMAIN-SUFFIX,signalayer.com,REJECT
 DOMAIN-SUFFIX,signalszone.com,REJECT
 DOMAIN-SUFFIX,sillyscrew.com,REJECT
