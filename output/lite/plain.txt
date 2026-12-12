@@ -191,7 +191,6 @@ acr-us-prd.samsungcloud.tv
 acr0.samsungcloudsolution.com
 acridtwist.com
 actionsplash.com
-activity.browser.intl.miui.com
 activity.hybrid.xiaomi.com
 activity.windows.com
 actonsoftware.com
@@ -772,6 +771,7 @@ ads.tmcs.net
 ads.todoti.com.br
 ads.toplayaffiliates.com
 ads.townhall.com
+ads.trafficmanager.net
 ads.travelaudience.com
 ads.trinitymirror.co.uk
 ads.tso.dennisnet.co.uk
@@ -1233,7 +1233,6 @@ analytics.cloudron.io
 analytics.csasecurityapp.com
 analytics.ext.go-tellm.com
 analytics.falais.com
-analytics.ff.avast.sec.miui.com
 analytics.google.com
 analytics.htmedia.in
 analytics.inlinemanual.com
@@ -1304,7 +1303,6 @@ ao-ad-lgsmartad-com.aws-prd.net
 ao-info-lgsmartad-com.aws-prd.net
 ao-rdx2-lgtvsdp-com.aws-prd.net
 api-adservices.apple.com
-api-analytics-qa.samsungknox.com
 api-cn.cdo.heytapmobi.com
 api-ext.bixbitemarketing.com
 api-gl.cdo.heytapmobi.com
@@ -1314,16 +1312,13 @@ api-id.play.heytapmobile.com
 api-id.theme.heytapmobi.com
 api-id.theme.heytapmobile.com
 api-rec.stellar.intl.miui.com
-api-samsung.swypeconnect.com
 api.accelerator.intl.miui.com
-api.account.preview.n.xiaomi.net
 api.ads.xiaomi.com
 api.affiliations.site
 api.amplitude.com
 api.appmetrica.yandex.ru
 api.aurogon.intl.miui.com
 api.bbs.miui.com
-api.browser.intl.miui.com
 api.brs.intl.miui.com
 api.calendar.intl.miui.com
 api.collect.data.intl.miui.com
@@ -1362,7 +1357,6 @@ api.xmpush.global.xiaomi.com
 api.xmpush.xiaomi.com
 api2.amplitude.com
 apisnd.heytapmobi.com
-apkrep.ff.avast.sec.miui.com
 apm-ap.yun.hihonor.com
 apm-eu.yun.hihonor.com
 apm-fr.yun.hihonor.com
@@ -1502,7 +1496,6 @@ au-nrt-stsdk.vivoglobal.com
 au-ort-stsdk.vivoglobal.com
 au-pnrt-stsdk.vivoglobal.com
 au-rdx2-lgtvsdp-com.aws-prd.net
-au.ff.avast.sec.miui.com
 au.tv.global.mi.com
 auc-visio-telemetry.officeapps.live.com
 auctionads.com
@@ -1516,7 +1509,6 @@ audit.webinform.hu
 augur.io
 auth.api.gitv.tv
 auth.be.sec.miui.com
-auth.ff.avast.sec.miui.com
 authbe.sec.intl.miui.com
 auto-bannertausch.de
 avalonalbum.com
@@ -1796,7 +1788,6 @@ bttrack.com
 bubblyaction.com
 buddycanvas.com
 bugpuk.ru
-bugreport.pt.xiaomi.com
 bugreport.xiaomi.net
 bugs.firebat.prime-video.amazon.dev
 bullseye.backbeatmedia.com
@@ -2325,7 +2316,6 @@ connextra.com
 consciouscheese.com
 consensad.com
 consensu.org
-console.admin.xmpush.xiaomi.com
 contadores.miarroba.com
 content.acc-hd.de
 content.ad
@@ -2508,7 +2498,6 @@ detectdiscovery.com
 dev-apigw.samsungdmroute.com
 dev.api.zhuti.n.xiaomi.com
 dev.market.n.xiaomi.com
-dev.staging.api.developer.n.xiaomi.com
 dev.visualwebsiteoptimizer.com
 device-metrics-us-2.amazon.com
 device-metrics-us-ud.amazon.com
@@ -2611,7 +2600,6 @@ dt.hicloud.com
 dt.hihonorcloud.com
 dual-s-ring.msedge.net
 dustyhammer.com
-dvb.pandora.xiaomi.com
 dvb.pre.pandora.xiaomi.com
 dyntrk.com
 dz-ad-lgsmartad-com.aws-prd.net
@@ -2644,7 +2632,6 @@ eclick.vn
 eclicks.deliveroo.com
 eclkspbn.com
 ecoupons.com
-ecs.nel.measure.office.net.homeonair.net
 edaa.eu
 edgexads.com
 ee-ad-lgsmartad-com.aws-prd.net
@@ -2805,7 +2792,6 @@ ex-romsp-unifyconfig.vivoglobal.com
 exampleshake.com
 excel-telemetry.officeapps.live.com
 excel-telemetry.wac.trafficmanager.net
-excelonline.nel.measure.office.net.homeonair.net
 exchange-it.com
 exchangead.com
 exchangeclicksonline.com
@@ -2829,17 +2815,10 @@ extlog.snssdk.com
 extractobservation.com
 extranet.ap-south-1.miui-l7-feedback.gualne84bg.elb.xiaomi.com
 extranet.ap-south-1.miui-l7-feedback.y5qvxdjy6g.elb.xiaomi.com
-extranet.ap-southeast-1.miui-l7-feedback.d6ocem01vo.elb.xiaomi.com
 extranet.ap-southeast-1.miui-l7-feedback.qkou0akepj.elb.xiaomi.com
 extranet.ap-southeast-1.miui-l7-feedback.s3hawgekth.elb.xiaomi.com
 extranet.c3.bigdata-l7-dp-lan.x0x8wmy6im.elb.xiaomi.com
-extranet.c3.bigdata-l7-trackservice.nbnpzmfyom.elb.xiaomi.com
 extranet.c3.feedback.2ddfrkx42q.elb.xiaomi.com
-extranet.c3.miui-l7-feedback.1irknwwveg.elb.xiaomi.com
-extranet.c4.miui-l7-feedback.izsagsovue.elb.xiaomi.com
-extranet.c4.miui-l7-feedback.q2fo3bs76f.elb.xiaomi.com
-extranet.eu-east-1.miui-l7-feedback.c7qiwffdmn.elb.xiaomi.com
-extranet.eu-east-1.miui-l7-feedback.fvlyh0lisv.elb.xiaomi.com
 extreme-dm.com
 extremetracking.com
 eyeota.net
@@ -3437,7 +3416,6 @@ id.tv.global.mi.com
 id5-sync.com
 idealadvertising.net
 identity.browserapps.amazon.de
-identity.nel.measure.office.net.intern.schreinereistumpf.de
 idevaffiliate.com
 idiagnostics-mdn1.apple.com
 idiagnostics.apple.com
@@ -3599,12 +3577,10 @@ internalcondition.com
 internetfuel.com
 interreklame.de
 intl.up.w.xk.miui.com
-intranet.c3.bigdata-l7-trackservice.eup4xvxeqr.elb.xiaomi.com
 invitation.samsungiotcloud.com
 invoice.netroam.mihome.xiaomi.net
 ioam.de
 iot-earbuds-cn.heytapmobi.com
-ip-info.ff.avast.sec.miui.com
 ip.ptqy.gitv.tv
 ip.ro
 iperceptions.com
@@ -3716,6 +3692,7 @@ ke-rdx2-lgtvsdp-com.aws-prd.net
 kg-ad-lgsmartad-com.aws-prd.net
 kg-info-lgsmartad-com.aws-prd.net
 kg-legacy-analytics.servicebus.windows.net
+kg-rdx2-lgtvsdp-com.aws-prd.net
 kh-ad-lgsmartad-com.aws-prd.net
 kh-info-lgsmartad-com.aws-prd.net
 kh-rdx2-lgtvsdp-com.aws-prd.net
@@ -3788,7 +3765,6 @@ lazybumblebee.com
 lb-ad-lgsmartad-com.aws-prd.net
 lb-info-lgsmartad-com.aws-prd.net
 lbn.ru
-lbs-samsung.swypeconnect.com
 lead02.com
 leadboltads.net
 leadclick.com
@@ -3938,6 +3914,7 @@ ln-ring.msedge.net
 lnks.gd
 loading321.com
 loadsurprise.com
+location-i18n.tiktok.com
 location-i18n.tiktokv.com
 location-ie.tiktokv.eu
 location-microsoft-com.b-0005.b-msedge.net
@@ -4010,7 +3987,6 @@ log-sg.capcutapi.com
 log-sg.capcutapi.com.edgesuite.net
 log-sg.capcutapi.com.ttdns2.com
 log-snssdk.tiktokv-us.com
-log-tiktok.byteoversea.net
 log-v2-boot.capcutapi.com
 log-v2-boot.capcutapi.com.edgesuite.net
 log-v2-boot.capcutapi.com.ttdns2.com
@@ -4027,7 +4003,6 @@ log.byteoversea.com
 log.capcutapi.us
 log.logrocket.io
 log.pinterest.com
-log.pt.xiaomi.com
 log.snssdk.com
 log.tiktokv.com
 log.tiktokv.eu
@@ -4073,6 +4048,7 @@ log19-applog-useast1a.tiktokv.com
 log19-applog-useast2a.tiktokv.com
 log19-applog-useast5.us.tiktokv.com
 log19-normal-alisg.tiktokv.com
+log19-normal-alisg.tiktokv.com.www.sterenwifi.com
 log19-normal-no1a.tiktokv.eu
 log19-normal-useast1a.tiktokv.com
 log19-normal-useast2a.tiktokv.com
@@ -4093,10 +4069,6 @@ log22-normal-zr-useast1a.tiktokv.com
 log22-normal-zr.tiktokv.com
 log22-normal.capcutapi.com
 log22-normal.tiktokv.com
-log3-normal-c-alisg.tiktokv.com
-log3-normal-c-alisg.tiktokv.com.w.kunlunsl.com
-log3-normal-c-useast1a.tiktokv.com
-log3-normal-c-useast1a.tiktokv.com.w.kunlunsl.com
 log31-normal-alisg.tiktokv.com
 log31-normal-no1a.tiktokv.eu
 log31-normal-sg.capcutapi.com
@@ -4139,7 +4111,6 @@ logbk.tiktokv.com
 logforward.browser.heytapmobi.com
 logger.snackly.co
 logs.appsource.microsoft.com
-logs.n.xiaomi.com
 logs.roku.com
 logs.spilgames.com
 logservice-dra.platform.hicloud.com
@@ -4187,7 +4158,6 @@ m.beehive.in.intl.miui.com
 m.trb.com
 m2.ai
 m32.media
-m365cdn.nel.measure.office.net.homeonair.net
 m4n.nl
 m6r.eu
 ma-ad-lgsmartad-com.aws-prd.net
@@ -4268,7 +4238,6 @@ mcs-sg.tiktok.com.edgekey.net
 mcs-sg.tiktok.com.ttdns2.com
 mcs-sg.tiktokv.com
 mcs-sg.tiktokv.com.edgekey.net
-mcs-tiktok.byteoversea.net
 mcs-ttp2.tiktokv.us
 mcs-ttp2.tiktokv.us.edgesuite.net
 mcs-ttp2.us.tiktok.com
@@ -4285,7 +4254,6 @@ mcs-va.tiktokv.com.edgekey.net
 mcs-va.tiktokv.com.ttdns2.com
 mcs.capcutapi.us
 mcs.snssdk.com
-mcs.tiktok-row.net
 mcs.tiktokv.us
 mcs.tiktokv.us.edgesuite.net
 mcs.tiktokw.us
@@ -4299,7 +4267,6 @@ mcs16-normal-no1a.tiktokw.eu.edgesuite.net
 mcs16-normal-us-ttp.capcutapi.us
 mcs16-normal-useastred.tiktokw.eu
 mcs16-normal-useastred.tiktokw.eu.edgesuite.net
-mcs16-normal-useastred.tiktokw.eu.homeonair.net
 mcs16-normal-ycru.tiktok.com
 md-ad-lgsmartad-com.aws-prd.net
 md-info-lgsmartad-com.aws-prd.net
@@ -4413,6 +4380,8 @@ measure.office.com
 measure.office.com.akamaized.net
 measure.office.net
 measure.office.net.edgesuite.net
+measure.office.net.homeonair.net
+measure.office.net.intern.schreinereistumpf.de
 measuremap.com
 meatydime.com
 media-adrunner.mycomputer.com
@@ -4458,7 +4427,6 @@ metajaws.com
 metanetwork.com
 methodcash.com
 metok.sys.miui.com
-metric.account-samsung.com
 metric.appex-rf.msn.com
 metrics-a.wbx2.com
 metrics-dra.dt.dbankcloud.cn
@@ -4502,11 +4470,9 @@ mi4crawler.pandora.xiaomi.com
 mibi.api.xiaomi.com
 mibi.stat.pt.xiaomi.com
 mibi.xiaomi.com
-micloudevents.preview.n.xiaomi.com
 microstatic.pl
 microticker.com
 migc.g.mi.com
-milink.pandora.xiaomi.com
 milotree.com
 mineinvoice.com
 minerva.devices.a2z.com
@@ -4582,8 +4548,6 @@ mon-boot.capcutapi.com.ttdns2.com
 mon-boot.tiktokv.com
 mon-boot.tiktokv.com.edgekey.net
 mon-csj-maliva-ios.byteoversea.com
-mon-ee.capcutapi.com
-mon-ee.capcutapi.com.ttdns2.com
 mon-hl.snssdk.com
 mon-i18n.tiktokv.com
 mon-phx.tiktokv.com
@@ -4607,7 +4571,6 @@ mon.be.xiaomi.com
 mon.byteoversea.com
 mon.capcutapi.us
 mon.capcutapi.us.edgesuite.net
-mon.n.xiaomi.com
 mon.snssdk.com
 mon.tiktokv.com
 mon.tiktokv.eu
@@ -4622,7 +4585,6 @@ mon15-normal-useast1a-checkout.tiktokv.com
 mon15-normal-useast1a.tiktokv.com
 mon15-normal.tiktokv.com
 mon16-normal-alisg.tiktokv.com
-mon16-normal-alisg.tiktokv.com.www.sterenwifi.com
 mon16-normal-c-useast1a.tiktokv.com
 mon16-normal-c-useast2a.tiktokv.com
 mon16-normal-ie.tiktokv.eu
@@ -4638,7 +4600,6 @@ mon16-normal-useast5.tiktokv.us
 mon16-normal-useast8.tiktokv.us
 mon16-normal-useast8.us.tiktokv.com
 mon16-normal-useastred.tiktokv.eu
-mon16-normal-useastred.tiktokv.eu.homeonair.net
 mon16-normal-zr-alisg.tiktokv.com
 mon16-normal-zr-useast1a.tiktokv.com
 mon16-normal-zr.tiktokv.com
@@ -4684,9 +4645,7 @@ monarchads.com
 monbk.tiktokv.com
 monetate.net
 monetizer101.com
-monitor-stsdk.vivoglobal.com
 monitor.pt.ai.xiaomi.com
-monitor.scf.pt.xiaomi.com
 monkeyapes.com
 monsterpops.com
 mookie1.com
@@ -4855,7 +4814,6 @@ nappyneck.com
 nastydollars.com
 native123.com
 nativeroll.tv
-nav.sec.miui.com
 navegg.com
 navigator.io
 navrcholu.cz
@@ -5090,7 +5048,6 @@ omtrdc.net
 onaudience.com
 onclickads.net
 onegg.site
-onenoteonline.nel.measure.office.net.homeonair.net
 onestat.com
 onestatfree.com
 online-metrix.net
@@ -5099,7 +5056,6 @@ onlinecash.com
 onlinecashmethod.com
 onlinerewardcenter.com
 onlinestarten.net
-onrt-stsdk.vivoglobal.com
 onscroll.com
 onthe.io
 oop-installer-gl.heytapmobile.com
@@ -5146,7 +5102,6 @@ origin.fe-ad-lb-ttp.useast8.byteigtm-us.com
 orionember.com
 orsdls.di.runestone.samsung.com
 orsfs.di.runestone.samsung.com
-ort-stsdk.vivoglobal.com
 os-mon.snssdk.com
 osb-krsvc.samsungqbe.com
 osb.samsungqbe.com
@@ -5229,7 +5184,6 @@ partner.pelikan.cz
 partnerad.l.google.com
 partnerads.ysm.yahoo.com
 partnercash.de
-partnerfraudevents.trafficmanager.net
 partnerhut.com
 partnerlinks.io
 partners.priceline.com
@@ -5376,8 +5330,6 @@ plotrabbit.com
 pltraffic8.com
 pluckypocket.com
 plugrush.com
-pmir.sec.miui.com
-pnrt-stsdk.vivoglobal.com
 pocketfaucet.com
 pocustrack.com
 poemprompt.com
@@ -5462,7 +5414,6 @@ prod-event-relay-weather-api.v.aaplimg.com
 prod-eventhub-analytics.servicebus.windows.net
 prod-iwork-events.v.aaplimg.com
 prod-news-notification-events.v.aaplimg.com
-prod.editor.ads.trafficmanager.net
 production-jobactivity-analytics.servicebus.windows.net
 proext.com
 profero.com
@@ -5492,7 +5443,6 @@ proxy-skadnetwork.apple.com
 proxy.sec.miui.com
 prpops.com
 prsitecheck.com
-prt-stsdk.vivoglobal.com
 prufenzo.xyz
 ps-ad-lgsmartad-com.aws-prd.net
 ps-eu.amazon-adsystem.com
@@ -5572,7 +5522,6 @@ r.marketing.dubaisothebys.com
 r.msn.com
 r.openai.com
 r.scoota.co
-r.sg.sec.miui.com
 r.sibmail.havasit.com
 r1.arts-mail.com
 r1.visualwebsiteoptimizer.com
@@ -5685,7 +5634,6 @@ report.ap.yandex-net.ru
 report.appmetrica.yandex.net
 report.diagnostic.networking.aws.dev
 report.gras.samsungdm.com
-report.n.xiaomi.com
 republika.onet.pl
 rescuerhino.com
 researchlog.dbresearch.com
@@ -5975,7 +5923,6 @@ samsungads.adsmeasurement.com
 samsungads.com
 samsungafrica.demdex.net
 samsungafrica.tt.omtrdc.net
-samsungallstore.com
 samsungau.api.useinsider.com
 samsungau.demdex.net
 samsungbenelux.tt.omtrdc.net
@@ -6104,7 +6051,6 @@ searchads.apple.com.edgesuite.net
 searchads.lb-apple.com.akadns.net
 searchmarketing.com
 searchramp.com
-sec-cdn.static.intl.xiaomi.net
 sec-cdn.static.xiaomi.net
 sec.resource.xiaomi.net
 secre.jp
@@ -6127,10 +6073,8 @@ selectivesummer.com
 self-events-data.trafficmanager.net
 semasio.net
 sendmepixel.com
-sentry.be.xiaomi.com
 sentry.pay.xiaomi.com
 sentry.pt.xiaomi.com
-sentry.sec.miui.com
 seraphichorizon.com
 serendipityecho.com
 serv0.com
@@ -6310,7 +6254,6 @@ spinbox.versiontracker.com
 spinnaker-js.com
 spirebaboon.com
 spl.zeotap.com
-spo.nel.measure.office.net.homeonair.net
 sponsorads.de
 sponsored-ads-eu-south-2.amazon-adsystem.com
 sponsored-ads-eu.amazon-adsystem.com
@@ -6327,23 +6270,17 @@ sponsored-ads-eu.jobs.amazon.co.za
 sponsored-ads-euc-1.amazon-adsystem.com
 sponsored-ads-fe.amazon-adsystem.com
 sponsored-ads-na.amazon-adsystem.com
-sponsored-ads.amazon.ae
 sponsored-ads.amazon.ca
 sponsored-ads.amazon.co.jp
 sponsored-ads.amazon.co.uk
-sponsored-ads.amazon.co.za
 sponsored-ads.amazon.com
 sponsored-ads.amazon.com.au
 sponsored-ads.amazon.com.br
 sponsored-ads.amazon.com.mx
-sponsored-ads.amazon.com.tr
-sponsored-ads.amazon.de
-sponsored-ads.amazon.eg
 sponsored-ads.amazon.es
 sponsored-ads.amazon.fr
 sponsored-ads.amazon.in
 sponsored-ads.amazon.it
-sponsored-ads.amazon.sa
 sponsored-ads.amazon.sg
 sponsorpro.de
 spookysleet.com
@@ -6389,11 +6326,7 @@ st.dynamicyield.com
 st.pubmatic.com
 stack-sonar.com
 stackadapt.com
-staging-analyze.pt.xiaomi.com
-staging.api.zhuti.n.xiaomi.com
-staging.appapi.n.xiaomi.com
 staging.market.n.xiaomi.com
-staging.stat.pt.xiaomi.com
 stakingsmile.com
 stalesummer.com
 starffa.com
@@ -6475,7 +6408,6 @@ storygize.net
 strack.pubmatic.com
 straightnest.com
 stream.snssdk.com
-streamback.ff.avast.sec.miui.com
 stretchsquirrel.com
 stsdk.vivoglobal.com
 studycooking.com
@@ -6597,7 +6529,6 @@ tealium.cbsnews.com
 tealium.com
 tealiumiq.com
 teams-events-data.trafficmanager.net
-teams.nel.measure.office.net.homeonair.net
 tedioustooth.com
 teenrevenue.com
 telaria.com
@@ -6620,7 +6551,6 @@ tend.io
 tendertest.com
 ter-jrnl-oc.vidaahub.com
 terriblethumb.com
-test.admin.xmpush.xiaomi.com
 test.samsungrm.net
 testit.miui.com
 text-link-ads.com
@@ -6672,16 +6602,7 @@ tinybluewhale.com
 tinytendency.com
 tiresomethunder.com
 tj-rdx2-lgtvsdp-com.aws-prd.net
-tj1-new.scf.pt.xiaomi.com
-tj1.master.pt.xiaomi.com
-tj1.payment.pt.xiaomi.com
-tj1.scf.pt.xiaomi.com
-tj1.staging.ins.pt.xiaomi.com
-tj1.staging.mifi.pt.xiaomi.com
-tj1.staging.nfcpay.xiaomi.com
-tj1.staging.pay.xiaomi.com
 tj1.stagingouter.pay.xiaomi.com
-tj1.test.pay.xiaomi.com
 tk-beta.amazon-adsystem.com
 tk-eu.amazon-adsystem.com
 tk-gamma.amazon-adsystem.com
@@ -7170,7 +7091,6 @@ vfwm.amazon-adsystem.com
 vfws.amazon-adsystem.com
 vgnp3trk.com
 vhs.wwstat.com
-vhs.wwstat.com.ctdns.cn
 vhs.wwstat.com.eo.dnse0.com
 vhs.wwstat.com.eo.unicomcdn.com.cn
 vibrantsundown.com

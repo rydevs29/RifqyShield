@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-11 12:58:44
-# Total Domains: 7,469
+# Last Updated: 2026-12-12 13:06:27
+# Total Domains: 7,389
 # ==========================================
 payload:
   - DOMAIN-SUFFIX,0001-metrics1-data-hicloud-com.geac.dbankedge.cn
@@ -196,7 +196,6 @@ payload:
   - DOMAIN-SUFFIX,acr0.samsungcloudsolution.com
   - DOMAIN-SUFFIX,acridtwist.com
   - DOMAIN-SUFFIX,actionsplash.com
-  - DOMAIN-SUFFIX,activity.browser.intl.miui.com
   - DOMAIN-SUFFIX,activity.hybrid.xiaomi.com
   - DOMAIN-SUFFIX,activity.windows.com
   - DOMAIN-SUFFIX,actonsoftware.com
@@ -777,6 +776,7 @@ payload:
   - DOMAIN-SUFFIX,ads.todoti.com.br
   - DOMAIN-SUFFIX,ads.toplayaffiliates.com
   - DOMAIN-SUFFIX,ads.townhall.com
+  - DOMAIN-SUFFIX,ads.trafficmanager.net
   - DOMAIN-SUFFIX,ads.travelaudience.com
   - DOMAIN-SUFFIX,ads.trinitymirror.co.uk
   - DOMAIN-SUFFIX,ads.tso.dennisnet.co.uk
@@ -1238,7 +1238,6 @@ payload:
   - DOMAIN-SUFFIX,analytics.csasecurityapp.com
   - DOMAIN-SUFFIX,analytics.ext.go-tellm.com
   - DOMAIN-SUFFIX,analytics.falais.com
-  - DOMAIN-SUFFIX,analytics.ff.avast.sec.miui.com
   - DOMAIN-SUFFIX,analytics.google.com
   - DOMAIN-SUFFIX,analytics.htmedia.in
   - DOMAIN-SUFFIX,analytics.inlinemanual.com
@@ -1309,7 +1308,6 @@ payload:
   - DOMAIN-SUFFIX,ao-info-lgsmartad-com.aws-prd.net
   - DOMAIN-SUFFIX,ao-rdx2-lgtvsdp-com.aws-prd.net
   - DOMAIN-SUFFIX,api-adservices.apple.com
-  - DOMAIN-SUFFIX,api-analytics-qa.samsungknox.com
   - DOMAIN-SUFFIX,api-cn.cdo.heytapmobi.com
   - DOMAIN-SUFFIX,api-ext.bixbitemarketing.com
   - DOMAIN-SUFFIX,api-gl.cdo.heytapmobi.com
@@ -1319,16 +1317,13 @@ payload:
   - DOMAIN-SUFFIX,api-id.theme.heytapmobi.com
   - DOMAIN-SUFFIX,api-id.theme.heytapmobile.com
   - DOMAIN-SUFFIX,api-rec.stellar.intl.miui.com
-  - DOMAIN-SUFFIX,api-samsung.swypeconnect.com
   - DOMAIN-SUFFIX,api.accelerator.intl.miui.com
-  - DOMAIN-SUFFIX,api.account.preview.n.xiaomi.net
   - DOMAIN-SUFFIX,api.ads.xiaomi.com
   - DOMAIN-SUFFIX,api.affiliations.site
   - DOMAIN-SUFFIX,api.amplitude.com
   - DOMAIN-SUFFIX,api.appmetrica.yandex.ru
   - DOMAIN-SUFFIX,api.aurogon.intl.miui.com
   - DOMAIN-SUFFIX,api.bbs.miui.com
-  - DOMAIN-SUFFIX,api.browser.intl.miui.com
   - DOMAIN-SUFFIX,api.brs.intl.miui.com
   - DOMAIN-SUFFIX,api.calendar.intl.miui.com
   - DOMAIN-SUFFIX,api.collect.data.intl.miui.com
@@ -1367,7 +1362,6 @@ payload:
   - DOMAIN-SUFFIX,api.xmpush.xiaomi.com
   - DOMAIN-SUFFIX,api2.amplitude.com
   - DOMAIN-SUFFIX,apisnd.heytapmobi.com
-  - DOMAIN-SUFFIX,apkrep.ff.avast.sec.miui.com
   - DOMAIN-SUFFIX,apm-ap.yun.hihonor.com
   - DOMAIN-SUFFIX,apm-eu.yun.hihonor.com
   - DOMAIN-SUFFIX,apm-fr.yun.hihonor.com
@@ -1507,7 +1501,6 @@ payload:
   - DOMAIN-SUFFIX,au-ort-stsdk.vivoglobal.com
   - DOMAIN-SUFFIX,au-pnrt-stsdk.vivoglobal.com
   - DOMAIN-SUFFIX,au-rdx2-lgtvsdp-com.aws-prd.net
-  - DOMAIN-SUFFIX,au.ff.avast.sec.miui.com
   - DOMAIN-SUFFIX,au.tv.global.mi.com
   - DOMAIN-SUFFIX,auc-visio-telemetry.officeapps.live.com
   - DOMAIN-SUFFIX,auctionads.com
@@ -1521,7 +1514,6 @@ payload:
   - DOMAIN-SUFFIX,augur.io
   - DOMAIN-SUFFIX,auth.api.gitv.tv
   - DOMAIN-SUFFIX,auth.be.sec.miui.com
-  - DOMAIN-SUFFIX,auth.ff.avast.sec.miui.com
   - DOMAIN-SUFFIX,authbe.sec.intl.miui.com
   - DOMAIN-SUFFIX,auto-bannertausch.de
   - DOMAIN-SUFFIX,avalonalbum.com
@@ -1801,7 +1793,6 @@ payload:
   - DOMAIN-SUFFIX,bubblyaction.com
   - DOMAIN-SUFFIX,buddycanvas.com
   - DOMAIN-SUFFIX,bugpuk.ru
-  - DOMAIN-SUFFIX,bugreport.pt.xiaomi.com
   - DOMAIN-SUFFIX,bugreport.xiaomi.net
   - DOMAIN-SUFFIX,bugs.firebat.prime-video.amazon.dev
   - DOMAIN-SUFFIX,bullseye.backbeatmedia.com
@@ -2330,7 +2321,6 @@ payload:
   - DOMAIN-SUFFIX,consciouscheese.com
   - DOMAIN-SUFFIX,consensad.com
   - DOMAIN-SUFFIX,consensu.org
-  - DOMAIN-SUFFIX,console.admin.xmpush.xiaomi.com
   - DOMAIN-SUFFIX,contadores.miarroba.com
   - DOMAIN-SUFFIX,content.acc-hd.de
   - DOMAIN-SUFFIX,content.ad
@@ -2513,7 +2503,6 @@ payload:
   - DOMAIN-SUFFIX,dev-apigw.samsungdmroute.com
   - DOMAIN-SUFFIX,dev.api.zhuti.n.xiaomi.com
   - DOMAIN-SUFFIX,dev.market.n.xiaomi.com
-  - DOMAIN-SUFFIX,dev.staging.api.developer.n.xiaomi.com
   - DOMAIN-SUFFIX,dev.visualwebsiteoptimizer.com
   - DOMAIN-SUFFIX,device-metrics-us-2.amazon.com
   - DOMAIN-SUFFIX,device-metrics-us-ud.amazon.com
@@ -2616,7 +2605,6 @@ payload:
   - DOMAIN-SUFFIX,dt.hihonorcloud.com
   - DOMAIN-SUFFIX,dual-s-ring.msedge.net
   - DOMAIN-SUFFIX,dustyhammer.com
-  - DOMAIN-SUFFIX,dvb.pandora.xiaomi.com
   - DOMAIN-SUFFIX,dvb.pre.pandora.xiaomi.com
   - DOMAIN-SUFFIX,dyntrk.com
   - DOMAIN-SUFFIX,dz-ad-lgsmartad-com.aws-prd.net
@@ -2649,7 +2637,6 @@ payload:
   - DOMAIN-SUFFIX,eclicks.deliveroo.com
   - DOMAIN-SUFFIX,eclkspbn.com
   - DOMAIN-SUFFIX,ecoupons.com
-  - DOMAIN-SUFFIX,ecs.nel.measure.office.net.homeonair.net
   - DOMAIN-SUFFIX,edaa.eu
   - DOMAIN-SUFFIX,edgexads.com
   - DOMAIN-SUFFIX,ee-ad-lgsmartad-com.aws-prd.net
@@ -2810,7 +2797,6 @@ payload:
   - DOMAIN-SUFFIX,exampleshake.com
   - DOMAIN-SUFFIX,excel-telemetry.officeapps.live.com
   - DOMAIN-SUFFIX,excel-telemetry.wac.trafficmanager.net
-  - DOMAIN-SUFFIX,excelonline.nel.measure.office.net.homeonair.net
   - DOMAIN-SUFFIX,exchange-it.com
   - DOMAIN-SUFFIX,exchangead.com
   - DOMAIN-SUFFIX,exchangeclicksonline.com
@@ -2834,17 +2820,10 @@ payload:
   - DOMAIN-SUFFIX,extractobservation.com
   - DOMAIN-SUFFIX,extranet.ap-south-1.miui-l7-feedback.gualne84bg.elb.xiaomi.com
   - DOMAIN-SUFFIX,extranet.ap-south-1.miui-l7-feedback.y5qvxdjy6g.elb.xiaomi.com
-  - DOMAIN-SUFFIX,extranet.ap-southeast-1.miui-l7-feedback.d6ocem01vo.elb.xiaomi.com
   - DOMAIN-SUFFIX,extranet.ap-southeast-1.miui-l7-feedback.qkou0akepj.elb.xiaomi.com
   - DOMAIN-SUFFIX,extranet.ap-southeast-1.miui-l7-feedback.s3hawgekth.elb.xiaomi.com
   - DOMAIN-SUFFIX,extranet.c3.bigdata-l7-dp-lan.x0x8wmy6im.elb.xiaomi.com
-  - DOMAIN-SUFFIX,extranet.c3.bigdata-l7-trackservice.nbnpzmfyom.elb.xiaomi.com
   - DOMAIN-SUFFIX,extranet.c3.feedback.2ddfrkx42q.elb.xiaomi.com
-  - DOMAIN-SUFFIX,extranet.c3.miui-l7-feedback.1irknwwveg.elb.xiaomi.com
-  - DOMAIN-SUFFIX,extranet.c4.miui-l7-feedback.izsagsovue.elb.xiaomi.com
-  - DOMAIN-SUFFIX,extranet.c4.miui-l7-feedback.q2fo3bs76f.elb.xiaomi.com
-  - DOMAIN-SUFFIX,extranet.eu-east-1.miui-l7-feedback.c7qiwffdmn.elb.xiaomi.com
-  - DOMAIN-SUFFIX,extranet.eu-east-1.miui-l7-feedback.fvlyh0lisv.elb.xiaomi.com
   - DOMAIN-SUFFIX,extreme-dm.com
   - DOMAIN-SUFFIX,extremetracking.com
   - DOMAIN-SUFFIX,eyeota.net
@@ -3442,7 +3421,6 @@ payload:
   - DOMAIN-SUFFIX,id5-sync.com
   - DOMAIN-SUFFIX,idealadvertising.net
   - DOMAIN-SUFFIX,identity.browserapps.amazon.de
-  - DOMAIN-SUFFIX,identity.nel.measure.office.net.intern.schreinereistumpf.de
   - DOMAIN-SUFFIX,idevaffiliate.com
   - DOMAIN-SUFFIX,idiagnostics-mdn1.apple.com
   - DOMAIN-SUFFIX,idiagnostics.apple.com
@@ -3604,12 +3582,10 @@ payload:
   - DOMAIN-SUFFIX,internetfuel.com
   - DOMAIN-SUFFIX,interreklame.de
   - DOMAIN-SUFFIX,intl.up.w.xk.miui.com
-  - DOMAIN-SUFFIX,intranet.c3.bigdata-l7-trackservice.eup4xvxeqr.elb.xiaomi.com
   - DOMAIN-SUFFIX,invitation.samsungiotcloud.com
   - DOMAIN-SUFFIX,invoice.netroam.mihome.xiaomi.net
   - DOMAIN-SUFFIX,ioam.de
   - DOMAIN-SUFFIX,iot-earbuds-cn.heytapmobi.com
-  - DOMAIN-SUFFIX,ip-info.ff.avast.sec.miui.com
   - DOMAIN-SUFFIX,ip.ptqy.gitv.tv
   - DOMAIN-SUFFIX,ip.ro
   - DOMAIN-SUFFIX,iperceptions.com
@@ -3721,6 +3697,7 @@ payload:
   - DOMAIN-SUFFIX,kg-ad-lgsmartad-com.aws-prd.net
   - DOMAIN-SUFFIX,kg-info-lgsmartad-com.aws-prd.net
   - DOMAIN-SUFFIX,kg-legacy-analytics.servicebus.windows.net
+  - DOMAIN-SUFFIX,kg-rdx2-lgtvsdp-com.aws-prd.net
   - DOMAIN-SUFFIX,kh-ad-lgsmartad-com.aws-prd.net
   - DOMAIN-SUFFIX,kh-info-lgsmartad-com.aws-prd.net
   - DOMAIN-SUFFIX,kh-rdx2-lgtvsdp-com.aws-prd.net
@@ -3793,7 +3770,6 @@ payload:
   - DOMAIN-SUFFIX,lb-ad-lgsmartad-com.aws-prd.net
   - DOMAIN-SUFFIX,lb-info-lgsmartad-com.aws-prd.net
   - DOMAIN-SUFFIX,lbn.ru
-  - DOMAIN-SUFFIX,lbs-samsung.swypeconnect.com
   - DOMAIN-SUFFIX,lead02.com
   - DOMAIN-SUFFIX,leadboltads.net
   - DOMAIN-SUFFIX,leadclick.com
@@ -3943,6 +3919,7 @@ payload:
   - DOMAIN-SUFFIX,lnks.gd
   - DOMAIN-SUFFIX,loading321.com
   - DOMAIN-SUFFIX,loadsurprise.com
+  - DOMAIN-SUFFIX,location-i18n.tiktok.com
   - DOMAIN-SUFFIX,location-i18n.tiktokv.com
   - DOMAIN-SUFFIX,location-ie.tiktokv.eu
   - DOMAIN-SUFFIX,location-microsoft-com.b-0005.b-msedge.net
@@ -4015,7 +3992,6 @@ payload:
   - DOMAIN-SUFFIX,log-sg.capcutapi.com.edgesuite.net
   - DOMAIN-SUFFIX,log-sg.capcutapi.com.ttdns2.com
   - DOMAIN-SUFFIX,log-snssdk.tiktokv-us.com
-  - DOMAIN-SUFFIX,log-tiktok.byteoversea.net
   - DOMAIN-SUFFIX,log-v2-boot.capcutapi.com
   - DOMAIN-SUFFIX,log-v2-boot.capcutapi.com.edgesuite.net
   - DOMAIN-SUFFIX,log-v2-boot.capcutapi.com.ttdns2.com
@@ -4032,7 +4008,6 @@ payload:
   - DOMAIN-SUFFIX,log.capcutapi.us
   - DOMAIN-SUFFIX,log.logrocket.io
   - DOMAIN-SUFFIX,log.pinterest.com
-  - DOMAIN-SUFFIX,log.pt.xiaomi.com
   - DOMAIN-SUFFIX,log.snssdk.com
   - DOMAIN-SUFFIX,log.tiktokv.com
   - DOMAIN-SUFFIX,log.tiktokv.eu
@@ -4078,6 +4053,7 @@ payload:
   - DOMAIN-SUFFIX,log19-applog-useast2a.tiktokv.com
   - DOMAIN-SUFFIX,log19-applog-useast5.us.tiktokv.com
   - DOMAIN-SUFFIX,log19-normal-alisg.tiktokv.com
+  - DOMAIN-SUFFIX,log19-normal-alisg.tiktokv.com.www.sterenwifi.com
   - DOMAIN-SUFFIX,log19-normal-no1a.tiktokv.eu
   - DOMAIN-SUFFIX,log19-normal-useast1a.tiktokv.com
   - DOMAIN-SUFFIX,log19-normal-useast2a.tiktokv.com
@@ -4098,10 +4074,6 @@ payload:
   - DOMAIN-SUFFIX,log22-normal-zr.tiktokv.com
   - DOMAIN-SUFFIX,log22-normal.capcutapi.com
   - DOMAIN-SUFFIX,log22-normal.tiktokv.com
-  - DOMAIN-SUFFIX,log3-normal-c-alisg.tiktokv.com
-  - DOMAIN-SUFFIX,log3-normal-c-alisg.tiktokv.com.w.kunlunsl.com
-  - DOMAIN-SUFFIX,log3-normal-c-useast1a.tiktokv.com
-  - DOMAIN-SUFFIX,log3-normal-c-useast1a.tiktokv.com.w.kunlunsl.com
   - DOMAIN-SUFFIX,log31-normal-alisg.tiktokv.com
   - DOMAIN-SUFFIX,log31-normal-no1a.tiktokv.eu
   - DOMAIN-SUFFIX,log31-normal-sg.capcutapi.com
@@ -4144,7 +4116,6 @@ payload:
   - DOMAIN-SUFFIX,logforward.browser.heytapmobi.com
   - DOMAIN-SUFFIX,logger.snackly.co
   - DOMAIN-SUFFIX,logs.appsource.microsoft.com
-  - DOMAIN-SUFFIX,logs.n.xiaomi.com
   - DOMAIN-SUFFIX,logs.roku.com
   - DOMAIN-SUFFIX,logs.spilgames.com
   - DOMAIN-SUFFIX,logservice-dra.platform.hicloud.com
@@ -4192,7 +4163,6 @@ payload:
   - DOMAIN-SUFFIX,m.trb.com
   - DOMAIN-SUFFIX,m2.ai
   - DOMAIN-SUFFIX,m32.media
-  - DOMAIN-SUFFIX,m365cdn.nel.measure.office.net.homeonair.net
   - DOMAIN-SUFFIX,m4n.nl
   - DOMAIN-SUFFIX,m6r.eu
   - DOMAIN-SUFFIX,ma-ad-lgsmartad-com.aws-prd.net
@@ -4273,7 +4243,6 @@ payload:
   - DOMAIN-SUFFIX,mcs-sg.tiktok.com.ttdns2.com
   - DOMAIN-SUFFIX,mcs-sg.tiktokv.com
   - DOMAIN-SUFFIX,mcs-sg.tiktokv.com.edgekey.net
-  - DOMAIN-SUFFIX,mcs-tiktok.byteoversea.net
   - DOMAIN-SUFFIX,mcs-ttp2.tiktokv.us
   - DOMAIN-SUFFIX,mcs-ttp2.tiktokv.us.edgesuite.net
   - DOMAIN-SUFFIX,mcs-ttp2.us.tiktok.com
@@ -4290,7 +4259,6 @@ payload:
   - DOMAIN-SUFFIX,mcs-va.tiktokv.com.ttdns2.com
   - DOMAIN-SUFFIX,mcs.capcutapi.us
   - DOMAIN-SUFFIX,mcs.snssdk.com
-  - DOMAIN-SUFFIX,mcs.tiktok-row.net
   - DOMAIN-SUFFIX,mcs.tiktokv.us
   - DOMAIN-SUFFIX,mcs.tiktokv.us.edgesuite.net
   - DOMAIN-SUFFIX,mcs.tiktokw.us
@@ -4304,7 +4272,6 @@ payload:
   - DOMAIN-SUFFIX,mcs16-normal-us-ttp.capcutapi.us
   - DOMAIN-SUFFIX,mcs16-normal-useastred.tiktokw.eu
   - DOMAIN-SUFFIX,mcs16-normal-useastred.tiktokw.eu.edgesuite.net
-  - DOMAIN-SUFFIX,mcs16-normal-useastred.tiktokw.eu.homeonair.net
   - DOMAIN-SUFFIX,mcs16-normal-ycru.tiktok.com
   - DOMAIN-SUFFIX,md-ad-lgsmartad-com.aws-prd.net
   - DOMAIN-SUFFIX,md-info-lgsmartad-com.aws-prd.net
@@ -4418,6 +4385,8 @@ payload:
   - DOMAIN-SUFFIX,measure.office.com.akamaized.net
   - DOMAIN-SUFFIX,measure.office.net
   - DOMAIN-SUFFIX,measure.office.net.edgesuite.net
+  - DOMAIN-SUFFIX,measure.office.net.homeonair.net
+  - DOMAIN-SUFFIX,measure.office.net.intern.schreinereistumpf.de
   - DOMAIN-SUFFIX,measuremap.com
   - DOMAIN-SUFFIX,meatydime.com
   - DOMAIN-SUFFIX,media-adrunner.mycomputer.com
@@ -4463,7 +4432,6 @@ payload:
   - DOMAIN-SUFFIX,metanetwork.com
   - DOMAIN-SUFFIX,methodcash.com
   - DOMAIN-SUFFIX,metok.sys.miui.com
-  - DOMAIN-SUFFIX,metric.account-samsung.com
   - DOMAIN-SUFFIX,metric.appex-rf.msn.com
   - DOMAIN-SUFFIX,metrics-a.wbx2.com
   - DOMAIN-SUFFIX,metrics-dra.dt.dbankcloud.cn
@@ -4507,11 +4475,9 @@ payload:
   - DOMAIN-SUFFIX,mibi.api.xiaomi.com
   - DOMAIN-SUFFIX,mibi.stat.pt.xiaomi.com
   - DOMAIN-SUFFIX,mibi.xiaomi.com
-  - DOMAIN-SUFFIX,micloudevents.preview.n.xiaomi.com
   - DOMAIN-SUFFIX,microstatic.pl
   - DOMAIN-SUFFIX,microticker.com
   - DOMAIN-SUFFIX,migc.g.mi.com
-  - DOMAIN-SUFFIX,milink.pandora.xiaomi.com
   - DOMAIN-SUFFIX,milotree.com
   - DOMAIN-SUFFIX,mineinvoice.com
   - DOMAIN-SUFFIX,minerva.devices.a2z.com
@@ -4587,8 +4553,6 @@ payload:
   - DOMAIN-SUFFIX,mon-boot.tiktokv.com
   - DOMAIN-SUFFIX,mon-boot.tiktokv.com.edgekey.net
   - DOMAIN-SUFFIX,mon-csj-maliva-ios.byteoversea.com
-  - DOMAIN-SUFFIX,mon-ee.capcutapi.com
-  - DOMAIN-SUFFIX,mon-ee.capcutapi.com.ttdns2.com
   - DOMAIN-SUFFIX,mon-hl.snssdk.com
   - DOMAIN-SUFFIX,mon-i18n.tiktokv.com
   - DOMAIN-SUFFIX,mon-phx.tiktokv.com
@@ -4612,7 +4576,6 @@ payload:
   - DOMAIN-SUFFIX,mon.byteoversea.com
   - DOMAIN-SUFFIX,mon.capcutapi.us
   - DOMAIN-SUFFIX,mon.capcutapi.us.edgesuite.net
-  - DOMAIN-SUFFIX,mon.n.xiaomi.com
   - DOMAIN-SUFFIX,mon.snssdk.com
   - DOMAIN-SUFFIX,mon.tiktokv.com
   - DOMAIN-SUFFIX,mon.tiktokv.eu
@@ -4627,7 +4590,6 @@ payload:
   - DOMAIN-SUFFIX,mon15-normal-useast1a.tiktokv.com
   - DOMAIN-SUFFIX,mon15-normal.tiktokv.com
   - DOMAIN-SUFFIX,mon16-normal-alisg.tiktokv.com
-  - DOMAIN-SUFFIX,mon16-normal-alisg.tiktokv.com.www.sterenwifi.com
   - DOMAIN-SUFFIX,mon16-normal-c-useast1a.tiktokv.com
   - DOMAIN-SUFFIX,mon16-normal-c-useast2a.tiktokv.com
   - DOMAIN-SUFFIX,mon16-normal-ie.tiktokv.eu
@@ -4643,7 +4605,6 @@ payload:
   - DOMAIN-SUFFIX,mon16-normal-useast8.tiktokv.us
   - DOMAIN-SUFFIX,mon16-normal-useast8.us.tiktokv.com
   - DOMAIN-SUFFIX,mon16-normal-useastred.tiktokv.eu
-  - DOMAIN-SUFFIX,mon16-normal-useastred.tiktokv.eu.homeonair.net
   - DOMAIN-SUFFIX,mon16-normal-zr-alisg.tiktokv.com
   - DOMAIN-SUFFIX,mon16-normal-zr-useast1a.tiktokv.com
   - DOMAIN-SUFFIX,mon16-normal-zr.tiktokv.com
@@ -4689,9 +4650,7 @@ payload:
   - DOMAIN-SUFFIX,monbk.tiktokv.com
   - DOMAIN-SUFFIX,monetate.net
   - DOMAIN-SUFFIX,monetizer101.com
-  - DOMAIN-SUFFIX,monitor-stsdk.vivoglobal.com
   - DOMAIN-SUFFIX,monitor.pt.ai.xiaomi.com
-  - DOMAIN-SUFFIX,monitor.scf.pt.xiaomi.com
   - DOMAIN-SUFFIX,monkeyapes.com
   - DOMAIN-SUFFIX,monsterpops.com
   - DOMAIN-SUFFIX,mookie1.com
@@ -4860,7 +4819,6 @@ payload:
   - DOMAIN-SUFFIX,nastydollars.com
   - DOMAIN-SUFFIX,native123.com
   - DOMAIN-SUFFIX,nativeroll.tv
-  - DOMAIN-SUFFIX,nav.sec.miui.com
   - DOMAIN-SUFFIX,navegg.com
   - DOMAIN-SUFFIX,navigator.io
   - DOMAIN-SUFFIX,navrcholu.cz
@@ -5095,7 +5053,6 @@ payload:
   - DOMAIN-SUFFIX,onaudience.com
   - DOMAIN-SUFFIX,onclickads.net
   - DOMAIN-SUFFIX,onegg.site
-  - DOMAIN-SUFFIX,onenoteonline.nel.measure.office.net.homeonair.net
   - DOMAIN-SUFFIX,onestat.com
   - DOMAIN-SUFFIX,onestatfree.com
   - DOMAIN-SUFFIX,online-metrix.net
@@ -5104,7 +5061,6 @@ payload:
   - DOMAIN-SUFFIX,onlinecashmethod.com
   - DOMAIN-SUFFIX,onlinerewardcenter.com
   - DOMAIN-SUFFIX,onlinestarten.net
-  - DOMAIN-SUFFIX,onrt-stsdk.vivoglobal.com
   - DOMAIN-SUFFIX,onscroll.com
   - DOMAIN-SUFFIX,onthe.io
   - DOMAIN-SUFFIX,oop-installer-gl.heytapmobile.com
@@ -5151,7 +5107,6 @@ payload:
   - DOMAIN-SUFFIX,orionember.com
   - DOMAIN-SUFFIX,orsdls.di.runestone.samsung.com
   - DOMAIN-SUFFIX,orsfs.di.runestone.samsung.com
-  - DOMAIN-SUFFIX,ort-stsdk.vivoglobal.com
   - DOMAIN-SUFFIX,os-mon.snssdk.com
   - DOMAIN-SUFFIX,osb-krsvc.samsungqbe.com
   - DOMAIN-SUFFIX,osb.samsungqbe.com
@@ -5234,7 +5189,6 @@ payload:
   - DOMAIN-SUFFIX,partnerad.l.google.com
   - DOMAIN-SUFFIX,partnerads.ysm.yahoo.com
   - DOMAIN-SUFFIX,partnercash.de
-  - DOMAIN-SUFFIX,partnerfraudevents.trafficmanager.net
   - DOMAIN-SUFFIX,partnerhut.com
   - DOMAIN-SUFFIX,partnerlinks.io
   - DOMAIN-SUFFIX,partners.priceline.com
@@ -5381,8 +5335,6 @@ payload:
   - DOMAIN-SUFFIX,pltraffic8.com
   - DOMAIN-SUFFIX,pluckypocket.com
   - DOMAIN-SUFFIX,plugrush.com
-  - DOMAIN-SUFFIX,pmir.sec.miui.com
-  - DOMAIN-SUFFIX,pnrt-stsdk.vivoglobal.com
   - DOMAIN-SUFFIX,pocketfaucet.com
   - DOMAIN-SUFFIX,pocustrack.com
   - DOMAIN-SUFFIX,poemprompt.com
@@ -5467,7 +5419,6 @@ payload:
   - DOMAIN-SUFFIX,prod-eventhub-analytics.servicebus.windows.net
   - DOMAIN-SUFFIX,prod-iwork-events.v.aaplimg.com
   - DOMAIN-SUFFIX,prod-news-notification-events.v.aaplimg.com
-  - DOMAIN-SUFFIX,prod.editor.ads.trafficmanager.net
   - DOMAIN-SUFFIX,production-jobactivity-analytics.servicebus.windows.net
   - DOMAIN-SUFFIX,proext.com
   - DOMAIN-SUFFIX,profero.com
@@ -5497,7 +5448,6 @@ payload:
   - DOMAIN-SUFFIX,proxy.sec.miui.com
   - DOMAIN-SUFFIX,prpops.com
   - DOMAIN-SUFFIX,prsitecheck.com
-  - DOMAIN-SUFFIX,prt-stsdk.vivoglobal.com
   - DOMAIN-SUFFIX,prufenzo.xyz
   - DOMAIN-SUFFIX,ps-ad-lgsmartad-com.aws-prd.net
   - DOMAIN-SUFFIX,ps-eu.amazon-adsystem.com
@@ -5577,7 +5527,6 @@ payload:
   - DOMAIN-SUFFIX,r.msn.com
   - DOMAIN-SUFFIX,r.openai.com
   - DOMAIN-SUFFIX,r.scoota.co
-  - DOMAIN-SUFFIX,r.sg.sec.miui.com
   - DOMAIN-SUFFIX,r.sibmail.havasit.com
   - DOMAIN-SUFFIX,r1.arts-mail.com
   - DOMAIN-SUFFIX,r1.visualwebsiteoptimizer.com
@@ -5690,7 +5639,6 @@ payload:
   - DOMAIN-SUFFIX,report.appmetrica.yandex.net
   - DOMAIN-SUFFIX,report.diagnostic.networking.aws.dev
   - DOMAIN-SUFFIX,report.gras.samsungdm.com
-  - DOMAIN-SUFFIX,report.n.xiaomi.com
   - DOMAIN-SUFFIX,republika.onet.pl
   - DOMAIN-SUFFIX,rescuerhino.com
   - DOMAIN-SUFFIX,researchlog.dbresearch.com
@@ -5980,7 +5928,6 @@ payload:
   - DOMAIN-SUFFIX,samsungads.com
   - DOMAIN-SUFFIX,samsungafrica.demdex.net
   - DOMAIN-SUFFIX,samsungafrica.tt.omtrdc.net
-  - DOMAIN-SUFFIX,samsungallstore.com
   - DOMAIN-SUFFIX,samsungau.api.useinsider.com
   - DOMAIN-SUFFIX,samsungau.demdex.net
   - DOMAIN-SUFFIX,samsungbenelux.tt.omtrdc.net
@@ -6109,7 +6056,6 @@ payload:
   - DOMAIN-SUFFIX,searchads.lb-apple.com.akadns.net
   - DOMAIN-SUFFIX,searchmarketing.com
   - DOMAIN-SUFFIX,searchramp.com
-  - DOMAIN-SUFFIX,sec-cdn.static.intl.xiaomi.net
   - DOMAIN-SUFFIX,sec-cdn.static.xiaomi.net
   - DOMAIN-SUFFIX,sec.resource.xiaomi.net
   - DOMAIN-SUFFIX,secre.jp
@@ -6132,10 +6078,8 @@ payload:
   - DOMAIN-SUFFIX,self-events-data.trafficmanager.net
   - DOMAIN-SUFFIX,semasio.net
   - DOMAIN-SUFFIX,sendmepixel.com
-  - DOMAIN-SUFFIX,sentry.be.xiaomi.com
   - DOMAIN-SUFFIX,sentry.pay.xiaomi.com
   - DOMAIN-SUFFIX,sentry.pt.xiaomi.com
-  - DOMAIN-SUFFIX,sentry.sec.miui.com
   - DOMAIN-SUFFIX,seraphichorizon.com
   - DOMAIN-SUFFIX,serendipityecho.com
   - DOMAIN-SUFFIX,serv0.com
@@ -6315,7 +6259,6 @@ payload:
   - DOMAIN-SUFFIX,spinnaker-js.com
   - DOMAIN-SUFFIX,spirebaboon.com
   - DOMAIN-SUFFIX,spl.zeotap.com
-  - DOMAIN-SUFFIX,spo.nel.measure.office.net.homeonair.net
   - DOMAIN-SUFFIX,sponsorads.de
   - DOMAIN-SUFFIX,sponsored-ads-eu-south-2.amazon-adsystem.com
   - DOMAIN-SUFFIX,sponsored-ads-eu.amazon-adsystem.com
@@ -6332,23 +6275,17 @@ payload:
   - DOMAIN-SUFFIX,sponsored-ads-euc-1.amazon-adsystem.com
   - DOMAIN-SUFFIX,sponsored-ads-fe.amazon-adsystem.com
   - DOMAIN-SUFFIX,sponsored-ads-na.amazon-adsystem.com
-  - DOMAIN-SUFFIX,sponsored-ads.amazon.ae
   - DOMAIN-SUFFIX,sponsored-ads.amazon.ca
   - DOMAIN-SUFFIX,sponsored-ads.amazon.co.jp
   - DOMAIN-SUFFIX,sponsored-ads.amazon.co.uk
-  - DOMAIN-SUFFIX,sponsored-ads.amazon.co.za
   - DOMAIN-SUFFIX,sponsored-ads.amazon.com
   - DOMAIN-SUFFIX,sponsored-ads.amazon.com.au
   - DOMAIN-SUFFIX,sponsored-ads.amazon.com.br
   - DOMAIN-SUFFIX,sponsored-ads.amazon.com.mx
-  - DOMAIN-SUFFIX,sponsored-ads.amazon.com.tr
-  - DOMAIN-SUFFIX,sponsored-ads.amazon.de
-  - DOMAIN-SUFFIX,sponsored-ads.amazon.eg
   - DOMAIN-SUFFIX,sponsored-ads.amazon.es
   - DOMAIN-SUFFIX,sponsored-ads.amazon.fr
   - DOMAIN-SUFFIX,sponsored-ads.amazon.in
   - DOMAIN-SUFFIX,sponsored-ads.amazon.it
-  - DOMAIN-SUFFIX,sponsored-ads.amazon.sa
   - DOMAIN-SUFFIX,sponsored-ads.amazon.sg
   - DOMAIN-SUFFIX,sponsorpro.de
   - DOMAIN-SUFFIX,spookysleet.com
@@ -6394,11 +6331,7 @@ payload:
   - DOMAIN-SUFFIX,st.pubmatic.com
   - DOMAIN-SUFFIX,stack-sonar.com
   - DOMAIN-SUFFIX,stackadapt.com
-  - DOMAIN-SUFFIX,staging-analyze.pt.xiaomi.com
-  - DOMAIN-SUFFIX,staging.api.zhuti.n.xiaomi.com
-  - DOMAIN-SUFFIX,staging.appapi.n.xiaomi.com
   - DOMAIN-SUFFIX,staging.market.n.xiaomi.com
-  - DOMAIN-SUFFIX,staging.stat.pt.xiaomi.com
   - DOMAIN-SUFFIX,stakingsmile.com
   - DOMAIN-SUFFIX,stalesummer.com
   - DOMAIN-SUFFIX,starffa.com
@@ -6480,7 +6413,6 @@ payload:
   - DOMAIN-SUFFIX,strack.pubmatic.com
   - DOMAIN-SUFFIX,straightnest.com
   - DOMAIN-SUFFIX,stream.snssdk.com
-  - DOMAIN-SUFFIX,streamback.ff.avast.sec.miui.com
   - DOMAIN-SUFFIX,stretchsquirrel.com
   - DOMAIN-SUFFIX,stsdk.vivoglobal.com
   - DOMAIN-SUFFIX,studycooking.com
@@ -6602,7 +6534,6 @@ payload:
   - DOMAIN-SUFFIX,tealium.com
   - DOMAIN-SUFFIX,tealiumiq.com
   - DOMAIN-SUFFIX,teams-events-data.trafficmanager.net
-  - DOMAIN-SUFFIX,teams.nel.measure.office.net.homeonair.net
   - DOMAIN-SUFFIX,tedioustooth.com
   - DOMAIN-SUFFIX,teenrevenue.com
   - DOMAIN-SUFFIX,telaria.com
@@ -6625,7 +6556,6 @@ payload:
   - DOMAIN-SUFFIX,tendertest.com
   - DOMAIN-SUFFIX,ter-jrnl-oc.vidaahub.com
   - DOMAIN-SUFFIX,terriblethumb.com
-  - DOMAIN-SUFFIX,test.admin.xmpush.xiaomi.com
   - DOMAIN-SUFFIX,test.samsungrm.net
   - DOMAIN-SUFFIX,testit.miui.com
   - DOMAIN-SUFFIX,text-link-ads.com
@@ -6677,16 +6607,7 @@ payload:
   - DOMAIN-SUFFIX,tinytendency.com
   - DOMAIN-SUFFIX,tiresomethunder.com
   - DOMAIN-SUFFIX,tj-rdx2-lgtvsdp-com.aws-prd.net
-  - DOMAIN-SUFFIX,tj1-new.scf.pt.xiaomi.com
-  - DOMAIN-SUFFIX,tj1.master.pt.xiaomi.com
-  - DOMAIN-SUFFIX,tj1.payment.pt.xiaomi.com
-  - DOMAIN-SUFFIX,tj1.scf.pt.xiaomi.com
-  - DOMAIN-SUFFIX,tj1.staging.ins.pt.xiaomi.com
-  - DOMAIN-SUFFIX,tj1.staging.mifi.pt.xiaomi.com
-  - DOMAIN-SUFFIX,tj1.staging.nfcpay.xiaomi.com
-  - DOMAIN-SUFFIX,tj1.staging.pay.xiaomi.com
   - DOMAIN-SUFFIX,tj1.stagingouter.pay.xiaomi.com
-  - DOMAIN-SUFFIX,tj1.test.pay.xiaomi.com
   - DOMAIN-SUFFIX,tk-beta.amazon-adsystem.com
   - DOMAIN-SUFFIX,tk-eu.amazon-adsystem.com
   - DOMAIN-SUFFIX,tk-gamma.amazon-adsystem.com
@@ -7175,7 +7096,6 @@ payload:
   - DOMAIN-SUFFIX,vfws.amazon-adsystem.com
   - DOMAIN-SUFFIX,vgnp3trk.com
   - DOMAIN-SUFFIX,vhs.wwstat.com
-  - DOMAIN-SUFFIX,vhs.wwstat.com.ctdns.cn
   - DOMAIN-SUFFIX,vhs.wwstat.com.eo.dnse0.com
   - DOMAIN-SUFFIX,vhs.wwstat.com.eo.unicomcdn.com.cn
   - DOMAIN-SUFFIX,vibrantsundown.com

@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-11 12:58:44
-# Total Domains: 7,469
+# Last Updated: 2026-12-12 13:06:27
+# Total Domains: 7,389
 # ==========================================
 /ip dns static
 add name="0001-metrics1-data-hicloud-com.geac.dbankedge.cn" address=0.0.0.0
@@ -196,7 +196,6 @@ add name="acr-us-prd.samsungcloud.tv" address=0.0.0.0
 add name="acr0.samsungcloudsolution.com" address=0.0.0.0
 add name="acridtwist.com" address=0.0.0.0
 add name="actionsplash.com" address=0.0.0.0
-add name="activity.browser.intl.miui.com" address=0.0.0.0
 add name="activity.hybrid.xiaomi.com" address=0.0.0.0
 add name="activity.windows.com" address=0.0.0.0
 add name="actonsoftware.com" address=0.0.0.0
@@ -777,6 +776,7 @@ add name="ads.tmcs.net" address=0.0.0.0
 add name="ads.todoti.com.br" address=0.0.0.0
 add name="ads.toplayaffiliates.com" address=0.0.0.0
 add name="ads.townhall.com" address=0.0.0.0
+add name="ads.trafficmanager.net" address=0.0.0.0
 add name="ads.travelaudience.com" address=0.0.0.0
 add name="ads.trinitymirror.co.uk" address=0.0.0.0
 add name="ads.tso.dennisnet.co.uk" address=0.0.0.0
@@ -1238,7 +1238,6 @@ add name="analytics.cloudron.io" address=0.0.0.0
 add name="analytics.csasecurityapp.com" address=0.0.0.0
 add name="analytics.ext.go-tellm.com" address=0.0.0.0
 add name="analytics.falais.com" address=0.0.0.0
-add name="analytics.ff.avast.sec.miui.com" address=0.0.0.0
 add name="analytics.google.com" address=0.0.0.0
 add name="analytics.htmedia.in" address=0.0.0.0
 add name="analytics.inlinemanual.com" address=0.0.0.0
@@ -1309,7 +1308,6 @@ add name="ao-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="ao-info-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="ao-rdx2-lgtvsdp-com.aws-prd.net" address=0.0.0.0
 add name="api-adservices.apple.com" address=0.0.0.0
-add name="api-analytics-qa.samsungknox.com" address=0.0.0.0
 add name="api-cn.cdo.heytapmobi.com" address=0.0.0.0
 add name="api-ext.bixbitemarketing.com" address=0.0.0.0
 add name="api-gl.cdo.heytapmobi.com" address=0.0.0.0
@@ -1319,16 +1317,13 @@ add name="api-id.play.heytapmobile.com" address=0.0.0.0
 add name="api-id.theme.heytapmobi.com" address=0.0.0.0
 add name="api-id.theme.heytapmobile.com" address=0.0.0.0
 add name="api-rec.stellar.intl.miui.com" address=0.0.0.0
-add name="api-samsung.swypeconnect.com" address=0.0.0.0
 add name="api.accelerator.intl.miui.com" address=0.0.0.0
-add name="api.account.preview.n.xiaomi.net" address=0.0.0.0
 add name="api.ads.xiaomi.com" address=0.0.0.0
 add name="api.affiliations.site" address=0.0.0.0
 add name="api.amplitude.com" address=0.0.0.0
 add name="api.appmetrica.yandex.ru" address=0.0.0.0
 add name="api.aurogon.intl.miui.com" address=0.0.0.0
 add name="api.bbs.miui.com" address=0.0.0.0
-add name="api.browser.intl.miui.com" address=0.0.0.0
 add name="api.brs.intl.miui.com" address=0.0.0.0
 add name="api.calendar.intl.miui.com" address=0.0.0.0
 add name="api.collect.data.intl.miui.com" address=0.0.0.0
@@ -1367,7 +1362,6 @@ add name="api.xmpush.global.xiaomi.com" address=0.0.0.0
 add name="api.xmpush.xiaomi.com" address=0.0.0.0
 add name="api2.amplitude.com" address=0.0.0.0
 add name="apisnd.heytapmobi.com" address=0.0.0.0
-add name="apkrep.ff.avast.sec.miui.com" address=0.0.0.0
 add name="apm-ap.yun.hihonor.com" address=0.0.0.0
 add name="apm-eu.yun.hihonor.com" address=0.0.0.0
 add name="apm-fr.yun.hihonor.com" address=0.0.0.0
@@ -1507,7 +1501,6 @@ add name="au-nrt-stsdk.vivoglobal.com" address=0.0.0.0
 add name="au-ort-stsdk.vivoglobal.com" address=0.0.0.0
 add name="au-pnrt-stsdk.vivoglobal.com" address=0.0.0.0
 add name="au-rdx2-lgtvsdp-com.aws-prd.net" address=0.0.0.0
-add name="au.ff.avast.sec.miui.com" address=0.0.0.0
 add name="au.tv.global.mi.com" address=0.0.0.0
 add name="auc-visio-telemetry.officeapps.live.com" address=0.0.0.0
 add name="auctionads.com" address=0.0.0.0
@@ -1521,7 +1514,6 @@ add name="audit.webinform.hu" address=0.0.0.0
 add name="augur.io" address=0.0.0.0
 add name="auth.api.gitv.tv" address=0.0.0.0
 add name="auth.be.sec.miui.com" address=0.0.0.0
-add name="auth.ff.avast.sec.miui.com" address=0.0.0.0
 add name="authbe.sec.intl.miui.com" address=0.0.0.0
 add name="auto-bannertausch.de" address=0.0.0.0
 add name="avalonalbum.com" address=0.0.0.0
@@ -1801,7 +1793,6 @@ add name="bttrack.com" address=0.0.0.0
 add name="bubblyaction.com" address=0.0.0.0
 add name="buddycanvas.com" address=0.0.0.0
 add name="bugpuk.ru" address=0.0.0.0
-add name="bugreport.pt.xiaomi.com" address=0.0.0.0
 add name="bugreport.xiaomi.net" address=0.0.0.0
 add name="bugs.firebat.prime-video.amazon.dev" address=0.0.0.0
 add name="bullseye.backbeatmedia.com" address=0.0.0.0
@@ -2330,7 +2321,6 @@ add name="connextra.com" address=0.0.0.0
 add name="consciouscheese.com" address=0.0.0.0
 add name="consensad.com" address=0.0.0.0
 add name="consensu.org" address=0.0.0.0
-add name="console.admin.xmpush.xiaomi.com" address=0.0.0.0
 add name="contadores.miarroba.com" address=0.0.0.0
 add name="content.acc-hd.de" address=0.0.0.0
 add name="content.ad" address=0.0.0.0
@@ -2513,7 +2503,6 @@ add name="detectdiscovery.com" address=0.0.0.0
 add name="dev-apigw.samsungdmroute.com" address=0.0.0.0
 add name="dev.api.zhuti.n.xiaomi.com" address=0.0.0.0
 add name="dev.market.n.xiaomi.com" address=0.0.0.0
-add name="dev.staging.api.developer.n.xiaomi.com" address=0.0.0.0
 add name="dev.visualwebsiteoptimizer.com" address=0.0.0.0
 add name="device-metrics-us-2.amazon.com" address=0.0.0.0
 add name="device-metrics-us-ud.amazon.com" address=0.0.0.0
@@ -2616,7 +2605,6 @@ add name="dt.hicloud.com" address=0.0.0.0
 add name="dt.hihonorcloud.com" address=0.0.0.0
 add name="dual-s-ring.msedge.net" address=0.0.0.0
 add name="dustyhammer.com" address=0.0.0.0
-add name="dvb.pandora.xiaomi.com" address=0.0.0.0
 add name="dvb.pre.pandora.xiaomi.com" address=0.0.0.0
 add name="dyntrk.com" address=0.0.0.0
 add name="dz-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
@@ -2649,7 +2637,6 @@ add name="eclick.vn" address=0.0.0.0
 add name="eclicks.deliveroo.com" address=0.0.0.0
 add name="eclkspbn.com" address=0.0.0.0
 add name="ecoupons.com" address=0.0.0.0
-add name="ecs.nel.measure.office.net.homeonair.net" address=0.0.0.0
 add name="edaa.eu" address=0.0.0.0
 add name="edgexads.com" address=0.0.0.0
 add name="ee-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
@@ -2810,7 +2797,6 @@ add name="ex-romsp-unifyconfig.vivoglobal.com" address=0.0.0.0
 add name="exampleshake.com" address=0.0.0.0
 add name="excel-telemetry.officeapps.live.com" address=0.0.0.0
 add name="excel-telemetry.wac.trafficmanager.net" address=0.0.0.0
-add name="excelonline.nel.measure.office.net.homeonair.net" address=0.0.0.0
 add name="exchange-it.com" address=0.0.0.0
 add name="exchangead.com" address=0.0.0.0
 add name="exchangeclicksonline.com" address=0.0.0.0
@@ -2834,17 +2820,10 @@ add name="extlog.snssdk.com" address=0.0.0.0
 add name="extractobservation.com" address=0.0.0.0
 add name="extranet.ap-south-1.miui-l7-feedback.gualne84bg.elb.xiaomi.com" address=0.0.0.0
 add name="extranet.ap-south-1.miui-l7-feedback.y5qvxdjy6g.elb.xiaomi.com" address=0.0.0.0
-add name="extranet.ap-southeast-1.miui-l7-feedback.d6ocem01vo.elb.xiaomi.com" address=0.0.0.0
 add name="extranet.ap-southeast-1.miui-l7-feedback.qkou0akepj.elb.xiaomi.com" address=0.0.0.0
 add name="extranet.ap-southeast-1.miui-l7-feedback.s3hawgekth.elb.xiaomi.com" address=0.0.0.0
 add name="extranet.c3.bigdata-l7-dp-lan.x0x8wmy6im.elb.xiaomi.com" address=0.0.0.0
-add name="extranet.c3.bigdata-l7-trackservice.nbnpzmfyom.elb.xiaomi.com" address=0.0.0.0
 add name="extranet.c3.feedback.2ddfrkx42q.elb.xiaomi.com" address=0.0.0.0
-add name="extranet.c3.miui-l7-feedback.1irknwwveg.elb.xiaomi.com" address=0.0.0.0
-add name="extranet.c4.miui-l7-feedback.izsagsovue.elb.xiaomi.com" address=0.0.0.0
-add name="extranet.c4.miui-l7-feedback.q2fo3bs76f.elb.xiaomi.com" address=0.0.0.0
-add name="extranet.eu-east-1.miui-l7-feedback.c7qiwffdmn.elb.xiaomi.com" address=0.0.0.0
-add name="extranet.eu-east-1.miui-l7-feedback.fvlyh0lisv.elb.xiaomi.com" address=0.0.0.0
 add name="extreme-dm.com" address=0.0.0.0
 add name="extremetracking.com" address=0.0.0.0
 add name="eyeota.net" address=0.0.0.0
@@ -3442,7 +3421,6 @@ add name="id.tv.global.mi.com" address=0.0.0.0
 add name="id5-sync.com" address=0.0.0.0
 add name="idealadvertising.net" address=0.0.0.0
 add name="identity.browserapps.amazon.de" address=0.0.0.0
-add name="identity.nel.measure.office.net.intern.schreinereistumpf.de" address=0.0.0.0
 add name="idevaffiliate.com" address=0.0.0.0
 add name="idiagnostics-mdn1.apple.com" address=0.0.0.0
 add name="idiagnostics.apple.com" address=0.0.0.0
@@ -3604,12 +3582,10 @@ add name="internalcondition.com" address=0.0.0.0
 add name="internetfuel.com" address=0.0.0.0
 add name="interreklame.de" address=0.0.0.0
 add name="intl.up.w.xk.miui.com" address=0.0.0.0
-add name="intranet.c3.bigdata-l7-trackservice.eup4xvxeqr.elb.xiaomi.com" address=0.0.0.0
 add name="invitation.samsungiotcloud.com" address=0.0.0.0
 add name="invoice.netroam.mihome.xiaomi.net" address=0.0.0.0
 add name="ioam.de" address=0.0.0.0
 add name="iot-earbuds-cn.heytapmobi.com" address=0.0.0.0
-add name="ip-info.ff.avast.sec.miui.com" address=0.0.0.0
 add name="ip.ptqy.gitv.tv" address=0.0.0.0
 add name="ip.ro" address=0.0.0.0
 add name="iperceptions.com" address=0.0.0.0
@@ -3721,6 +3697,7 @@ add name="ke-rdx2-lgtvsdp-com.aws-prd.net" address=0.0.0.0
 add name="kg-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="kg-info-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="kg-legacy-analytics.servicebus.windows.net" address=0.0.0.0
+add name="kg-rdx2-lgtvsdp-com.aws-prd.net" address=0.0.0.0
 add name="kh-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="kh-info-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="kh-rdx2-lgtvsdp-com.aws-prd.net" address=0.0.0.0
@@ -3793,7 +3770,6 @@ add name="lazybumblebee.com" address=0.0.0.0
 add name="lb-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="lb-info-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="lbn.ru" address=0.0.0.0
-add name="lbs-samsung.swypeconnect.com" address=0.0.0.0
 add name="lead02.com" address=0.0.0.0
 add name="leadboltads.net" address=0.0.0.0
 add name="leadclick.com" address=0.0.0.0
@@ -3943,6 +3919,7 @@ add name="ln-ring.msedge.net" address=0.0.0.0
 add name="lnks.gd" address=0.0.0.0
 add name="loading321.com" address=0.0.0.0
 add name="loadsurprise.com" address=0.0.0.0
+add name="location-i18n.tiktok.com" address=0.0.0.0
 add name="location-i18n.tiktokv.com" address=0.0.0.0
 add name="location-ie.tiktokv.eu" address=0.0.0.0
 add name="location-microsoft-com.b-0005.b-msedge.net" address=0.0.0.0
@@ -4015,7 +3992,6 @@ add name="log-sg.capcutapi.com" address=0.0.0.0
 add name="log-sg.capcutapi.com.edgesuite.net" address=0.0.0.0
 add name="log-sg.capcutapi.com.ttdns2.com" address=0.0.0.0
 add name="log-snssdk.tiktokv-us.com" address=0.0.0.0
-add name="log-tiktok.byteoversea.net" address=0.0.0.0
 add name="log-v2-boot.capcutapi.com" address=0.0.0.0
 add name="log-v2-boot.capcutapi.com.edgesuite.net" address=0.0.0.0
 add name="log-v2-boot.capcutapi.com.ttdns2.com" address=0.0.0.0
@@ -4032,7 +4008,6 @@ add name="log.byteoversea.com" address=0.0.0.0
 add name="log.capcutapi.us" address=0.0.0.0
 add name="log.logrocket.io" address=0.0.0.0
 add name="log.pinterest.com" address=0.0.0.0
-add name="log.pt.xiaomi.com" address=0.0.0.0
 add name="log.snssdk.com" address=0.0.0.0
 add name="log.tiktokv.com" address=0.0.0.0
 add name="log.tiktokv.eu" address=0.0.0.0
@@ -4078,6 +4053,7 @@ add name="log19-applog-useast1a.tiktokv.com" address=0.0.0.0
 add name="log19-applog-useast2a.tiktokv.com" address=0.0.0.0
 add name="log19-applog-useast5.us.tiktokv.com" address=0.0.0.0
 add name="log19-normal-alisg.tiktokv.com" address=0.0.0.0
+add name="log19-normal-alisg.tiktokv.com.www.sterenwifi.com" address=0.0.0.0
 add name="log19-normal-no1a.tiktokv.eu" address=0.0.0.0
 add name="log19-normal-useast1a.tiktokv.com" address=0.0.0.0
 add name="log19-normal-useast2a.tiktokv.com" address=0.0.0.0
@@ -4098,10 +4074,6 @@ add name="log22-normal-zr-useast1a.tiktokv.com" address=0.0.0.0
 add name="log22-normal-zr.tiktokv.com" address=0.0.0.0
 add name="log22-normal.capcutapi.com" address=0.0.0.0
 add name="log22-normal.tiktokv.com" address=0.0.0.0
-add name="log3-normal-c-alisg.tiktokv.com" address=0.0.0.0
-add name="log3-normal-c-alisg.tiktokv.com.w.kunlunsl.com" address=0.0.0.0
-add name="log3-normal-c-useast1a.tiktokv.com" address=0.0.0.0
-add name="log3-normal-c-useast1a.tiktokv.com.w.kunlunsl.com" address=0.0.0.0
 add name="log31-normal-alisg.tiktokv.com" address=0.0.0.0
 add name="log31-normal-no1a.tiktokv.eu" address=0.0.0.0
 add name="log31-normal-sg.capcutapi.com" address=0.0.0.0
@@ -4144,7 +4116,6 @@ add name="logbk.tiktokv.com" address=0.0.0.0
 add name="logforward.browser.heytapmobi.com" address=0.0.0.0
 add name="logger.snackly.co" address=0.0.0.0
 add name="logs.appsource.microsoft.com" address=0.0.0.0
-add name="logs.n.xiaomi.com" address=0.0.0.0
 add name="logs.roku.com" address=0.0.0.0
 add name="logs.spilgames.com" address=0.0.0.0
 add name="logservice-dra.platform.hicloud.com" address=0.0.0.0
@@ -4192,7 +4163,6 @@ add name="m.beehive.in.intl.miui.com" address=0.0.0.0
 add name="m.trb.com" address=0.0.0.0
 add name="m2.ai" address=0.0.0.0
 add name="m32.media" address=0.0.0.0
-add name="m365cdn.nel.measure.office.net.homeonair.net" address=0.0.0.0
 add name="m4n.nl" address=0.0.0.0
 add name="m6r.eu" address=0.0.0.0
 add name="ma-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
@@ -4273,7 +4243,6 @@ add name="mcs-sg.tiktok.com.edgekey.net" address=0.0.0.0
 add name="mcs-sg.tiktok.com.ttdns2.com" address=0.0.0.0
 add name="mcs-sg.tiktokv.com" address=0.0.0.0
 add name="mcs-sg.tiktokv.com.edgekey.net" address=0.0.0.0
-add name="mcs-tiktok.byteoversea.net" address=0.0.0.0
 add name="mcs-ttp2.tiktokv.us" address=0.0.0.0
 add name="mcs-ttp2.tiktokv.us.edgesuite.net" address=0.0.0.0
 add name="mcs-ttp2.us.tiktok.com" address=0.0.0.0
@@ -4290,7 +4259,6 @@ add name="mcs-va.tiktokv.com.edgekey.net" address=0.0.0.0
 add name="mcs-va.tiktokv.com.ttdns2.com" address=0.0.0.0
 add name="mcs.capcutapi.us" address=0.0.0.0
 add name="mcs.snssdk.com" address=0.0.0.0
-add name="mcs.tiktok-row.net" address=0.0.0.0
 add name="mcs.tiktokv.us" address=0.0.0.0
 add name="mcs.tiktokv.us.edgesuite.net" address=0.0.0.0
 add name="mcs.tiktokw.us" address=0.0.0.0
@@ -4304,7 +4272,6 @@ add name="mcs16-normal-no1a.tiktokw.eu.edgesuite.net" address=0.0.0.0
 add name="mcs16-normal-us-ttp.capcutapi.us" address=0.0.0.0
 add name="mcs16-normal-useastred.tiktokw.eu" address=0.0.0.0
 add name="mcs16-normal-useastred.tiktokw.eu.edgesuite.net" address=0.0.0.0
-add name="mcs16-normal-useastred.tiktokw.eu.homeonair.net" address=0.0.0.0
 add name="mcs16-normal-ycru.tiktok.com" address=0.0.0.0
 add name="md-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="md-info-lgsmartad-com.aws-prd.net" address=0.0.0.0
@@ -4418,6 +4385,8 @@ add name="measure.office.com" address=0.0.0.0
 add name="measure.office.com.akamaized.net" address=0.0.0.0
 add name="measure.office.net" address=0.0.0.0
 add name="measure.office.net.edgesuite.net" address=0.0.0.0
+add name="measure.office.net.homeonair.net" address=0.0.0.0
+add name="measure.office.net.intern.schreinereistumpf.de" address=0.0.0.0
 add name="measuremap.com" address=0.0.0.0
 add name="meatydime.com" address=0.0.0.0
 add name="media-adrunner.mycomputer.com" address=0.0.0.0
@@ -4463,7 +4432,6 @@ add name="metajaws.com" address=0.0.0.0
 add name="metanetwork.com" address=0.0.0.0
 add name="methodcash.com" address=0.0.0.0
 add name="metok.sys.miui.com" address=0.0.0.0
-add name="metric.account-samsung.com" address=0.0.0.0
 add name="metric.appex-rf.msn.com" address=0.0.0.0
 add name="metrics-a.wbx2.com" address=0.0.0.0
 add name="metrics-dra.dt.dbankcloud.cn" address=0.0.0.0
@@ -4507,11 +4475,9 @@ add name="mi4crawler.pandora.xiaomi.com" address=0.0.0.0
 add name="mibi.api.xiaomi.com" address=0.0.0.0
 add name="mibi.stat.pt.xiaomi.com" address=0.0.0.0
 add name="mibi.xiaomi.com" address=0.0.0.0
-add name="micloudevents.preview.n.xiaomi.com" address=0.0.0.0
 add name="microstatic.pl" address=0.0.0.0
 add name="microticker.com" address=0.0.0.0
 add name="migc.g.mi.com" address=0.0.0.0
-add name="milink.pandora.xiaomi.com" address=0.0.0.0
 add name="milotree.com" address=0.0.0.0
 add name="mineinvoice.com" address=0.0.0.0
 add name="minerva.devices.a2z.com" address=0.0.0.0
@@ -4587,8 +4553,6 @@ add name="mon-boot.capcutapi.com.ttdns2.com" address=0.0.0.0
 add name="mon-boot.tiktokv.com" address=0.0.0.0
 add name="mon-boot.tiktokv.com.edgekey.net" address=0.0.0.0
 add name="mon-csj-maliva-ios.byteoversea.com" address=0.0.0.0
-add name="mon-ee.capcutapi.com" address=0.0.0.0
-add name="mon-ee.capcutapi.com.ttdns2.com" address=0.0.0.0
 add name="mon-hl.snssdk.com" address=0.0.0.0
 add name="mon-i18n.tiktokv.com" address=0.0.0.0
 add name="mon-phx.tiktokv.com" address=0.0.0.0
@@ -4612,7 +4576,6 @@ add name="mon.be.xiaomi.com" address=0.0.0.0
 add name="mon.byteoversea.com" address=0.0.0.0
 add name="mon.capcutapi.us" address=0.0.0.0
 add name="mon.capcutapi.us.edgesuite.net" address=0.0.0.0
-add name="mon.n.xiaomi.com" address=0.0.0.0
 add name="mon.snssdk.com" address=0.0.0.0
 add name="mon.tiktokv.com" address=0.0.0.0
 add name="mon.tiktokv.eu" address=0.0.0.0
@@ -4627,7 +4590,6 @@ add name="mon15-normal-useast1a-checkout.tiktokv.com" address=0.0.0.0
 add name="mon15-normal-useast1a.tiktokv.com" address=0.0.0.0
 add name="mon15-normal.tiktokv.com" address=0.0.0.0
 add name="mon16-normal-alisg.tiktokv.com" address=0.0.0.0
-add name="mon16-normal-alisg.tiktokv.com.www.sterenwifi.com" address=0.0.0.0
 add name="mon16-normal-c-useast1a.tiktokv.com" address=0.0.0.0
 add name="mon16-normal-c-useast2a.tiktokv.com" address=0.0.0.0
 add name="mon16-normal-ie.tiktokv.eu" address=0.0.0.0
@@ -4643,7 +4605,6 @@ add name="mon16-normal-useast5.tiktokv.us" address=0.0.0.0
 add name="mon16-normal-useast8.tiktokv.us" address=0.0.0.0
 add name="mon16-normal-useast8.us.tiktokv.com" address=0.0.0.0
 add name="mon16-normal-useastred.tiktokv.eu" address=0.0.0.0
-add name="mon16-normal-useastred.tiktokv.eu.homeonair.net" address=0.0.0.0
 add name="mon16-normal-zr-alisg.tiktokv.com" address=0.0.0.0
 add name="mon16-normal-zr-useast1a.tiktokv.com" address=0.0.0.0
 add name="mon16-normal-zr.tiktokv.com" address=0.0.0.0
@@ -4689,9 +4650,7 @@ add name="monarchads.com" address=0.0.0.0
 add name="monbk.tiktokv.com" address=0.0.0.0
 add name="monetate.net" address=0.0.0.0
 add name="monetizer101.com" address=0.0.0.0
-add name="monitor-stsdk.vivoglobal.com" address=0.0.0.0
 add name="monitor.pt.ai.xiaomi.com" address=0.0.0.0
-add name="monitor.scf.pt.xiaomi.com" address=0.0.0.0
 add name="monkeyapes.com" address=0.0.0.0
 add name="monsterpops.com" address=0.0.0.0
 add name="mookie1.com" address=0.0.0.0
@@ -4860,7 +4819,6 @@ add name="nappyneck.com" address=0.0.0.0
 add name="nastydollars.com" address=0.0.0.0
 add name="native123.com" address=0.0.0.0
 add name="nativeroll.tv" address=0.0.0.0
-add name="nav.sec.miui.com" address=0.0.0.0
 add name="navegg.com" address=0.0.0.0
 add name="navigator.io" address=0.0.0.0
 add name="navrcholu.cz" address=0.0.0.0
@@ -5095,7 +5053,6 @@ add name="omtrdc.net" address=0.0.0.0
 add name="onaudience.com" address=0.0.0.0
 add name="onclickads.net" address=0.0.0.0
 add name="onegg.site" address=0.0.0.0
-add name="onenoteonline.nel.measure.office.net.homeonair.net" address=0.0.0.0
 add name="onestat.com" address=0.0.0.0
 add name="onestatfree.com" address=0.0.0.0
 add name="online-metrix.net" address=0.0.0.0
@@ -5104,7 +5061,6 @@ add name="onlinecash.com" address=0.0.0.0
 add name="onlinecashmethod.com" address=0.0.0.0
 add name="onlinerewardcenter.com" address=0.0.0.0
 add name="onlinestarten.net" address=0.0.0.0
-add name="onrt-stsdk.vivoglobal.com" address=0.0.0.0
 add name="onscroll.com" address=0.0.0.0
 add name="onthe.io" address=0.0.0.0
 add name="oop-installer-gl.heytapmobile.com" address=0.0.0.0
@@ -5151,7 +5107,6 @@ add name="origin.fe-ad-lb-ttp.useast8.byteigtm-us.com" address=0.0.0.0
 add name="orionember.com" address=0.0.0.0
 add name="orsdls.di.runestone.samsung.com" address=0.0.0.0
 add name="orsfs.di.runestone.samsung.com" address=0.0.0.0
-add name="ort-stsdk.vivoglobal.com" address=0.0.0.0
 add name="os-mon.snssdk.com" address=0.0.0.0
 add name="osb-krsvc.samsungqbe.com" address=0.0.0.0
 add name="osb.samsungqbe.com" address=0.0.0.0
@@ -5234,7 +5189,6 @@ add name="partner.pelikan.cz" address=0.0.0.0
 add name="partnerad.l.google.com" address=0.0.0.0
 add name="partnerads.ysm.yahoo.com" address=0.0.0.0
 add name="partnercash.de" address=0.0.0.0
-add name="partnerfraudevents.trafficmanager.net" address=0.0.0.0
 add name="partnerhut.com" address=0.0.0.0
 add name="partnerlinks.io" address=0.0.0.0
 add name="partners.priceline.com" address=0.0.0.0
@@ -5381,8 +5335,6 @@ add name="plotrabbit.com" address=0.0.0.0
 add name="pltraffic8.com" address=0.0.0.0
 add name="pluckypocket.com" address=0.0.0.0
 add name="plugrush.com" address=0.0.0.0
-add name="pmir.sec.miui.com" address=0.0.0.0
-add name="pnrt-stsdk.vivoglobal.com" address=0.0.0.0
 add name="pocketfaucet.com" address=0.0.0.0
 add name="pocustrack.com" address=0.0.0.0
 add name="poemprompt.com" address=0.0.0.0
@@ -5467,7 +5419,6 @@ add name="prod-event-relay-weather-api.v.aaplimg.com" address=0.0.0.0
 add name="prod-eventhub-analytics.servicebus.windows.net" address=0.0.0.0
 add name="prod-iwork-events.v.aaplimg.com" address=0.0.0.0
 add name="prod-news-notification-events.v.aaplimg.com" address=0.0.0.0
-add name="prod.editor.ads.trafficmanager.net" address=0.0.0.0
 add name="production-jobactivity-analytics.servicebus.windows.net" address=0.0.0.0
 add name="proext.com" address=0.0.0.0
 add name="profero.com" address=0.0.0.0
@@ -5497,7 +5448,6 @@ add name="proxy-skadnetwork.apple.com" address=0.0.0.0
 add name="proxy.sec.miui.com" address=0.0.0.0
 add name="prpops.com" address=0.0.0.0
 add name="prsitecheck.com" address=0.0.0.0
-add name="prt-stsdk.vivoglobal.com" address=0.0.0.0
 add name="prufenzo.xyz" address=0.0.0.0
 add name="ps-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="ps-eu.amazon-adsystem.com" address=0.0.0.0
@@ -5577,7 +5527,6 @@ add name="r.marketing.dubaisothebys.com" address=0.0.0.0
 add name="r.msn.com" address=0.0.0.0
 add name="r.openai.com" address=0.0.0.0
 add name="r.scoota.co" address=0.0.0.0
-add name="r.sg.sec.miui.com" address=0.0.0.0
 add name="r.sibmail.havasit.com" address=0.0.0.0
 add name="r1.arts-mail.com" address=0.0.0.0
 add name="r1.visualwebsiteoptimizer.com" address=0.0.0.0
@@ -5690,7 +5639,6 @@ add name="report.ap.yandex-net.ru" address=0.0.0.0
 add name="report.appmetrica.yandex.net" address=0.0.0.0
 add name="report.diagnostic.networking.aws.dev" address=0.0.0.0
 add name="report.gras.samsungdm.com" address=0.0.0.0
-add name="report.n.xiaomi.com" address=0.0.0.0
 add name="republika.onet.pl" address=0.0.0.0
 add name="rescuerhino.com" address=0.0.0.0
 add name="researchlog.dbresearch.com" address=0.0.0.0
@@ -5980,7 +5928,6 @@ add name="samsungads.adsmeasurement.com" address=0.0.0.0
 add name="samsungads.com" address=0.0.0.0
 add name="samsungafrica.demdex.net" address=0.0.0.0
 add name="samsungafrica.tt.omtrdc.net" address=0.0.0.0
-add name="samsungallstore.com" address=0.0.0.0
 add name="samsungau.api.useinsider.com" address=0.0.0.0
 add name="samsungau.demdex.net" address=0.0.0.0
 add name="samsungbenelux.tt.omtrdc.net" address=0.0.0.0
@@ -6109,7 +6056,6 @@ add name="searchads.apple.com.edgesuite.net" address=0.0.0.0
 add name="searchads.lb-apple.com.akadns.net" address=0.0.0.0
 add name="searchmarketing.com" address=0.0.0.0
 add name="searchramp.com" address=0.0.0.0
-add name="sec-cdn.static.intl.xiaomi.net" address=0.0.0.0
 add name="sec-cdn.static.xiaomi.net" address=0.0.0.0
 add name="sec.resource.xiaomi.net" address=0.0.0.0
 add name="secre.jp" address=0.0.0.0
@@ -6132,10 +6078,8 @@ add name="selectivesummer.com" address=0.0.0.0
 add name="self-events-data.trafficmanager.net" address=0.0.0.0
 add name="semasio.net" address=0.0.0.0
 add name="sendmepixel.com" address=0.0.0.0
-add name="sentry.be.xiaomi.com" address=0.0.0.0
 add name="sentry.pay.xiaomi.com" address=0.0.0.0
 add name="sentry.pt.xiaomi.com" address=0.0.0.0
-add name="sentry.sec.miui.com" address=0.0.0.0
 add name="seraphichorizon.com" address=0.0.0.0
 add name="serendipityecho.com" address=0.0.0.0
 add name="serv0.com" address=0.0.0.0
@@ -6315,7 +6259,6 @@ add name="spinbox.versiontracker.com" address=0.0.0.0
 add name="spinnaker-js.com" address=0.0.0.0
 add name="spirebaboon.com" address=0.0.0.0
 add name="spl.zeotap.com" address=0.0.0.0
-add name="spo.nel.measure.office.net.homeonair.net" address=0.0.0.0
 add name="sponsorads.de" address=0.0.0.0
 add name="sponsored-ads-eu-south-2.amazon-adsystem.com" address=0.0.0.0
 add name="sponsored-ads-eu.amazon-adsystem.com" address=0.0.0.0
@@ -6332,23 +6275,17 @@ add name="sponsored-ads-eu.jobs.amazon.co.za" address=0.0.0.0
 add name="sponsored-ads-euc-1.amazon-adsystem.com" address=0.0.0.0
 add name="sponsored-ads-fe.amazon-adsystem.com" address=0.0.0.0
 add name="sponsored-ads-na.amazon-adsystem.com" address=0.0.0.0
-add name="sponsored-ads.amazon.ae" address=0.0.0.0
 add name="sponsored-ads.amazon.ca" address=0.0.0.0
 add name="sponsored-ads.amazon.co.jp" address=0.0.0.0
 add name="sponsored-ads.amazon.co.uk" address=0.0.0.0
-add name="sponsored-ads.amazon.co.za" address=0.0.0.0
 add name="sponsored-ads.amazon.com" address=0.0.0.0
 add name="sponsored-ads.amazon.com.au" address=0.0.0.0
 add name="sponsored-ads.amazon.com.br" address=0.0.0.0
 add name="sponsored-ads.amazon.com.mx" address=0.0.0.0
-add name="sponsored-ads.amazon.com.tr" address=0.0.0.0
-add name="sponsored-ads.amazon.de" address=0.0.0.0
-add name="sponsored-ads.amazon.eg" address=0.0.0.0
 add name="sponsored-ads.amazon.es" address=0.0.0.0
 add name="sponsored-ads.amazon.fr" address=0.0.0.0
 add name="sponsored-ads.amazon.in" address=0.0.0.0
 add name="sponsored-ads.amazon.it" address=0.0.0.0
-add name="sponsored-ads.amazon.sa" address=0.0.0.0
 add name="sponsored-ads.amazon.sg" address=0.0.0.0
 add name="sponsorpro.de" address=0.0.0.0
 add name="spookysleet.com" address=0.0.0.0
@@ -6394,11 +6331,7 @@ add name="st.dynamicyield.com" address=0.0.0.0
 add name="st.pubmatic.com" address=0.0.0.0
 add name="stack-sonar.com" address=0.0.0.0
 add name="stackadapt.com" address=0.0.0.0
-add name="staging-analyze.pt.xiaomi.com" address=0.0.0.0
-add name="staging.api.zhuti.n.xiaomi.com" address=0.0.0.0
-add name="staging.appapi.n.xiaomi.com" address=0.0.0.0
 add name="staging.market.n.xiaomi.com" address=0.0.0.0
-add name="staging.stat.pt.xiaomi.com" address=0.0.0.0
 add name="stakingsmile.com" address=0.0.0.0
 add name="stalesummer.com" address=0.0.0.0
 add name="starffa.com" address=0.0.0.0
@@ -6480,7 +6413,6 @@ add name="storygize.net" address=0.0.0.0
 add name="strack.pubmatic.com" address=0.0.0.0
 add name="straightnest.com" address=0.0.0.0
 add name="stream.snssdk.com" address=0.0.0.0
-add name="streamback.ff.avast.sec.miui.com" address=0.0.0.0
 add name="stretchsquirrel.com" address=0.0.0.0
 add name="stsdk.vivoglobal.com" address=0.0.0.0
 add name="studycooking.com" address=0.0.0.0
@@ -6602,7 +6534,6 @@ add name="tealium.cbsnews.com" address=0.0.0.0
 add name="tealium.com" address=0.0.0.0
 add name="tealiumiq.com" address=0.0.0.0
 add name="teams-events-data.trafficmanager.net" address=0.0.0.0
-add name="teams.nel.measure.office.net.homeonair.net" address=0.0.0.0
 add name="tedioustooth.com" address=0.0.0.0
 add name="teenrevenue.com" address=0.0.0.0
 add name="telaria.com" address=0.0.0.0
@@ -6625,7 +6556,6 @@ add name="tend.io" address=0.0.0.0
 add name="tendertest.com" address=0.0.0.0
 add name="ter-jrnl-oc.vidaahub.com" address=0.0.0.0
 add name="terriblethumb.com" address=0.0.0.0
-add name="test.admin.xmpush.xiaomi.com" address=0.0.0.0
 add name="test.samsungrm.net" address=0.0.0.0
 add name="testit.miui.com" address=0.0.0.0
 add name="text-link-ads.com" address=0.0.0.0
@@ -6677,16 +6607,7 @@ add name="tinybluewhale.com" address=0.0.0.0
 add name="tinytendency.com" address=0.0.0.0
 add name="tiresomethunder.com" address=0.0.0.0
 add name="tj-rdx2-lgtvsdp-com.aws-prd.net" address=0.0.0.0
-add name="tj1-new.scf.pt.xiaomi.com" address=0.0.0.0
-add name="tj1.master.pt.xiaomi.com" address=0.0.0.0
-add name="tj1.payment.pt.xiaomi.com" address=0.0.0.0
-add name="tj1.scf.pt.xiaomi.com" address=0.0.0.0
-add name="tj1.staging.ins.pt.xiaomi.com" address=0.0.0.0
-add name="tj1.staging.mifi.pt.xiaomi.com" address=0.0.0.0
-add name="tj1.staging.nfcpay.xiaomi.com" address=0.0.0.0
-add name="tj1.staging.pay.xiaomi.com" address=0.0.0.0
 add name="tj1.stagingouter.pay.xiaomi.com" address=0.0.0.0
-add name="tj1.test.pay.xiaomi.com" address=0.0.0.0
 add name="tk-beta.amazon-adsystem.com" address=0.0.0.0
 add name="tk-eu.amazon-adsystem.com" address=0.0.0.0
 add name="tk-gamma.amazon-adsystem.com" address=0.0.0.0
@@ -7175,7 +7096,6 @@ add name="vfwm.amazon-adsystem.com" address=0.0.0.0
 add name="vfws.amazon-adsystem.com" address=0.0.0.0
 add name="vgnp3trk.com" address=0.0.0.0
 add name="vhs.wwstat.com" address=0.0.0.0
-add name="vhs.wwstat.com.ctdns.cn" address=0.0.0.0
 add name="vhs.wwstat.com.eo.dnse0.com" address=0.0.0.0
 add name="vhs.wwstat.com.eo.unicomcdn.com.cn" address=0.0.0.0
 add name="vibrantsundown.com" address=0.0.0.0
