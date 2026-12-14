@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-13 10:58:20
-# Total Domains: 7,389
+# Last Updated: 2026-12-14 11:45:23
+# Total Domains: 7,396
 # ==========================================
 /ip dns static
 add name="0001-metrics1-data-hicloud-com.geac.dbankedge.cn" address=0.0.0.0
@@ -6323,6 +6323,7 @@ add name="sskzlabs.com" address=0.0.0.0
 add name="ssp-prod-eastus-nonmutt.trafficmanager.net" address=0.0.0.0
 add name="ssp.xiaomi.com" address=0.0.0.0
 add name="sspapi-prd.samsungrs.com" address=0.0.0.0
+add name="sstrk.printemps.com" address=0.0.0.0
 add name="ssw.live.com" address=0.0.0.0
 add name="st-ads-jssdk.vivo.com.cn" address=0.0.0.0
 add name="st-sl.vivoglobal.com" address=0.0.0.0
@@ -6697,6 +6698,7 @@ add name="toplista.mw.hu" address=0.0.0.0
 add name="toplistcity.com" address=0.0.0.0
 add name="topsir.com" address=0.0.0.0
 add name="topsites.com.br" address=0.0.0.0
+add name="topsolutions.ttrk.io" address=0.0.0.0
 add name="topstats.com" address=0.0.0.0
 add name="totemcash.com" address=0.0.0.0
 add name="touchclarity.com" address=0.0.0.0
@@ -6849,14 +6851,18 @@ add name="triplelift.com" address=0.0.0.0
 add name="triptease.io" address=0.0.0.0
 add name="trk.4ff.pro" address=0.0.0.0
 add name="trk.bc.shutterfly.com" address=0.0.0.0
+add name="trk.cultura.com" address=0.0.0.0
+add name="trk.gamebassadors.network" address=0.0.0.0
 add name="trk.pinterest.com" address=0.0.0.0
 add name="trk.techtarget.com" address=0.0.0.0
+add name="trk.verify-session.com" address=0.0.0.0
 add name="trk1.avdlink.net" address=0.0.0.0
 add name="trk42.net" address=0.0.0.0
 add name="trkm.mg.thegoodybag.co.uk" address=0.0.0.0
 add name="trkn.us" address=0.0.0.0
 add name="trkoptimizer.com" address=0.0.0.0
 add name="trkpnt.ongage.net" address=0.0.0.0
+add name="trkr.aso1.net" address=0.0.0.0
 add name="trkweb.clinch.co" address=0.0.0.0
 add name="trmit.com" address=0.0.0.0
 add name="truckstomatoes.com" address=0.0.0.0
@@ -7158,6 +7164,7 @@ add name="vq-us-west-2.amazon-adsystem.com" address=0.0.0.0
 add name="vrs.cz" address=0.0.0.0
 add name="vstelemetry.trafficmanager.net" address=0.0.0.0
 add name="vtracy.de" address=0.0.0.0
+add name="vtrk.dv.tech" address=0.0.0.0
 add name="vu-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="vungle.com" address=0.0.0.0
 add name="w.pandora.xiaomi.com" address=0.0.0.0

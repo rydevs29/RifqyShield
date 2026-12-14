@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-13 10:58:20
-# Total Domains: 7,389
+# Last Updated: 2026-12-14 11:45:23
+# Total Domains: 7,396
 # ==========================================
 127.0.0.1 localhost
 ::1 localhost
@@ -6324,6 +6324,7 @@
 0.0.0.0 ssp-prod-eastus-nonmutt.trafficmanager.net
 0.0.0.0 ssp.xiaomi.com
 0.0.0.0 sspapi-prd.samsungrs.com
+0.0.0.0 sstrk.printemps.com
 0.0.0.0 ssw.live.com
 0.0.0.0 st-ads-jssdk.vivo.com.cn
 0.0.0.0 st-sl.vivoglobal.com
@@ -6698,6 +6699,7 @@
 0.0.0.0 toplistcity.com
 0.0.0.0 topsir.com
 0.0.0.0 topsites.com.br
+0.0.0.0 topsolutions.ttrk.io
 0.0.0.0 topstats.com
 0.0.0.0 totemcash.com
 0.0.0.0 touchclarity.com
@@ -6850,14 +6852,18 @@
 0.0.0.0 triptease.io
 0.0.0.0 trk.4ff.pro
 0.0.0.0 trk.bc.shutterfly.com
+0.0.0.0 trk.cultura.com
+0.0.0.0 trk.gamebassadors.network
 0.0.0.0 trk.pinterest.com
 0.0.0.0 trk.techtarget.com
+0.0.0.0 trk.verify-session.com
 0.0.0.0 trk1.avdlink.net
 0.0.0.0 trk42.net
 0.0.0.0 trkm.mg.thegoodybag.co.uk
 0.0.0.0 trkn.us
 0.0.0.0 trkoptimizer.com
 0.0.0.0 trkpnt.ongage.net
+0.0.0.0 trkr.aso1.net
 0.0.0.0 trkweb.clinch.co
 0.0.0.0 trmit.com
 0.0.0.0 truckstomatoes.com
@@ -7159,6 +7165,7 @@
 0.0.0.0 vrs.cz
 0.0.0.0 vstelemetry.trafficmanager.net
 0.0.0.0 vtracy.de
+0.0.0.0 vtrk.dv.tech
 0.0.0.0 vu-ad-lgsmartad-com.aws-prd.net
 0.0.0.0 vungle.com
 0.0.0.0 w.pandora.xiaomi.com
