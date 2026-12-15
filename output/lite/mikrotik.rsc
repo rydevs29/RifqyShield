@@ -1,5 +1,5 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-14 11:45:23
+# Last Updated: 2026-12-15 17:46:51
 # Total Domains: 7,396
 # ==========================================
 /ip dns static
