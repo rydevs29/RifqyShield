@@ -3582,7 +3582,6 @@ invoice.netroam.mihome.xiaomi.net
 ioam.de
 iot-earbuds-cn.heytapmobi.com
 ip.ptqy.gitv.tv
-ip.ro
 iperceptions.com
 iphonesubmissions-old.apple.com
 iphonesubmissions.apple.com

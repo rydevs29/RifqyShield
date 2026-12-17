@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-16 10:41:18
-# Total Domains: 7,396
+# Last Updated: 2026-12-17 04:00:56
+# Total Domains: 7,395
 # ==========================================
 HOST-SUFFIX,0001-metrics1-data-hicloud-com.geac.dbankedge.cn,reject
 HOST-SUFFIX,0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn,reject
@@ -3586,7 +3586,6 @@ HOST-SUFFIX,invoice.netroam.mihome.xiaomi.net,reject
 HOST-SUFFIX,ioam.de,reject
 HOST-SUFFIX,iot-earbuds-cn.heytapmobi.com,reject
 HOST-SUFFIX,ip.ptqy.gitv.tv,reject
-HOST-SUFFIX,ip.ro,reject
 HOST-SUFFIX,iperceptions.com,reject
 HOST-SUFFIX,iphonesubmissions-old.apple.com,reject
 HOST-SUFFIX,iphonesubmissions.apple.com,reject

@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-16 10:41:18
-# Total Domains: 7,396
+# Last Updated: 2026-12-17 04:00:56
+# Total Domains: 7,395
 # ==========================================
 /ip dns static
 add name="0001-metrics1-data-hicloud-com.geac.dbankedge.cn" address=0.0.0.0
@@ -3587,7 +3587,6 @@ add name="invoice.netroam.mihome.xiaomi.net" address=0.0.0.0
 add name="ioam.de" address=0.0.0.0
 add name="iot-earbuds-cn.heytapmobi.com" address=0.0.0.0
 add name="ip.ptqy.gitv.tv" address=0.0.0.0
-add name="ip.ro" address=0.0.0.0
 add name="iperceptions.com" address=0.0.0.0
 add name="iphonesubmissions-old.apple.com" address=0.0.0.0
 add name="iphonesubmissions.apple.com" address=0.0.0.0
