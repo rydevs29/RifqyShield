@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-17 04:00:56
-# Total Domains: 7,395
+# Last Updated: 2026-12-18 03:23:25
+# Total Domains: 7,399
 # ==========================================
 0001-metrics1-data-hicloud-com.geac.dbankedge.cn CNAME .
 0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn CNAME .
@@ -818,6 +818,7 @@ ads1.virtual-nights.com CNAME .
 ads10.speedbit.com CNAME .
 ads16-normal-useastred.tiktokw.eu CNAME .
 ads180.com CNAME .
+ads2-adnow.com CNAME .
 ads2.contentabc.com CNAME .
 ads2.femmefab.nl CNAME .
 ads2.gamecity.net CNAME .
@@ -920,6 +921,7 @@ adserverxxl.de CNAME .
 adservice.google.com CNAME .
 adservice.google.com.mt CNAME .
 adserving.unibet.com CNAME .
+adservingfactory.com CNAME .
 adservingfront.com CNAME .
 adservrs.com CNAME .
 adservrs.com.edgekey.net CNAME .
@@ -2775,6 +2777,7 @@ events-dre.op.hicloud.com CNAME .
 events-eu.freshsuccess.com CNAME .
 events-sandbox.data.microsoft.com CNAME .
 events-sandbox.data.msn.com CNAME .
+events-temp.artlist.io CNAME .
 events-us.freshsuccess.com CNAME .
 events.app-performance.music.amazon.dev CNAME .
 events.data.microsoft.com CNAME .
@@ -6889,6 +6892,7 @@ turboadv.com CNAME .
 turn.com CNAME .
 tvboss.pandora.xiaomi.com CNAME .
 tvepg.pandora.xiaomi.com CNAME .
+tvscipixel.com CNAME .
 tw-ad-lgsmartad-com.aws-prd.net CNAME .
 tw-info-lgsmartad-com.aws-prd.net CNAME .
 tw-rdx2-lgtvsdp-com.aws-prd.net CNAME .

@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-17 04:00:56
-# Total Domains: 7,395
+# Last Updated: 2026-12-18 03:23:25
+# Total Domains: 7,399
 # ==========================================
 HOST-SUFFIX,0001-metrics1-data-hicloud-com.geac.dbankedge.cn,reject
 HOST-SUFFIX,0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn,reject
@@ -818,6 +818,7 @@ HOST-SUFFIX,ads1.virtual-nights.com,reject
 HOST-SUFFIX,ads10.speedbit.com,reject
 HOST-SUFFIX,ads16-normal-useastred.tiktokw.eu,reject
 HOST-SUFFIX,ads180.com,reject
+HOST-SUFFIX,ads2-adnow.com,reject
 HOST-SUFFIX,ads2.contentabc.com,reject
 HOST-SUFFIX,ads2.femmefab.nl,reject
 HOST-SUFFIX,ads2.gamecity.net,reject
@@ -920,6 +921,7 @@ HOST-SUFFIX,adserverxxl.de,reject
 HOST-SUFFIX,adservice.google.com,reject
 HOST-SUFFIX,adservice.google.com.mt,reject
 HOST-SUFFIX,adserving.unibet.com,reject
+HOST-SUFFIX,adservingfactory.com,reject
 HOST-SUFFIX,adservingfront.com,reject
 HOST-SUFFIX,adservrs.com,reject
 HOST-SUFFIX,adservrs.com.edgekey.net,reject
@@ -2775,6 +2777,7 @@ HOST-SUFFIX,events-dre.op.hicloud.com,reject
 HOST-SUFFIX,events-eu.freshsuccess.com,reject
 HOST-SUFFIX,events-sandbox.data.microsoft.com,reject
 HOST-SUFFIX,events-sandbox.data.msn.com,reject
+HOST-SUFFIX,events-temp.artlist.io,reject
 HOST-SUFFIX,events-us.freshsuccess.com,reject
 HOST-SUFFIX,events.app-performance.music.amazon.dev,reject
 HOST-SUFFIX,events.data.microsoft.com,reject
@@ -6889,6 +6892,7 @@ HOST-SUFFIX,turboadv.com,reject
 HOST-SUFFIX,turn.com,reject
 HOST-SUFFIX,tvboss.pandora.xiaomi.com,reject
 HOST-SUFFIX,tvepg.pandora.xiaomi.com,reject
+HOST-SUFFIX,tvscipixel.com,reject
 HOST-SUFFIX,tw-ad-lgsmartad-com.aws-prd.net,reject
 HOST-SUFFIX,tw-info-lgsmartad-com.aws-prd.net,reject
 HOST-SUFFIX,tw-rdx2-lgtvsdp-com.aws-prd.net,reject

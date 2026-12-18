@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-17 04:00:56
-# Total Domains: 7,395
+# Last Updated: 2026-12-18 03:23:25
+# Total Domains: 7,399
 # ==========================================
 /ip dns static
 add name="0001-metrics1-data-hicloud-com.geac.dbankedge.cn" address=0.0.0.0
@@ -819,6 +819,7 @@ add name="ads1.virtual-nights.com" address=0.0.0.0
 add name="ads10.speedbit.com" address=0.0.0.0
 add name="ads16-normal-useastred.tiktokw.eu" address=0.0.0.0
 add name="ads180.com" address=0.0.0.0
+add name="ads2-adnow.com" address=0.0.0.0
 add name="ads2.contentabc.com" address=0.0.0.0
 add name="ads2.femmefab.nl" address=0.0.0.0
 add name="ads2.gamecity.net" address=0.0.0.0
@@ -921,6 +922,7 @@ add name="adserverxxl.de" address=0.0.0.0
 add name="adservice.google.com" address=0.0.0.0
 add name="adservice.google.com.mt" address=0.0.0.0
 add name="adserving.unibet.com" address=0.0.0.0
+add name="adservingfactory.com" address=0.0.0.0
 add name="adservingfront.com" address=0.0.0.0
 add name="adservrs.com" address=0.0.0.0
 add name="adservrs.com.edgekey.net" address=0.0.0.0
@@ -2776,6 +2778,7 @@ add name="events-dre.op.hicloud.com" address=0.0.0.0
 add name="events-eu.freshsuccess.com" address=0.0.0.0
 add name="events-sandbox.data.microsoft.com" address=0.0.0.0
 add name="events-sandbox.data.msn.com" address=0.0.0.0
+add name="events-temp.artlist.io" address=0.0.0.0
 add name="events-us.freshsuccess.com" address=0.0.0.0
 add name="events.app-performance.music.amazon.dev" address=0.0.0.0
 add name="events.data.microsoft.com" address=0.0.0.0
@@ -6890,6 +6893,7 @@ add name="turboadv.com" address=0.0.0.0
 add name="turn.com" address=0.0.0.0
 add name="tvboss.pandora.xiaomi.com" address=0.0.0.0
 add name="tvepg.pandora.xiaomi.com" address=0.0.0.0
+add name="tvscipixel.com" address=0.0.0.0
 add name="tw-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="tw-info-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="tw-rdx2-lgtvsdp-com.aws-prd.net" address=0.0.0.0

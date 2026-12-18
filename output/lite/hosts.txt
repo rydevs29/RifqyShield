@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-17 04:00:56
-# Total Domains: 7,395
+# Last Updated: 2026-12-18 03:23:25
+# Total Domains: 7,399
 # ==========================================
 127.0.0.1 localhost
 ::1 localhost
@@ -820,6 +820,7 @@
 0.0.0.0 ads10.speedbit.com
 0.0.0.0 ads16-normal-useastred.tiktokw.eu
 0.0.0.0 ads180.com
+0.0.0.0 ads2-adnow.com
 0.0.0.0 ads2.contentabc.com
 0.0.0.0 ads2.femmefab.nl
 0.0.0.0 ads2.gamecity.net
@@ -922,6 +923,7 @@
 0.0.0.0 adservice.google.com
 0.0.0.0 adservice.google.com.mt
 0.0.0.0 adserving.unibet.com
+0.0.0.0 adservingfactory.com
 0.0.0.0 adservingfront.com
 0.0.0.0 adservrs.com
 0.0.0.0 adservrs.com.edgekey.net
@@ -2777,6 +2779,7 @@
 0.0.0.0 events-eu.freshsuccess.com
 0.0.0.0 events-sandbox.data.microsoft.com
 0.0.0.0 events-sandbox.data.msn.com
+0.0.0.0 events-temp.artlist.io
 0.0.0.0 events-us.freshsuccess.com
 0.0.0.0 events.app-performance.music.amazon.dev
 0.0.0.0 events.data.microsoft.com
@@ -6891,6 +6894,7 @@
 0.0.0.0 turn.com
 0.0.0.0 tvboss.pandora.xiaomi.com
 0.0.0.0 tvepg.pandora.xiaomi.com
+0.0.0.0 tvscipixel.com
 0.0.0.0 tw-ad-lgsmartad-com.aws-prd.net
 0.0.0.0 tw-info-lgsmartad-com.aws-prd.net
 0.0.0.0 tw-rdx2-lgtvsdp-com.aws-prd.net

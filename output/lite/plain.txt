@@ -814,6 +814,7 @@ ads1.virtual-nights.com
 ads10.speedbit.com
 ads16-normal-useastred.tiktokw.eu
 ads180.com
+ads2-adnow.com
 ads2.contentabc.com
 ads2.femmefab.nl
 ads2.gamecity.net
@@ -916,6 +917,7 @@ adserverxxl.de
 adservice.google.com
 adservice.google.com.mt
 adserving.unibet.com
+adservingfactory.com
 adservingfront.com
 adservrs.com
 adservrs.com.edgekey.net
@@ -2771,6 +2773,7 @@ events-dre.op.hicloud.com
 events-eu.freshsuccess.com
 events-sandbox.data.microsoft.com
 events-sandbox.data.msn.com
+events-temp.artlist.io
 events-us.freshsuccess.com
 events.app-performance.music.amazon.dev
 events.data.microsoft.com
@@ -6885,6 +6888,7 @@ turboadv.com
 turn.com
 tvboss.pandora.xiaomi.com
 tvepg.pandora.xiaomi.com
+tvscipixel.com
 tw-ad-lgsmartad-com.aws-prd.net
 tw-info-lgsmartad-com.aws-prd.net
 tw-rdx2-lgtvsdp-com.aws-prd.net
