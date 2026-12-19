@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-18 03:23:25
-# Total Domains: 7,399
+# Last Updated: 2026-12-19 03:17:39
+# Total Domains: 7,391
 # ==========================================
 /ip dns static
 add name="0001-metrics1-data-hicloud-com.geac.dbankedge.cn" address=0.0.0.0
@@ -39,7 +39,6 @@ add name="50websads.com" address=0.0.0.0
 add name="51.la" address=0.0.0.0
 add name="518ad.com" address=0.0.0.0
 add name="6sc.co" address=0.0.0.0
-add name="75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net" address=0.0.0.0
 add name="777partner.com" address=0.0.0.0
 add name="77tracking.com" address=0.0.0.0
 add name="7bpeople.com" address=0.0.0.0
@@ -1183,7 +1182,6 @@ add name="am-rdx2-lgtvsdp-com.aws-prd.net" address=0.0.0.0
 add name="amazingcounters.com" address=0.0.0.0
 add name="amazon-adsystem.com" address=0.0.0.0
 add name="americash.com" address=0.0.0.0
-add name="ampscamp.net" address=0.0.0.0
 add name="amung.us" address=0.0.0.0
 add name="analytics-api.samsunghealthcn.com" address=0.0.0.0
 add name="analytics-attribution-va.tiktok.com" address=0.0.0.0
@@ -1294,7 +1292,6 @@ add name="analytics16-normal-useastred.tiktokw.eu" address=0.0.0.0
 add name="analytics16-normal-useastred.tiktokw.eu.edgesuite.net" address=0.0.0.0
 add name="analytics16-normal.tiktok.com" address=0.0.0.0
 add name="analytics16-normal.tiktok.com.edgesuite.net" address=0.0.0.0
-add name="analyticsapi.happypancake.net" address=0.0.0.0
 add name="analyticsehnwe.servicebus.windows.net" address=0.0.0.0
 add name="analyticspixel.microsoft.com" address=0.0.0.0
 add name="ancientact.com" address=0.0.0.0
@@ -1622,8 +1619,6 @@ add name="bbn.img.com.ua" address=0.0.0.0
 add name="bd-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="bd-info-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="bd-rdx2-lgtvsdp-com.aws-prd.net" address=0.0.0.0
-add name="bdapi-ads-in.heytapmobile.com" address=0.0.0.0
-add name="bdapi-ads-sg.heytapmobile.com" address=0.0.0.0
 add name="bds.snssdk.com" address=0.0.0.0
 add name="bdv.bidvertiser.com" address=0.0.0.0
 add name="be-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
@@ -2295,6 +2290,7 @@ add name="communications.melitaltd.com" address=0.0.0.0
 add name="compactbanner.com" address=0.0.0.0
 add name="comparereaction.com" address=0.0.0.0
 add name="compilework.com" address=0.0.0.0
+add name="comprabanner.it" address=0.0.0.0
 add name="conditionchange.com" address=0.0.0.0
 add name="conductrics.com" address=0.0.0.0
 add name="conf-in-dc.heytapdl.com" address=0.0.0.0
@@ -2363,7 +2359,6 @@ add name="counter.snackly.co" address=0.0.0.0
 add name="counter.yadro.ru" address=0.0.0.0
 add name="counting.kmindex.ru" address=0.0.0.0
 add name="coupling-media.de" address=0.0.0.0
-add name="cowbelltime.com" address=0.0.0.0
 add name="coxmt.com" address=0.0.0.0
 add name="cozyhillside.com" address=0.0.0.0
 add name="cpalead.com" address=0.0.0.0
@@ -2574,7 +2569,6 @@ add name="dockdigestion.com" address=0.0.0.0
 add name="dogcollarfavourbluff.com" address=0.0.0.0
 add name="domaining.in" address=0.0.0.0
 add name="domdex.com" address=0.0.0.0
-add name="doqpm.click" address=0.0.0.0
 add name="dotmetrics.net" address=0.0.0.0
 add name="dotomi.com" address=0.0.0.0
 add name="doubleclick.com" address=0.0.0.0
@@ -3391,7 +3385,6 @@ add name="iadmoo.apple.com" address=0.0.0.0
 add name="iadnet.com" address=0.0.0.0
 add name="iadsdk.apple.com" address=0.0.0.0
 add name="iadsdk.apple.com.akadns.net" address=0.0.0.0
-add name="iadsdk.apple.com.edgekey.net" address=0.0.0.0
 add name="iadworkbench.apple.com" address=0.0.0.0
 add name="ibillboard.com" address=0.0.0.0
 add name="icosa-service-eu.allawnos.com" address=0.0.0.0
@@ -3411,7 +3404,6 @@ add name="icota-eu.coloros.com" address=0.0.0.0
 add name="icota-service-eu.allawnos.com" address=0.0.0.0
 add name="icota-service-in.allawnos.com" address=0.0.0.0
 add name="icptrack.com" address=0.0.0.0
-add name="icywinter.com" address=0.0.0.0
 add name="id-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="id-analyzer-appstore.vivoglobal.com" address=0.0.0.0
 add name="id-info-lgsmartad-com.aws-prd.net" address=0.0.0.0
@@ -3478,7 +3470,6 @@ add name="images.ssbusiness.samsung.com" address=0.0.0.0
 add name="imdb.amazon-adsystem.com" address=0.0.0.0
 add name="img.prohardver.hu" address=0.0.0.0
 add name="imgpromo.easyrencontre.com" address=0.0.0.0
-add name="immensehoney.com" address=0.0.0.0
 add name="imonomy.com" address=0.0.0.0
 add name="imp.i312864.net" address=0.0.0.0
 add name="impchkdsp.com" address=0.0.0.0
@@ -3663,6 +3654,7 @@ add name="js-tags.otherlevels.com" address=0.0.0.0
 add name="js.cdn.applicationinsights.io" address=0.0.0.0
 add name="js.iterable.com" address=0.0.0.0
 add name="js.monitor.azure.com" address=0.0.0.0
+add name="js.monitor.azure.com.homeonair.net" address=0.0.0.0
 add name="js.users.51.la" address=0.0.0.0
 add name="js0.cdn.applicationinsights.io" address=0.0.0.0
 add name="js0.tst.applicationinsights.io" address=0.0.0.0
@@ -3921,7 +3913,6 @@ add name="ln-ring.msedge.net" address=0.0.0.0
 add name="lnks.gd" address=0.0.0.0
 add name="loading321.com" address=0.0.0.0
 add name="loadsurprise.com" address=0.0.0.0
-add name="location-i18n.tiktok.com" address=0.0.0.0
 add name="location-i18n.tiktokv.com" address=0.0.0.0
 add name="location-ie.tiktokv.eu" address=0.0.0.0
 add name="location-microsoft-com.b-0005.b-msedge.net" address=0.0.0.0
@@ -4385,10 +4376,12 @@ add name="measlymiddle.com" address=0.0.0.0
 add name="measure.microsoft.com" address=0.0.0.0
 add name="measure.office.com" address=0.0.0.0
 add name="measure.office.com.akamaized.net" address=0.0.0.0
+add name="measure.office.com.homeonair.net" address=0.0.0.0
 add name="measure.office.net" address=0.0.0.0
 add name="measure.office.net.edgesuite.net" address=0.0.0.0
 add name="measure.office.net.homeonair.net" address=0.0.0.0
 add name="measure.office.net.intern.schreinereistumpf.de" address=0.0.0.0
+add name="measure.office.net.wifi.microdoc.com" address=0.0.0.0
 add name="measuremap.com" address=0.0.0.0
 add name="meatydime.com" address=0.0.0.0
 add name="media-adrunner.mycomputer.com" address=0.0.0.0
@@ -4852,6 +4845,7 @@ add name="newads.bangbros.com" address=0.0.0.0
 add name="newnet.qsrch.com" address=0.0.0.0
 add name="newnudecash.com" address=0.0.0.0
 add name="news-app-events.apple.com" address=0.0.0.0
+add name="news-bobeho.com" address=0.0.0.0
 add name="news-cdn.site" address=0.0.0.0
 add name="news-events.apple.com" address=0.0.0.0
 add name="news-notification-events.apple.com" address=0.0.0.0
@@ -5035,7 +5029,6 @@ add name="offer.sponsorpay.com" address=0.0.0.0
 add name="offerforge.com" address=0.0.0.0
 add name="offermatica.com" address=0.0.0.0
 add name="offers.gateway-lts450.com" address=0.0.0.0
-add name="offers.ltsc-has.com" address=0.0.0.0
 add name="office-events-data.trafficmanager.net" address=0.0.0.0
 add name="offshoregeology.com" address=0.0.0.0
 add name="ogads-pa.googleapis.com" address=0.0.0.0
@@ -5892,6 +5885,7 @@ add name="s.amazon-adsystem.com" address=0.0.0.0
 add name="s.appreports.net" address=0.0.0.0
 add name="s.click.aliexpress.com" address=0.0.0.0
 add name="s.dmmew.com" address=0.0.0.0
+add name="s.ocado.com" address=0.0.0.0
 add name="s.onlinharshmadia.com" address=0.0.0.0
 add name="s.uuidksinc.net" address=0.0.0.0
 add name="s20dh7e9dh.com" address=0.0.0.0
@@ -6079,7 +6073,6 @@ add name="segment-cdn.producthunt.com" address=0.0.0.0
 add name="selectivesummer.com" address=0.0.0.0
 add name="self-events-data.trafficmanager.net" address=0.0.0.0
 add name="semasio.net" address=0.0.0.0
-add name="sendmepixel.com" address=0.0.0.0
 add name="sentry.pay.xiaomi.com" address=0.0.0.0
 add name="sentry.pt.xiaomi.com" address=0.0.0.0
 add name="seraphichorizon.com" address=0.0.0.0
@@ -6236,7 +6229,6 @@ add name="soicos.com" address=0.0.0.0
 add name="sombersea.com" address=0.0.0.0
 add name="sombersquirrel.com" address=0.0.0.0
 add name="sombersurprise.com" address=0.0.0.0
-add name="somniture.stuff.co.nz" address=0.0.0.0
 add name="somoaudience.com" address=0.0.0.0
 add name="sonar.prime-video.amazon.dev" address=0.0.0.0
 add name="sonobi.com" address=0.0.0.0
@@ -6460,7 +6452,6 @@ add name="sys.tv.india.xiaomi.com" address=0.0.0.0
 add name="systemssummit.com" address=0.0.0.0
 add name="sz-ad-lgsmartad-com.aws-prd.net" address=0.0.0.0
 add name="sz-info-lgsmartad-com.aws-prd.net" address=0.0.0.0
-add name="t-ring-fallback-s2.msedge.net" address=0.0.0.0
 add name="t-ring-fallback.msedge.net" address=0.0.0.0
 add name="t-ring-fallbacks1.msedge.net" address=0.0.0.0
 add name="t-ring-s2.msedge.net" address=0.0.0.0
@@ -6774,6 +6765,7 @@ add name="tracker-preview.ai.xiaomi.com" address=0.0.0.0
 add name="tracker.ai.xiaomi.com" address=0.0.0.0
 add name="tracker.bannerflow.com" address=0.0.0.0
 add name="tracker.cdnbye.com" address=0.0.0.0
+add name="tracker.clawodoo.com" address=0.0.0.0
 add name="tracker.colatv88xb.cc" address=0.0.0.0
 add name="tracker.flightview.com.trafficmanager.net" address=0.0.0.0
 add name="tracker.icerocket.com" address=0.0.0.0

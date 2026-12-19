@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-18 03:23:25
-# Total Domains: 7,399
+# Last Updated: 2026-12-19 03:17:39
+# Total Domains: 7,391
 # ==========================================
 HOST-SUFFIX,0001-metrics1-data-hicloud-com.geac.dbankedge.cn,reject
 HOST-SUFFIX,0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn,reject
@@ -38,7 +38,6 @@ HOST-SUFFIX,50websads.com,reject
 HOST-SUFFIX,51.la,reject
 HOST-SUFFIX,518ad.com,reject
 HOST-SUFFIX,6sc.co,reject
-HOST-SUFFIX,75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net,reject
 HOST-SUFFIX,777partner.com,reject
 HOST-SUFFIX,77tracking.com,reject
 HOST-SUFFIX,7bpeople.com,reject
@@ -1182,7 +1181,6 @@ HOST-SUFFIX,am-rdx2-lgtvsdp-com.aws-prd.net,reject
 HOST-SUFFIX,amazingcounters.com,reject
 HOST-SUFFIX,amazon-adsystem.com,reject
 HOST-SUFFIX,americash.com,reject
-HOST-SUFFIX,ampscamp.net,reject
 HOST-SUFFIX,amung.us,reject
 HOST-SUFFIX,analytics-api.samsunghealthcn.com,reject
 HOST-SUFFIX,analytics-attribution-va.tiktok.com,reject
@@ -1293,7 +1291,6 @@ HOST-SUFFIX,analytics16-normal-useastred.tiktokw.eu,reject
 HOST-SUFFIX,analytics16-normal-useastred.tiktokw.eu.edgesuite.net,reject
 HOST-SUFFIX,analytics16-normal.tiktok.com,reject
 HOST-SUFFIX,analytics16-normal.tiktok.com.edgesuite.net,reject
-HOST-SUFFIX,analyticsapi.happypancake.net,reject
 HOST-SUFFIX,analyticsehnwe.servicebus.windows.net,reject
 HOST-SUFFIX,analyticspixel.microsoft.com,reject
 HOST-SUFFIX,ancientact.com,reject
@@ -1621,8 +1618,6 @@ HOST-SUFFIX,bbn.img.com.ua,reject
 HOST-SUFFIX,bd-ad-lgsmartad-com.aws-prd.net,reject
 HOST-SUFFIX,bd-info-lgsmartad-com.aws-prd.net,reject
 HOST-SUFFIX,bd-rdx2-lgtvsdp-com.aws-prd.net,reject
-HOST-SUFFIX,bdapi-ads-in.heytapmobile.com,reject
-HOST-SUFFIX,bdapi-ads-sg.heytapmobile.com,reject
 HOST-SUFFIX,bds.snssdk.com,reject
 HOST-SUFFIX,bdv.bidvertiser.com,reject
 HOST-SUFFIX,be-ad-lgsmartad-com.aws-prd.net,reject
@@ -2294,6 +2289,7 @@ HOST-SUFFIX,communications.melitaltd.com,reject
 HOST-SUFFIX,compactbanner.com,reject
 HOST-SUFFIX,comparereaction.com,reject
 HOST-SUFFIX,compilework.com,reject
+HOST-SUFFIX,comprabanner.it,reject
 HOST-SUFFIX,conditionchange.com,reject
 HOST-SUFFIX,conductrics.com,reject
 HOST-SUFFIX,conf-in-dc.heytapdl.com,reject
@@ -2362,7 +2358,6 @@ HOST-SUFFIX,counter.snackly.co,reject
 HOST-SUFFIX,counter.yadro.ru,reject
 HOST-SUFFIX,counting.kmindex.ru,reject
 HOST-SUFFIX,coupling-media.de,reject
-HOST-SUFFIX,cowbelltime.com,reject
 HOST-SUFFIX,coxmt.com,reject
 HOST-SUFFIX,cozyhillside.com,reject
 HOST-SUFFIX,cpalead.com,reject
@@ -2573,7 +2568,6 @@ HOST-SUFFIX,dockdigestion.com,reject
 HOST-SUFFIX,dogcollarfavourbluff.com,reject
 HOST-SUFFIX,domaining.in,reject
 HOST-SUFFIX,domdex.com,reject
-HOST-SUFFIX,doqpm.click,reject
 HOST-SUFFIX,dotmetrics.net,reject
 HOST-SUFFIX,dotomi.com,reject
 HOST-SUFFIX,doubleclick.com,reject
@@ -3390,7 +3384,6 @@ HOST-SUFFIX,iadmoo.apple.com,reject
 HOST-SUFFIX,iadnet.com,reject
 HOST-SUFFIX,iadsdk.apple.com,reject
 HOST-SUFFIX,iadsdk.apple.com.akadns.net,reject
-HOST-SUFFIX,iadsdk.apple.com.edgekey.net,reject
 HOST-SUFFIX,iadworkbench.apple.com,reject
 HOST-SUFFIX,ibillboard.com,reject
 HOST-SUFFIX,icosa-service-eu.allawnos.com,reject
@@ -3410,7 +3403,6 @@ HOST-SUFFIX,icota-eu.coloros.com,reject
 HOST-SUFFIX,icota-service-eu.allawnos.com,reject
 HOST-SUFFIX,icota-service-in.allawnos.com,reject
 HOST-SUFFIX,icptrack.com,reject
-HOST-SUFFIX,icywinter.com,reject
 HOST-SUFFIX,id-ad-lgsmartad-com.aws-prd.net,reject
 HOST-SUFFIX,id-analyzer-appstore.vivoglobal.com,reject
 HOST-SUFFIX,id-info-lgsmartad-com.aws-prd.net,reject
@@ -3477,7 +3469,6 @@ HOST-SUFFIX,images.ssbusiness.samsung.com,reject
 HOST-SUFFIX,imdb.amazon-adsystem.com,reject
 HOST-SUFFIX,img.prohardver.hu,reject
 HOST-SUFFIX,imgpromo.easyrencontre.com,reject
-HOST-SUFFIX,immensehoney.com,reject
 HOST-SUFFIX,imonomy.com,reject
 HOST-SUFFIX,imp.i312864.net,reject
 HOST-SUFFIX,impchkdsp.com,reject
@@ -3662,6 +3653,7 @@ HOST-SUFFIX,js-tags.otherlevels.com,reject
 HOST-SUFFIX,js.cdn.applicationinsights.io,reject
 HOST-SUFFIX,js.iterable.com,reject
 HOST-SUFFIX,js.monitor.azure.com,reject
+HOST-SUFFIX,js.monitor.azure.com.homeonair.net,reject
 HOST-SUFFIX,js.users.51.la,reject
 HOST-SUFFIX,js0.cdn.applicationinsights.io,reject
 HOST-SUFFIX,js0.tst.applicationinsights.io,reject
@@ -3920,7 +3912,6 @@ HOST-SUFFIX,ln-ring.msedge.net,reject
 HOST-SUFFIX,lnks.gd,reject
 HOST-SUFFIX,loading321.com,reject
 HOST-SUFFIX,loadsurprise.com,reject
-HOST-SUFFIX,location-i18n.tiktok.com,reject
 HOST-SUFFIX,location-i18n.tiktokv.com,reject
 HOST-SUFFIX,location-ie.tiktokv.eu,reject
 HOST-SUFFIX,location-microsoft-com.b-0005.b-msedge.net,reject
@@ -4384,10 +4375,12 @@ HOST-SUFFIX,measlymiddle.com,reject
 HOST-SUFFIX,measure.microsoft.com,reject
 HOST-SUFFIX,measure.office.com,reject
 HOST-SUFFIX,measure.office.com.akamaized.net,reject
+HOST-SUFFIX,measure.office.com.homeonair.net,reject
 HOST-SUFFIX,measure.office.net,reject
 HOST-SUFFIX,measure.office.net.edgesuite.net,reject
 HOST-SUFFIX,measure.office.net.homeonair.net,reject
 HOST-SUFFIX,measure.office.net.intern.schreinereistumpf.de,reject
+HOST-SUFFIX,measure.office.net.wifi.microdoc.com,reject
 HOST-SUFFIX,measuremap.com,reject
 HOST-SUFFIX,meatydime.com,reject
 HOST-SUFFIX,media-adrunner.mycomputer.com,reject
@@ -4851,6 +4844,7 @@ HOST-SUFFIX,newads.bangbros.com,reject
 HOST-SUFFIX,newnet.qsrch.com,reject
 HOST-SUFFIX,newnudecash.com,reject
 HOST-SUFFIX,news-app-events.apple.com,reject
+HOST-SUFFIX,news-bobeho.com,reject
 HOST-SUFFIX,news-cdn.site,reject
 HOST-SUFFIX,news-events.apple.com,reject
 HOST-SUFFIX,news-notification-events.apple.com,reject
@@ -5034,7 +5028,6 @@ HOST-SUFFIX,offer.sponsorpay.com,reject
 HOST-SUFFIX,offerforge.com,reject
 HOST-SUFFIX,offermatica.com,reject
 HOST-SUFFIX,offers.gateway-lts450.com,reject
-HOST-SUFFIX,offers.ltsc-has.com,reject
 HOST-SUFFIX,office-events-data.trafficmanager.net,reject
 HOST-SUFFIX,offshoregeology.com,reject
 HOST-SUFFIX,ogads-pa.googleapis.com,reject
@@ -5891,6 +5884,7 @@ HOST-SUFFIX,s.amazon-adsystem.com,reject
 HOST-SUFFIX,s.appreports.net,reject
 HOST-SUFFIX,s.click.aliexpress.com,reject
 HOST-SUFFIX,s.dmmew.com,reject
+HOST-SUFFIX,s.ocado.com,reject
 HOST-SUFFIX,s.onlinharshmadia.com,reject
 HOST-SUFFIX,s.uuidksinc.net,reject
 HOST-SUFFIX,s20dh7e9dh.com,reject
@@ -6078,7 +6072,6 @@ HOST-SUFFIX,segment-cdn.producthunt.com,reject
 HOST-SUFFIX,selectivesummer.com,reject
 HOST-SUFFIX,self-events-data.trafficmanager.net,reject
 HOST-SUFFIX,semasio.net,reject
-HOST-SUFFIX,sendmepixel.com,reject
 HOST-SUFFIX,sentry.pay.xiaomi.com,reject
 HOST-SUFFIX,sentry.pt.xiaomi.com,reject
 HOST-SUFFIX,seraphichorizon.com,reject
@@ -6235,7 +6228,6 @@ HOST-SUFFIX,soicos.com,reject
 HOST-SUFFIX,sombersea.com,reject
 HOST-SUFFIX,sombersquirrel.com,reject
 HOST-SUFFIX,sombersurprise.com,reject
-HOST-SUFFIX,somniture.stuff.co.nz,reject
 HOST-SUFFIX,somoaudience.com,reject
 HOST-SUFFIX,sonar.prime-video.amazon.dev,reject
 HOST-SUFFIX,sonobi.com,reject
@@ -6459,7 +6451,6 @@ HOST-SUFFIX,sys.tv.india.xiaomi.com,reject
 HOST-SUFFIX,systemssummit.com,reject
 HOST-SUFFIX,sz-ad-lgsmartad-com.aws-prd.net,reject
 HOST-SUFFIX,sz-info-lgsmartad-com.aws-prd.net,reject
-HOST-SUFFIX,t-ring-fallback-s2.msedge.net,reject
 HOST-SUFFIX,t-ring-fallback.msedge.net,reject
 HOST-SUFFIX,t-ring-fallbacks1.msedge.net,reject
 HOST-SUFFIX,t-ring-s2.msedge.net,reject
@@ -6773,6 +6764,7 @@ HOST-SUFFIX,tracker-preview.ai.xiaomi.com,reject
 HOST-SUFFIX,tracker.ai.xiaomi.com,reject
 HOST-SUFFIX,tracker.bannerflow.com,reject
 HOST-SUFFIX,tracker.cdnbye.com,reject
+HOST-SUFFIX,tracker.clawodoo.com,reject
 HOST-SUFFIX,tracker.colatv88xb.cc,reject
 HOST-SUFFIX,tracker.flightview.com.trafficmanager.net,reject
 HOST-SUFFIX,tracker.icerocket.com,reject

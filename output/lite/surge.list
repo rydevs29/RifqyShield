@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-18 03:23:25
-# Total Domains: 7,399
+# Last Updated: 2026-12-19 03:17:39
+# Total Domains: 7,391
 # ==========================================
 DOMAIN-SUFFIX,0001-metrics1-data-hicloud-com.geac.dbankedge.cn,REJECT
 DOMAIN-SUFFIX,0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn,REJECT
@@ -38,7 +38,6 @@ DOMAIN-SUFFIX,50websads.com,REJECT
 DOMAIN-SUFFIX,51.la,REJECT
 DOMAIN-SUFFIX,518ad.com,REJECT
 DOMAIN-SUFFIX,6sc.co,REJECT
-DOMAIN-SUFFIX,75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net,REJECT
 DOMAIN-SUFFIX,777partner.com,REJECT
 DOMAIN-SUFFIX,77tracking.com,REJECT
 DOMAIN-SUFFIX,7bpeople.com,REJECT
@@ -1182,7 +1181,6 @@ DOMAIN-SUFFIX,am-rdx2-lgtvsdp-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,amazingcounters.com,REJECT
 DOMAIN-SUFFIX,amazon-adsystem.com,REJECT
 DOMAIN-SUFFIX,americash.com,REJECT
-DOMAIN-SUFFIX,ampscamp.net,REJECT
 DOMAIN-SUFFIX,amung.us,REJECT
 DOMAIN-SUFFIX,analytics-api.samsunghealthcn.com,REJECT
 DOMAIN-SUFFIX,analytics-attribution-va.tiktok.com,REJECT
@@ -1293,7 +1291,6 @@ DOMAIN-SUFFIX,analytics16-normal-useastred.tiktokw.eu,REJECT
 DOMAIN-SUFFIX,analytics16-normal-useastred.tiktokw.eu.edgesuite.net,REJECT
 DOMAIN-SUFFIX,analytics16-normal.tiktok.com,REJECT
 DOMAIN-SUFFIX,analytics16-normal.tiktok.com.edgesuite.net,REJECT
-DOMAIN-SUFFIX,analyticsapi.happypancake.net,REJECT
 DOMAIN-SUFFIX,analyticsehnwe.servicebus.windows.net,REJECT
 DOMAIN-SUFFIX,analyticspixel.microsoft.com,REJECT
 DOMAIN-SUFFIX,ancientact.com,REJECT
@@ -1621,8 +1618,6 @@ DOMAIN-SUFFIX,bbn.img.com.ua,REJECT
 DOMAIN-SUFFIX,bd-ad-lgsmartad-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,bd-info-lgsmartad-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,bd-rdx2-lgtvsdp-com.aws-prd.net,REJECT
-DOMAIN-SUFFIX,bdapi-ads-in.heytapmobile.com,REJECT
-DOMAIN-SUFFIX,bdapi-ads-sg.heytapmobile.com,REJECT
 DOMAIN-SUFFIX,bds.snssdk.com,REJECT
 DOMAIN-SUFFIX,bdv.bidvertiser.com,REJECT
 DOMAIN-SUFFIX,be-ad-lgsmartad-com.aws-prd.net,REJECT
@@ -2294,6 +2289,7 @@ DOMAIN-SUFFIX,communications.melitaltd.com,REJECT
 DOMAIN-SUFFIX,compactbanner.com,REJECT
 DOMAIN-SUFFIX,comparereaction.com,REJECT
 DOMAIN-SUFFIX,compilework.com,REJECT
+DOMAIN-SUFFIX,comprabanner.it,REJECT
 DOMAIN-SUFFIX,conditionchange.com,REJECT
 DOMAIN-SUFFIX,conductrics.com,REJECT
 DOMAIN-SUFFIX,conf-in-dc.heytapdl.com,REJECT
@@ -2362,7 +2358,6 @@ DOMAIN-SUFFIX,counter.snackly.co,REJECT
 DOMAIN-SUFFIX,counter.yadro.ru,REJECT
 DOMAIN-SUFFIX,counting.kmindex.ru,REJECT
 DOMAIN-SUFFIX,coupling-media.de,REJECT
-DOMAIN-SUFFIX,cowbelltime.com,REJECT
 DOMAIN-SUFFIX,coxmt.com,REJECT
 DOMAIN-SUFFIX,cozyhillside.com,REJECT
 DOMAIN-SUFFIX,cpalead.com,REJECT
@@ -2573,7 +2568,6 @@ DOMAIN-SUFFIX,dockdigestion.com,REJECT
 DOMAIN-SUFFIX,dogcollarfavourbluff.com,REJECT
 DOMAIN-SUFFIX,domaining.in,REJECT
 DOMAIN-SUFFIX,domdex.com,REJECT
-DOMAIN-SUFFIX,doqpm.click,REJECT
 DOMAIN-SUFFIX,dotmetrics.net,REJECT
 DOMAIN-SUFFIX,dotomi.com,REJECT
 DOMAIN-SUFFIX,doubleclick.com,REJECT
@@ -3390,7 +3384,6 @@ DOMAIN-SUFFIX,iadmoo.apple.com,REJECT
 DOMAIN-SUFFIX,iadnet.com,REJECT
 DOMAIN-SUFFIX,iadsdk.apple.com,REJECT
 DOMAIN-SUFFIX,iadsdk.apple.com.akadns.net,REJECT
-DOMAIN-SUFFIX,iadsdk.apple.com.edgekey.net,REJECT
 DOMAIN-SUFFIX,iadworkbench.apple.com,REJECT
 DOMAIN-SUFFIX,ibillboard.com,REJECT
 DOMAIN-SUFFIX,icosa-service-eu.allawnos.com,REJECT
@@ -3410,7 +3403,6 @@ DOMAIN-SUFFIX,icota-eu.coloros.com,REJECT
 DOMAIN-SUFFIX,icota-service-eu.allawnos.com,REJECT
 DOMAIN-SUFFIX,icota-service-in.allawnos.com,REJECT
 DOMAIN-SUFFIX,icptrack.com,REJECT
-DOMAIN-SUFFIX,icywinter.com,REJECT
 DOMAIN-SUFFIX,id-ad-lgsmartad-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,id-analyzer-appstore.vivoglobal.com,REJECT
 DOMAIN-SUFFIX,id-info-lgsmartad-com.aws-prd.net,REJECT
@@ -3477,7 +3469,6 @@ DOMAIN-SUFFIX,images.ssbusiness.samsung.com,REJECT
 DOMAIN-SUFFIX,imdb.amazon-adsystem.com,REJECT
 DOMAIN-SUFFIX,img.prohardver.hu,REJECT
 DOMAIN-SUFFIX,imgpromo.easyrencontre.com,REJECT
-DOMAIN-SUFFIX,immensehoney.com,REJECT
 DOMAIN-SUFFIX,imonomy.com,REJECT
 DOMAIN-SUFFIX,imp.i312864.net,REJECT
 DOMAIN-SUFFIX,impchkdsp.com,REJECT
@@ -3662,6 +3653,7 @@ DOMAIN-SUFFIX,js-tags.otherlevels.com,REJECT
 DOMAIN-SUFFIX,js.cdn.applicationinsights.io,REJECT
 DOMAIN-SUFFIX,js.iterable.com,REJECT
 DOMAIN-SUFFIX,js.monitor.azure.com,REJECT
+DOMAIN-SUFFIX,js.monitor.azure.com.homeonair.net,REJECT
 DOMAIN-SUFFIX,js.users.51.la,REJECT
 DOMAIN-SUFFIX,js0.cdn.applicationinsights.io,REJECT
 DOMAIN-SUFFIX,js0.tst.applicationinsights.io,REJECT
@@ -3920,7 +3912,6 @@ DOMAIN-SUFFIX,ln-ring.msedge.net,REJECT
 DOMAIN-SUFFIX,lnks.gd,REJECT
 DOMAIN-SUFFIX,loading321.com,REJECT
 DOMAIN-SUFFIX,loadsurprise.com,REJECT
-DOMAIN-SUFFIX,location-i18n.tiktok.com,REJECT
 DOMAIN-SUFFIX,location-i18n.tiktokv.com,REJECT
 DOMAIN-SUFFIX,location-ie.tiktokv.eu,REJECT
 DOMAIN-SUFFIX,location-microsoft-com.b-0005.b-msedge.net,REJECT
@@ -4384,10 +4375,12 @@ DOMAIN-SUFFIX,measlymiddle.com,REJECT
 DOMAIN-SUFFIX,measure.microsoft.com,REJECT
 DOMAIN-SUFFIX,measure.office.com,REJECT
 DOMAIN-SUFFIX,measure.office.com.akamaized.net,REJECT
+DOMAIN-SUFFIX,measure.office.com.homeonair.net,REJECT
 DOMAIN-SUFFIX,measure.office.net,REJECT
 DOMAIN-SUFFIX,measure.office.net.edgesuite.net,REJECT
 DOMAIN-SUFFIX,measure.office.net.homeonair.net,REJECT
 DOMAIN-SUFFIX,measure.office.net.intern.schreinereistumpf.de,REJECT
+DOMAIN-SUFFIX,measure.office.net.wifi.microdoc.com,REJECT
 DOMAIN-SUFFIX,measuremap.com,REJECT
 DOMAIN-SUFFIX,meatydime.com,REJECT
 DOMAIN-SUFFIX,media-adrunner.mycomputer.com,REJECT
@@ -4851,6 +4844,7 @@ DOMAIN-SUFFIX,newads.bangbros.com,REJECT
 DOMAIN-SUFFIX,newnet.qsrch.com,REJECT
 DOMAIN-SUFFIX,newnudecash.com,REJECT
 DOMAIN-SUFFIX,news-app-events.apple.com,REJECT
+DOMAIN-SUFFIX,news-bobeho.com,REJECT
 DOMAIN-SUFFIX,news-cdn.site,REJECT
 DOMAIN-SUFFIX,news-events.apple.com,REJECT
 DOMAIN-SUFFIX,news-notification-events.apple.com,REJECT
@@ -5034,7 +5028,6 @@ DOMAIN-SUFFIX,offer.sponsorpay.com,REJECT
 DOMAIN-SUFFIX,offerforge.com,REJECT
 DOMAIN-SUFFIX,offermatica.com,REJECT
 DOMAIN-SUFFIX,offers.gateway-lts450.com,REJECT
-DOMAIN-SUFFIX,offers.ltsc-has.com,REJECT
 DOMAIN-SUFFIX,office-events-data.trafficmanager.net,REJECT
 DOMAIN-SUFFIX,offshoregeology.com,REJECT
 DOMAIN-SUFFIX,ogads-pa.googleapis.com,REJECT
@@ -5891,6 +5884,7 @@ DOMAIN-SUFFIX,s.amazon-adsystem.com,REJECT
 DOMAIN-SUFFIX,s.appreports.net,REJECT
 DOMAIN-SUFFIX,s.click.aliexpress.com,REJECT
 DOMAIN-SUFFIX,s.dmmew.com,REJECT
+DOMAIN-SUFFIX,s.ocado.com,REJECT
 DOMAIN-SUFFIX,s.onlinharshmadia.com,REJECT
 DOMAIN-SUFFIX,s.uuidksinc.net,REJECT
 DOMAIN-SUFFIX,s20dh7e9dh.com,REJECT
@@ -6078,7 +6072,6 @@ DOMAIN-SUFFIX,segment-cdn.producthunt.com,REJECT
 DOMAIN-SUFFIX,selectivesummer.com,REJECT
 DOMAIN-SUFFIX,self-events-data.trafficmanager.net,REJECT
 DOMAIN-SUFFIX,semasio.net,REJECT
-DOMAIN-SUFFIX,sendmepixel.com,REJECT
 DOMAIN-SUFFIX,sentry.pay.xiaomi.com,REJECT
 DOMAIN-SUFFIX,sentry.pt.xiaomi.com,REJECT
 DOMAIN-SUFFIX,seraphichorizon.com,REJECT
@@ -6235,7 +6228,6 @@ DOMAIN-SUFFIX,soicos.com,REJECT
 DOMAIN-SUFFIX,sombersea.com,REJECT
 DOMAIN-SUFFIX,sombersquirrel.com,REJECT
 DOMAIN-SUFFIX,sombersurprise.com,REJECT
-DOMAIN-SUFFIX,somniture.stuff.co.nz,REJECT
 DOMAIN-SUFFIX,somoaudience.com,REJECT
 DOMAIN-SUFFIX,sonar.prime-video.amazon.dev,REJECT
 DOMAIN-SUFFIX,sonobi.com,REJECT
@@ -6459,7 +6451,6 @@ DOMAIN-SUFFIX,sys.tv.india.xiaomi.com,REJECT
 DOMAIN-SUFFIX,systemssummit.com,REJECT
 DOMAIN-SUFFIX,sz-ad-lgsmartad-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,sz-info-lgsmartad-com.aws-prd.net,REJECT
-DOMAIN-SUFFIX,t-ring-fallback-s2.msedge.net,REJECT
 DOMAIN-SUFFIX,t-ring-fallback.msedge.net,REJECT
 DOMAIN-SUFFIX,t-ring-fallbacks1.msedge.net,REJECT
 DOMAIN-SUFFIX,t-ring-s2.msedge.net,REJECT
@@ -6773,6 +6764,7 @@ DOMAIN-SUFFIX,tracker-preview.ai.xiaomi.com,REJECT
 DOMAIN-SUFFIX,tracker.ai.xiaomi.com,REJECT
 DOMAIN-SUFFIX,tracker.bannerflow.com,REJECT
 DOMAIN-SUFFIX,tracker.cdnbye.com,REJECT
+DOMAIN-SUFFIX,tracker.clawodoo.com,REJECT
 DOMAIN-SUFFIX,tracker.colatv88xb.cc,REJECT
 DOMAIN-SUFFIX,tracker.flightview.com.trafficmanager.net,REJECT
 DOMAIN-SUFFIX,tracker.icerocket.com,REJECT

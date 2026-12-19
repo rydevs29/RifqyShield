@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-18 03:23:25
-# Total Domains: 7,399
+# Last Updated: 2026-12-19 03:17:39
+# Total Domains: 7,391
 # ==========================================
 *.0001-metrics1-data-hicloud-com.geac.dbankedge.cn
 *.0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
@@ -38,7 +38,6 @@
 *.51.la
 *.518ad.com
 *.6sc.co
-*.75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net
 *.777partner.com
 *.77tracking.com
 *.7bpeople.com
@@ -1182,7 +1181,6 @@
 *.amazingcounters.com
 *.amazon-adsystem.com
 *.americash.com
-*.ampscamp.net
 *.amung.us
 *.analytics-api.samsunghealthcn.com
 *.analytics-attribution-va.tiktok.com
@@ -1293,7 +1291,6 @@
 *.analytics16-normal-useastred.tiktokw.eu.edgesuite.net
 *.analytics16-normal.tiktok.com
 *.analytics16-normal.tiktok.com.edgesuite.net
-*.analyticsapi.happypancake.net
 *.analyticsehnwe.servicebus.windows.net
 *.analyticspixel.microsoft.com
 *.ancientact.com
@@ -1621,8 +1618,6 @@
 *.bd-ad-lgsmartad-com.aws-prd.net
 *.bd-info-lgsmartad-com.aws-prd.net
 *.bd-rdx2-lgtvsdp-com.aws-prd.net
-*.bdapi-ads-in.heytapmobile.com
-*.bdapi-ads-sg.heytapmobile.com
 *.bds.snssdk.com
 *.bdv.bidvertiser.com
 *.be-ad-lgsmartad-com.aws-prd.net
@@ -2294,6 +2289,7 @@
 *.compactbanner.com
 *.comparereaction.com
 *.compilework.com
+*.comprabanner.it
 *.conditionchange.com
 *.conductrics.com
 *.conf-in-dc.heytapdl.com
@@ -2362,7 +2358,6 @@
 *.counter.yadro.ru
 *.counting.kmindex.ru
 *.coupling-media.de
-*.cowbelltime.com
 *.coxmt.com
 *.cozyhillside.com
 *.cpalead.com
@@ -2573,7 +2568,6 @@
 *.dogcollarfavourbluff.com
 *.domaining.in
 *.domdex.com
-*.doqpm.click
 *.dotmetrics.net
 *.dotomi.com
 *.doubleclick.com
@@ -3390,7 +3384,6 @@
 *.iadnet.com
 *.iadsdk.apple.com
 *.iadsdk.apple.com.akadns.net
-*.iadsdk.apple.com.edgekey.net
 *.iadworkbench.apple.com
 *.ibillboard.com
 *.icosa-service-eu.allawnos.com
@@ -3410,7 +3403,6 @@
 *.icota-service-eu.allawnos.com
 *.icota-service-in.allawnos.com
 *.icptrack.com
-*.icywinter.com
 *.id-ad-lgsmartad-com.aws-prd.net
 *.id-analyzer-appstore.vivoglobal.com
 *.id-info-lgsmartad-com.aws-prd.net
@@ -3477,7 +3469,6 @@
 *.imdb.amazon-adsystem.com
 *.img.prohardver.hu
 *.imgpromo.easyrencontre.com
-*.immensehoney.com
 *.imonomy.com
 *.imp.i312864.net
 *.impchkdsp.com
@@ -3662,6 +3653,7 @@
 *.js.cdn.applicationinsights.io
 *.js.iterable.com
 *.js.monitor.azure.com
+*.js.monitor.azure.com.homeonair.net
 *.js.users.51.la
 *.js0.cdn.applicationinsights.io
 *.js0.tst.applicationinsights.io
@@ -3920,7 +3912,6 @@
 *.lnks.gd
 *.loading321.com
 *.loadsurprise.com
-*.location-i18n.tiktok.com
 *.location-i18n.tiktokv.com
 *.location-ie.tiktokv.eu
 *.location-microsoft-com.b-0005.b-msedge.net
@@ -4384,10 +4375,12 @@
 *.measure.microsoft.com
 *.measure.office.com
 *.measure.office.com.akamaized.net
+*.measure.office.com.homeonair.net
 *.measure.office.net
 *.measure.office.net.edgesuite.net
 *.measure.office.net.homeonair.net
 *.measure.office.net.intern.schreinereistumpf.de
+*.measure.office.net.wifi.microdoc.com
 *.measuremap.com
 *.meatydime.com
 *.media-adrunner.mycomputer.com
@@ -4851,6 +4844,7 @@
 *.newnet.qsrch.com
 *.newnudecash.com
 *.news-app-events.apple.com
+*.news-bobeho.com
 *.news-cdn.site
 *.news-events.apple.com
 *.news-notification-events.apple.com
@@ -5034,7 +5028,6 @@
 *.offerforge.com
 *.offermatica.com
 *.offers.gateway-lts450.com
-*.offers.ltsc-has.com
 *.office-events-data.trafficmanager.net
 *.offshoregeology.com
 *.ogads-pa.googleapis.com
@@ -5891,6 +5884,7 @@
 *.s.appreports.net
 *.s.click.aliexpress.com
 *.s.dmmew.com
+*.s.ocado.com
 *.s.onlinharshmadia.com
 *.s.uuidksinc.net
 *.s20dh7e9dh.com
@@ -6078,7 +6072,6 @@
 *.selectivesummer.com
 *.self-events-data.trafficmanager.net
 *.semasio.net
-*.sendmepixel.com
 *.sentry.pay.xiaomi.com
 *.sentry.pt.xiaomi.com
 *.seraphichorizon.com
@@ -6235,7 +6228,6 @@
 *.sombersea.com
 *.sombersquirrel.com
 *.sombersurprise.com
-*.somniture.stuff.co.nz
 *.somoaudience.com
 *.sonar.prime-video.amazon.dev
 *.sonobi.com
@@ -6459,7 +6451,6 @@
 *.systemssummit.com
 *.sz-ad-lgsmartad-com.aws-prd.net
 *.sz-info-lgsmartad-com.aws-prd.net
-*.t-ring-fallback-s2.msedge.net
 *.t-ring-fallback.msedge.net
 *.t-ring-fallbacks1.msedge.net
 *.t-ring-s2.msedge.net
@@ -6773,6 +6764,7 @@
 *.tracker.ai.xiaomi.com
 *.tracker.bannerflow.com
 *.tracker.cdnbye.com
+*.tracker.clawodoo.com
 *.tracker.colatv88xb.cc
 *.tracker.flightview.com.trafficmanager.net
 *.tracker.icerocket.com

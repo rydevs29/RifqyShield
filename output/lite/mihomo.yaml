@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-18 03:23:25
-# Total Domains: 7,399
+# Last Updated: 2026-12-19 03:17:39
+# Total Domains: 7,391
 # ==========================================
 payload:
   - DOMAIN-SUFFIX,0001-metrics1-data-hicloud-com.geac.dbankedge.cn
@@ -39,7 +39,6 @@ payload:
   - DOMAIN-SUFFIX,51.la
   - DOMAIN-SUFFIX,518ad.com
   - DOMAIN-SUFFIX,6sc.co
-  - DOMAIN-SUFFIX,75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net
   - DOMAIN-SUFFIX,777partner.com
   - DOMAIN-SUFFIX,77tracking.com
   - DOMAIN-SUFFIX,7bpeople.com
@@ -1183,7 +1182,6 @@ payload:
   - DOMAIN-SUFFIX,amazingcounters.com
   - DOMAIN-SUFFIX,amazon-adsystem.com
   - DOMAIN-SUFFIX,americash.com
-  - DOMAIN-SUFFIX,ampscamp.net
   - DOMAIN-SUFFIX,amung.us
   - DOMAIN-SUFFIX,analytics-api.samsunghealthcn.com
   - DOMAIN-SUFFIX,analytics-attribution-va.tiktok.com
@@ -1294,7 +1292,6 @@ payload:
   - DOMAIN-SUFFIX,analytics16-normal-useastred.tiktokw.eu.edgesuite.net
   - DOMAIN-SUFFIX,analytics16-normal.tiktok.com
   - DOMAIN-SUFFIX,analytics16-normal.tiktok.com.edgesuite.net
-  - DOMAIN-SUFFIX,analyticsapi.happypancake.net
   - DOMAIN-SUFFIX,analyticsehnwe.servicebus.windows.net
   - DOMAIN-SUFFIX,analyticspixel.microsoft.com
   - DOMAIN-SUFFIX,ancientact.com
@@ -1622,8 +1619,6 @@ payload:
   - DOMAIN-SUFFIX,bd-ad-lgsmartad-com.aws-prd.net
   - DOMAIN-SUFFIX,bd-info-lgsmartad-com.aws-prd.net
   - DOMAIN-SUFFIX,bd-rdx2-lgtvsdp-com.aws-prd.net
-  - DOMAIN-SUFFIX,bdapi-ads-in.heytapmobile.com
-  - DOMAIN-SUFFIX,bdapi-ads-sg.heytapmobile.com
   - DOMAIN-SUFFIX,bds.snssdk.com
   - DOMAIN-SUFFIX,bdv.bidvertiser.com
   - DOMAIN-SUFFIX,be-ad-lgsmartad-com.aws-prd.net
@@ -2295,6 +2290,7 @@ payload:
   - DOMAIN-SUFFIX,compactbanner.com
   - DOMAIN-SUFFIX,comparereaction.com
   - DOMAIN-SUFFIX,compilework.com
+  - DOMAIN-SUFFIX,comprabanner.it
   - DOMAIN-SUFFIX,conditionchange.com
   - DOMAIN-SUFFIX,conductrics.com
   - DOMAIN-SUFFIX,conf-in-dc.heytapdl.com
@@ -2363,7 +2359,6 @@ payload:
   - DOMAIN-SUFFIX,counter.yadro.ru
   - DOMAIN-SUFFIX,counting.kmindex.ru
   - DOMAIN-SUFFIX,coupling-media.de
-  - DOMAIN-SUFFIX,cowbelltime.com
   - DOMAIN-SUFFIX,coxmt.com
   - DOMAIN-SUFFIX,cozyhillside.com
   - DOMAIN-SUFFIX,cpalead.com
@@ -2574,7 +2569,6 @@ payload:
   - DOMAIN-SUFFIX,dogcollarfavourbluff.com
   - DOMAIN-SUFFIX,domaining.in
   - DOMAIN-SUFFIX,domdex.com
-  - DOMAIN-SUFFIX,doqpm.click
   - DOMAIN-SUFFIX,dotmetrics.net
   - DOMAIN-SUFFIX,dotomi.com
   - DOMAIN-SUFFIX,doubleclick.com
@@ -3391,7 +3385,6 @@ payload:
   - DOMAIN-SUFFIX,iadnet.com
   - DOMAIN-SUFFIX,iadsdk.apple.com
   - DOMAIN-SUFFIX,iadsdk.apple.com.akadns.net
-  - DOMAIN-SUFFIX,iadsdk.apple.com.edgekey.net
   - DOMAIN-SUFFIX,iadworkbench.apple.com
   - DOMAIN-SUFFIX,ibillboard.com
   - DOMAIN-SUFFIX,icosa-service-eu.allawnos.com
@@ -3411,7 +3404,6 @@ payload:
   - DOMAIN-SUFFIX,icota-service-eu.allawnos.com
   - DOMAIN-SUFFIX,icota-service-in.allawnos.com
   - DOMAIN-SUFFIX,icptrack.com
-  - DOMAIN-SUFFIX,icywinter.com
   - DOMAIN-SUFFIX,id-ad-lgsmartad-com.aws-prd.net
   - DOMAIN-SUFFIX,id-analyzer-appstore.vivoglobal.com
   - DOMAIN-SUFFIX,id-info-lgsmartad-com.aws-prd.net
@@ -3478,7 +3470,6 @@ payload:
   - DOMAIN-SUFFIX,imdb.amazon-adsystem.com
   - DOMAIN-SUFFIX,img.prohardver.hu
   - DOMAIN-SUFFIX,imgpromo.easyrencontre.com
-  - DOMAIN-SUFFIX,immensehoney.com
   - DOMAIN-SUFFIX,imonomy.com
   - DOMAIN-SUFFIX,imp.i312864.net
   - DOMAIN-SUFFIX,impchkdsp.com
@@ -3663,6 +3654,7 @@ payload:
   - DOMAIN-SUFFIX,js.cdn.applicationinsights.io
   - DOMAIN-SUFFIX,js.iterable.com
   - DOMAIN-SUFFIX,js.monitor.azure.com
+  - DOMAIN-SUFFIX,js.monitor.azure.com.homeonair.net
   - DOMAIN-SUFFIX,js.users.51.la
   - DOMAIN-SUFFIX,js0.cdn.applicationinsights.io
   - DOMAIN-SUFFIX,js0.tst.applicationinsights.io
@@ -3921,7 +3913,6 @@ payload:
   - DOMAIN-SUFFIX,lnks.gd
   - DOMAIN-SUFFIX,loading321.com
   - DOMAIN-SUFFIX,loadsurprise.com
-  - DOMAIN-SUFFIX,location-i18n.tiktok.com
   - DOMAIN-SUFFIX,location-i18n.tiktokv.com
   - DOMAIN-SUFFIX,location-ie.tiktokv.eu
   - DOMAIN-SUFFIX,location-microsoft-com.b-0005.b-msedge.net
@@ -4385,10 +4376,12 @@ payload:
   - DOMAIN-SUFFIX,measure.microsoft.com
   - DOMAIN-SUFFIX,measure.office.com
   - DOMAIN-SUFFIX,measure.office.com.akamaized.net
+  - DOMAIN-SUFFIX,measure.office.com.homeonair.net
   - DOMAIN-SUFFIX,measure.office.net
   - DOMAIN-SUFFIX,measure.office.net.edgesuite.net
   - DOMAIN-SUFFIX,measure.office.net.homeonair.net
   - DOMAIN-SUFFIX,measure.office.net.intern.schreinereistumpf.de
+  - DOMAIN-SUFFIX,measure.office.net.wifi.microdoc.com
   - DOMAIN-SUFFIX,measuremap.com
   - DOMAIN-SUFFIX,meatydime.com
   - DOMAIN-SUFFIX,media-adrunner.mycomputer.com
@@ -4852,6 +4845,7 @@ payload:
   - DOMAIN-SUFFIX,newnet.qsrch.com
   - DOMAIN-SUFFIX,newnudecash.com
   - DOMAIN-SUFFIX,news-app-events.apple.com
+  - DOMAIN-SUFFIX,news-bobeho.com
   - DOMAIN-SUFFIX,news-cdn.site
   - DOMAIN-SUFFIX,news-events.apple.com
   - DOMAIN-SUFFIX,news-notification-events.apple.com
@@ -5035,7 +5029,6 @@ payload:
   - DOMAIN-SUFFIX,offerforge.com
   - DOMAIN-SUFFIX,offermatica.com
   - DOMAIN-SUFFIX,offers.gateway-lts450.com
-  - DOMAIN-SUFFIX,offers.ltsc-has.com
   - DOMAIN-SUFFIX,office-events-data.trafficmanager.net
   - DOMAIN-SUFFIX,offshoregeology.com
   - DOMAIN-SUFFIX,ogads-pa.googleapis.com
@@ -5892,6 +5885,7 @@ payload:
   - DOMAIN-SUFFIX,s.appreports.net
   - DOMAIN-SUFFIX,s.click.aliexpress.com
   - DOMAIN-SUFFIX,s.dmmew.com
+  - DOMAIN-SUFFIX,s.ocado.com
   - DOMAIN-SUFFIX,s.onlinharshmadia.com
   - DOMAIN-SUFFIX,s.uuidksinc.net
   - DOMAIN-SUFFIX,s20dh7e9dh.com
@@ -6079,7 +6073,6 @@ payload:
   - DOMAIN-SUFFIX,selectivesummer.com
   - DOMAIN-SUFFIX,self-events-data.trafficmanager.net
   - DOMAIN-SUFFIX,semasio.net
-  - DOMAIN-SUFFIX,sendmepixel.com
   - DOMAIN-SUFFIX,sentry.pay.xiaomi.com
   - DOMAIN-SUFFIX,sentry.pt.xiaomi.com
   - DOMAIN-SUFFIX,seraphichorizon.com
@@ -6236,7 +6229,6 @@ payload:
   - DOMAIN-SUFFIX,sombersea.com
   - DOMAIN-SUFFIX,sombersquirrel.com
   - DOMAIN-SUFFIX,sombersurprise.com
-  - DOMAIN-SUFFIX,somniture.stuff.co.nz
   - DOMAIN-SUFFIX,somoaudience.com
   - DOMAIN-SUFFIX,sonar.prime-video.amazon.dev
   - DOMAIN-SUFFIX,sonobi.com
@@ -6460,7 +6452,6 @@ payload:
   - DOMAIN-SUFFIX,systemssummit.com
   - DOMAIN-SUFFIX,sz-ad-lgsmartad-com.aws-prd.net
   - DOMAIN-SUFFIX,sz-info-lgsmartad-com.aws-prd.net
-  - DOMAIN-SUFFIX,t-ring-fallback-s2.msedge.net
   - DOMAIN-SUFFIX,t-ring-fallback.msedge.net
   - DOMAIN-SUFFIX,t-ring-fallbacks1.msedge.net
   - DOMAIN-SUFFIX,t-ring-s2.msedge.net
@@ -6774,6 +6765,7 @@ payload:
   - DOMAIN-SUFFIX,tracker.ai.xiaomi.com
   - DOMAIN-SUFFIX,tracker.bannerflow.com
   - DOMAIN-SUFFIX,tracker.cdnbye.com
+  - DOMAIN-SUFFIX,tracker.clawodoo.com
   - DOMAIN-SUFFIX,tracker.colatv88xb.cc
   - DOMAIN-SUFFIX,tracker.flightview.com.trafficmanager.net
   - DOMAIN-SUFFIX,tracker.icerocket.com

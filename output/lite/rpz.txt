@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-18 03:23:25
-# Total Domains: 7,399
+# Last Updated: 2026-12-19 03:17:39
+# Total Domains: 7,391
 # ==========================================
 0001-metrics1-data-hicloud-com.geac.dbankedge.cn CNAME .
 0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn CNAME .
@@ -38,7 +38,6 @@
 51.la CNAME .
 518ad.com CNAME .
 6sc.co CNAME .
-75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net CNAME .
 777partner.com CNAME .
 77tracking.com CNAME .
 7bpeople.com CNAME .
@@ -1182,7 +1181,6 @@ am-rdx2-lgtvsdp-com.aws-prd.net CNAME .
 amazingcounters.com CNAME .
 amazon-adsystem.com CNAME .
 americash.com CNAME .
-ampscamp.net CNAME .
 amung.us CNAME .
 analytics-api.samsunghealthcn.com CNAME .
 analytics-attribution-va.tiktok.com CNAME .
@@ -1293,7 +1291,6 @@ analytics16-normal-useastred.tiktokw.eu CNAME .
 analytics16-normal-useastred.tiktokw.eu.edgesuite.net CNAME .
 analytics16-normal.tiktok.com CNAME .
 analytics16-normal.tiktok.com.edgesuite.net CNAME .
-analyticsapi.happypancake.net CNAME .
 analyticsehnwe.servicebus.windows.net CNAME .
 analyticspixel.microsoft.com CNAME .
 ancientact.com CNAME .
@@ -1621,8 +1618,6 @@ bbn.img.com.ua CNAME .
 bd-ad-lgsmartad-com.aws-prd.net CNAME .
 bd-info-lgsmartad-com.aws-prd.net CNAME .
 bd-rdx2-lgtvsdp-com.aws-prd.net CNAME .
-bdapi-ads-in.heytapmobile.com CNAME .
-bdapi-ads-sg.heytapmobile.com CNAME .
 bds.snssdk.com CNAME .
 bdv.bidvertiser.com CNAME .
 be-ad-lgsmartad-com.aws-prd.net CNAME .
@@ -2294,6 +2289,7 @@ communications.melitaltd.com CNAME .
 compactbanner.com CNAME .
 comparereaction.com CNAME .
 compilework.com CNAME .
+comprabanner.it CNAME .
 conditionchange.com CNAME .
 conductrics.com CNAME .
 conf-in-dc.heytapdl.com CNAME .
@@ -2362,7 +2358,6 @@ counter.snackly.co CNAME .
 counter.yadro.ru CNAME .
 counting.kmindex.ru CNAME .
 coupling-media.de CNAME .
-cowbelltime.com CNAME .
 coxmt.com CNAME .
 cozyhillside.com CNAME .
 cpalead.com CNAME .
@@ -2573,7 +2568,6 @@ dockdigestion.com CNAME .
 dogcollarfavourbluff.com CNAME .
 domaining.in CNAME .
 domdex.com CNAME .
-doqpm.click CNAME .
 dotmetrics.net CNAME .
 dotomi.com CNAME .
 doubleclick.com CNAME .
@@ -3390,7 +3384,6 @@ iadmoo.apple.com CNAME .
 iadnet.com CNAME .
 iadsdk.apple.com CNAME .
 iadsdk.apple.com.akadns.net CNAME .
-iadsdk.apple.com.edgekey.net CNAME .
 iadworkbench.apple.com CNAME .
 ibillboard.com CNAME .
 icosa-service-eu.allawnos.com CNAME .
@@ -3410,7 +3403,6 @@ icota-eu.coloros.com CNAME .
 icota-service-eu.allawnos.com CNAME .
 icota-service-in.allawnos.com CNAME .
 icptrack.com CNAME .
-icywinter.com CNAME .
 id-ad-lgsmartad-com.aws-prd.net CNAME .
 id-analyzer-appstore.vivoglobal.com CNAME .
 id-info-lgsmartad-com.aws-prd.net CNAME .
@@ -3477,7 +3469,6 @@ images.ssbusiness.samsung.com CNAME .
 imdb.amazon-adsystem.com CNAME .
 img.prohardver.hu CNAME .
 imgpromo.easyrencontre.com CNAME .
-immensehoney.com CNAME .
 imonomy.com CNAME .
 imp.i312864.net CNAME .
 impchkdsp.com CNAME .
@@ -3662,6 +3653,7 @@ js-tags.otherlevels.com CNAME .
 js.cdn.applicationinsights.io CNAME .
 js.iterable.com CNAME .
 js.monitor.azure.com CNAME .
+js.monitor.azure.com.homeonair.net CNAME .
 js.users.51.la CNAME .
 js0.cdn.applicationinsights.io CNAME .
 js0.tst.applicationinsights.io CNAME .
@@ -3920,7 +3912,6 @@ ln-ring.msedge.net CNAME .
 lnks.gd CNAME .
 loading321.com CNAME .
 loadsurprise.com CNAME .
-location-i18n.tiktok.com CNAME .
 location-i18n.tiktokv.com CNAME .
 location-ie.tiktokv.eu CNAME .
 location-microsoft-com.b-0005.b-msedge.net CNAME .
@@ -4384,10 +4375,12 @@ measlymiddle.com CNAME .
 measure.microsoft.com CNAME .
 measure.office.com CNAME .
 measure.office.com.akamaized.net CNAME .
+measure.office.com.homeonair.net CNAME .
 measure.office.net CNAME .
 measure.office.net.edgesuite.net CNAME .
 measure.office.net.homeonair.net CNAME .
 measure.office.net.intern.schreinereistumpf.de CNAME .
+measure.office.net.wifi.microdoc.com CNAME .
 measuremap.com CNAME .
 meatydime.com CNAME .
 media-adrunner.mycomputer.com CNAME .
@@ -4851,6 +4844,7 @@ newads.bangbros.com CNAME .
 newnet.qsrch.com CNAME .
 newnudecash.com CNAME .
 news-app-events.apple.com CNAME .
+news-bobeho.com CNAME .
 news-cdn.site CNAME .
 news-events.apple.com CNAME .
 news-notification-events.apple.com CNAME .
@@ -5034,7 +5028,6 @@ offer.sponsorpay.com CNAME .
 offerforge.com CNAME .
 offermatica.com CNAME .
 offers.gateway-lts450.com CNAME .
-offers.ltsc-has.com CNAME .
 office-events-data.trafficmanager.net CNAME .
 offshoregeology.com CNAME .
 ogads-pa.googleapis.com CNAME .
@@ -5891,6 +5884,7 @@ s.amazon-adsystem.com CNAME .
 s.appreports.net CNAME .
 s.click.aliexpress.com CNAME .
 s.dmmew.com CNAME .
+s.ocado.com CNAME .
 s.onlinharshmadia.com CNAME .
 s.uuidksinc.net CNAME .
 s20dh7e9dh.com CNAME .
@@ -6078,7 +6072,6 @@ segment-cdn.producthunt.com CNAME .
 selectivesummer.com CNAME .
 self-events-data.trafficmanager.net CNAME .
 semasio.net CNAME .
-sendmepixel.com CNAME .
 sentry.pay.xiaomi.com CNAME .
 sentry.pt.xiaomi.com CNAME .
 seraphichorizon.com CNAME .
@@ -6235,7 +6228,6 @@ soicos.com CNAME .
 sombersea.com CNAME .
 sombersquirrel.com CNAME .
 sombersurprise.com CNAME .
-somniture.stuff.co.nz CNAME .
 somoaudience.com CNAME .
 sonar.prime-video.amazon.dev CNAME .
 sonobi.com CNAME .
@@ -6459,7 +6451,6 @@ sys.tv.india.xiaomi.com CNAME .
 systemssummit.com CNAME .
 sz-ad-lgsmartad-com.aws-prd.net CNAME .
 sz-info-lgsmartad-com.aws-prd.net CNAME .
-t-ring-fallback-s2.msedge.net CNAME .
 t-ring-fallback.msedge.net CNAME .
 t-ring-fallbacks1.msedge.net CNAME .
 t-ring-s2.msedge.net CNAME .
@@ -6773,6 +6764,7 @@ tracker-preview.ai.xiaomi.com CNAME .
 tracker.ai.xiaomi.com CNAME .
 tracker.bannerflow.com CNAME .
 tracker.cdnbye.com CNAME .
+tracker.clawodoo.com CNAME .
 tracker.colatv88xb.cc CNAME .
 tracker.flightview.com.trafficmanager.net CNAME .
 tracker.icerocket.com CNAME .
