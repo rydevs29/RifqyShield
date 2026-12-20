@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-19 03:17:39
-# Total Domains: 7,391
+# Last Updated: 2026-12-20 02:59:00
+# Total Domains: 7,392
 # ==========================================
 0001-metrics1-data-hicloud-com.geac.dbankedge.cn CNAME .
 0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn CNAME .
@@ -4889,6 +4889,7 @@ nowaymail.com CNAME .
 np-rdx2-lgtvsdp-com.aws-prd.net CNAME .
 npttech.com CNAME .
 nr-data.net CNAME .
+nr.mi.com CNAME .
 nr.mmcdn.com CNAME .
 nr.static.mmcdn.com CNAME .
 ns1p.net CNAME .

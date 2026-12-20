@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-19 03:17:39
-# Total Domains: 7,391
+# Last Updated: 2026-12-20 02:59:00
+# Total Domains: 7,392
 # ==========================================
 127.0.0.1 localhost
 ::1 localhost
@@ -4891,6 +4891,7 @@
 0.0.0.0 np-rdx2-lgtvsdp-com.aws-prd.net
 0.0.0.0 npttech.com
 0.0.0.0 nr-data.net
+0.0.0.0 nr.mi.com
 0.0.0.0 nr.mmcdn.com
 0.0.0.0 nr.static.mmcdn.com
 0.0.0.0 ns1p.net

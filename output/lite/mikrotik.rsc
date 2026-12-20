@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-19 03:17:39
-# Total Domains: 7,391
+# Last Updated: 2026-12-20 02:59:00
+# Total Domains: 7,392
 # ==========================================
 /ip dns static
 add name="0001-metrics1-data-hicloud-com.geac.dbankedge.cn" address=0.0.0.0
@@ -4890,6 +4890,7 @@ add name="nowaymail.com" address=0.0.0.0
 add name="np-rdx2-lgtvsdp-com.aws-prd.net" address=0.0.0.0
 add name="npttech.com" address=0.0.0.0
 add name="nr-data.net" address=0.0.0.0
+add name="nr.mi.com" address=0.0.0.0
 add name="nr.mmcdn.com" address=0.0.0.0
 add name="nr.static.mmcdn.com" address=0.0.0.0
 add name="ns1p.net" address=0.0.0.0

@@ -1,5 +1,5 @@
 # Title: RifqyShield Mobile-id
-# Last Updated: 2026-12-19 03:17:51
+# Last Updated: 2026-12-20 02:59:09
 # Total Domains: 1,231
 # ==========================================
 18.afs.googleadservices.com CNAME .
