@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-20 02:59:00
-# Total Domains: 7,392
+# Last Updated: 2026-12-21 03:20:03
+# Total Domains: 7,348
 # ==========================================
 /ip dns static
 add name="0001-metrics1-data-hicloud-com.geac.dbankedge.cn" address=0.0.0.0
@@ -4979,50 +4979,6 @@ add name="oca.microsoft.com" address=0.0.0.0
 add name="oceancloudhosts.com" address=0.0.0.0
 add name="odbierz-bony.ovp.pl" address=0.0.0.0
 add name="odin-signals.apple.com" address=0.0.0.0
-add name="oec15-normal-alisg.tiktokv.com" address=0.0.0.0
-add name="oec15-normal-useast2a.tiktokv.com" address=0.0.0.0
-add name="oec15-normal.tiktokv.com" address=0.0.0.0
-add name="oec16-normal-alisg.tiktokv.com" address=0.0.0.0
-add name="oec16-normal-alisg.tiktokv.com.edgesuite.net" address=0.0.0.0
-add name="oec16-normal-gquic-alisg.tiktokv.com" address=0.0.0.0
-add name="oec16-normal-gquic-useast1a.tiktokv.com" address=0.0.0.0
-add name="oec16-normal-gquic-useast2a.tiktokv.com" address=0.0.0.0
-add name="oec16-normal-gquic.tiktokv.com" address=0.0.0.0
-add name="oec16-normal-ie.tiktokv.eu" address=0.0.0.0
-add name="oec16-normal-no1a.tiktokv.eu" address=0.0.0.0
-add name="oec16-normal-no1a.tiktokv.eu.edgesuite.net" address=0.0.0.0
-add name="oec16-normal-useast1a.tiktokv.com" address=0.0.0.0
-add name="oec16-normal-useast2a.tiktokv.com" address=0.0.0.0
-add name="oec16-normal-useast5.tiktokv.us" address=0.0.0.0
-add name="oec16-normal-useast5.tiktokv.us.edgesuite.net" address=0.0.0.0
-add name="oec16-normal-useast8.tiktokv.us" address=0.0.0.0
-add name="oec16-normal-useast8.tiktokv.us.edgesuite.net" address=0.0.0.0
-add name="oec16-normal-useastred.tiktokv.eu" address=0.0.0.0
-add name="oec16-normal-useastred.tiktokv.eu.edgesuite.net" address=0.0.0.0
-add name="oec16-normal-ycru.tiktokv.com" address=0.0.0.0
-add name="oec16-normal-ycru.tiktokv.com.edgesuite.net" address=0.0.0.0
-add name="oec16-normal.tiktokv.com" address=0.0.0.0
-add name="oec19-normal-alisg.tiktokv.com" address=0.0.0.0
-add name="oec19-normal-no1a.tiktokv.eu" address=0.0.0.0
-add name="oec19-normal-useast1a.tiktokv.com" address=0.0.0.0
-add name="oec19-normal-useast2a.tiktokv.com" address=0.0.0.0
-add name="oec19-normal-useast5.tiktokv.com" address=0.0.0.0
-add name="oec19-normal-useast5.tiktokv.us" address=0.0.0.0
-add name="oec19-normal-useast8.tiktokv.com" address=0.0.0.0
-add name="oec19-normal-useast8.tiktokv.us" address=0.0.0.0
-add name="oec19-normal.tiktokv.com" address=0.0.0.0
-add name="oec22-normal-alisg.tiktokv.com" address=0.0.0.0
-add name="oec22-normal-useast1a.tiktokv.com" address=0.0.0.0
-add name="oec22-normal-useast2a.tiktokv.com" address=0.0.0.0
-add name="oec22-normal.tiktokv.com" address=0.0.0.0
-add name="oec31-normal-alisg.tiktokv.com" address=0.0.0.0
-add name="oec31-normal-no1a.tiktokv.eu" address=0.0.0.0
-add name="oec31-normal-useastred.tiktokv.eu" address=0.0.0.0
-add name="oec31-normal.tiktokv.com" address=0.0.0.0
-add name="oec32-normal-ie.tiktokv.eu" address=0.0.0.0
-add name="oec32-normal-no1a.tiktokv.eu" address=0.0.0.0
-add name="oec32-normal-useastred.tiktokv.eu" address=0.0.0.0
-add name="oec32-normal.tiktokv.com" address=0.0.0.0
 add name="oewa.at" address=0.0.0.0
 add name="offaces-butional.com" address=0.0.0.0
 add name="offer.fyber.com" address=0.0.0.0
