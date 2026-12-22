@@ -1,5 +1,5 @@
 ! Title: RifqyShield Mobile-id
-! Last Updated: 2026-12-21 03:20:17
+! Last Updated: 2026-12-22 04:58:48
 ! Total Domains: 1,231
 ! ==========================================
 ||18.afs.googleadservices.com^
