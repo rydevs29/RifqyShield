@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-28 04:01:03
-# Total Domains: 7,334
+# Last Updated: 2026-12-29 05:24:53
+# Total Domains: 7,343
 # ==========================================
 HOST-SUFFIX,0001-metrics1-data-hicloud-com.geac.dbankedge.cn,reject
 HOST-SUFFIX,0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn,reject
@@ -1177,6 +1177,7 @@ HOST-SUFFIX,am-rdx2-lgtvsdp-com.aws-prd.net,reject
 HOST-SUFFIX,amazingcounters.com,reject
 HOST-SUFFIX,amazon-adsystem.com,reject
 HOST-SUFFIX,americash.com,reject
+HOST-SUFFIX,ams-howl.api.intl.miui.com,reject
 HOST-SUFFIX,amung.us,reject
 HOST-SUFFIX,analytics-api.samsunghealthcn.com,reject
 HOST-SUFFIX,analytics-attribution-va.tiktok.com,reject
@@ -1310,6 +1311,7 @@ HOST-SUFFIX,api-id.game.heytapmobile.com,reject
 HOST-SUFFIX,api-id.play.heytapmobile.com,reject
 HOST-SUFFIX,api-id.theme.heytapmobi.com,reject
 HOST-SUFFIX,api-id.theme.heytapmobile.com,reject
+HOST-SUFFIX,api-partners.kindred.co,reject
 HOST-SUFFIX,api-rec.stellar.intl.miui.com,reject
 HOST-SUFFIX,api.accelerator.intl.miui.com,reject
 HOST-SUFFIX,api.ads.xiaomi.com,reject
@@ -1344,6 +1346,7 @@ HOST-SUFFIX,api.micloud.xiaomi.net,reject
 HOST-SUFFIX,api.mintbrs.intl.miui.com,reject
 HOST-SUFFIX,api.miui.security.xiaomi.com,reject
 HOST-SUFFIX,api.muc.intl.miui.com,reject
+HOST-SUFFIX,api.newsfeed.intl.miui.com,reject
 HOST-SUFFIX,api.rudderlabs.com,reject
 HOST-SUFFIX,api.runestone.samsung.com,reject
 HOST-SUFFIX,api.sec.miui.com,reject
@@ -2772,6 +2775,7 @@ HOST-SUFFIX,events.data.msn.com,reject
 HOST-SUFFIX,events.data.trafficmanager.net,reject
 HOST-SUFFIX,events.hotjar.io,reject
 HOST-SUFFIX,events.miui.com,reject
+HOST-SUFFIX,events.viuing.io,reject
 HOST-SUFFIX,eventservice.trafficmanager.net,reject
 HOST-SUFFIX,everestads.net,reject
 HOST-SUFFIX,everesttech.net,reject
@@ -3522,6 +3526,7 @@ HOST-SUFFIX,inclk.com,reject
 HOST-SUFFIX,incognitosearches.com,reject
 HOST-SUFFIX,incoming-telemetry.thunderbird.net,reject
 HOST-SUFFIX,incoming.telemetry.mozilla.org,reject
+HOST-SUFFIX,ind-howl.api.intl.miui.com,reject
 HOST-SUFFIX,indexexchange.com,reject
 HOST-SUFFIX,indexstats.com,reject
 HOST-SUFFIX,indexww.com,reject
@@ -3673,6 +3678,8 @@ HOST-SUFFIX,justwowjars.com,reject
 HOST-SUFFIX,k-ring-fallback.msedge.net,reject
 HOST-SUFFIX,k-ring.msedge.net,reject
 HOST-SUFFIX,k.iinfo.cz,reject
+HOST-SUFFIX,kaikai-now.eu.cosmose.co,reject
+HOST-SUFFIX,kaikai-now.sg.cosmose.co,reject
 HOST-SUFFIX,kameleoon.eu,reject
 HOST-SUFFIX,kanoodle.com,reject
 HOST-SUFFIX,kargo.com,reject
@@ -3991,6 +3998,7 @@ HOST-SUFFIX,log.btopenworld.com,reject
 HOST-SUFFIX,log.byteoversea.com,reject
 HOST-SUFFIX,log.capcutapi.us,reject
 HOST-SUFFIX,log.logrocket.io,reject
+HOST-SUFFIX,log.lscreenc.com,reject
 HOST-SUFFIX,log.pinterest.com,reject
 HOST-SUFFIX,log.snssdk.com,reject
 HOST-SUFFIX,log.tiktokv.com,reject
@@ -4487,8 +4495,6 @@ HOST-SUFFIX,mistat.xiaomi.com,reject
 HOST-SUFFIX,mistat.xiaomi.com.download.ks-cdn.com,reject
 HOST-SUFFIX,mistat.xiaomi.com.mgslb.com,reject
 HOST-SUFFIX,mittencattle.com,reject
-HOST-SUFFIX,miui-l7-data-other-c3.pt.miui.com,reject
-HOST-SUFFIX,miui-l7-data-other.pt.miui.com,reject
 HOST-SUFFIX,miui.net,reject
 HOST-SUFFIX,mix2ads.com,reject
 HOST-SUFFIX,mixpanel.com,reject
@@ -4642,6 +4648,7 @@ HOST-SUFFIX,mookie1.com,reject
 HOST-SUFFIX,moonwager.com,reject
 HOST-SUFFIX,mopub.com,reject
 HOST-SUFFIX,morefolks.com,reject
+HOST-SUFFIX,mos-howl.api.intl.miui.com,reject
 HOST-SUFFIX,motionlessmeeting.com,reject
 HOST-SUFFIX,motionspots.com,reject
 HOST-SUFFIX,mousestats.com,reject
@@ -6060,6 +6067,7 @@ HOST-SUFFIX,sgaws-mcs.byteoversea.com,reject
 HOST-SUFFIX,sgee-log.byteoversea.com,reject
 HOST-SUFFIX,sgee-mcs.byteoversea.com,reject
 HOST-SUFFIX,sgp-api.xmpush.global.xiaomi.com,reject
+HOST-SUFFIX,sgp-howl.api.intl.miui.com,reject
 HOST-SUFFIX,sgtus1-excel-telemetry-vip.officeapps.live.com,reject
 HOST-SUFFIX,sgtus1-powerpoint-telemetry-vip.officeapps.live.com,reject
 HOST-SUFFIX,sgtus1-word-telemetry-vip.officeapps.live.com,reject
@@ -6349,6 +6357,7 @@ HOST-SUFFIX,storetail.io,reject
 HOST-SUFFIX,storygize.net,reject
 HOST-SUFFIX,strack.pubmatic.com,reject
 HOST-SUFFIX,straightnest.com,reject
+HOST-SUFFIX,stream.feedcoopapi.com,reject
 HOST-SUFFIX,stream.snssdk.com,reject
 HOST-SUFFIX,stretchsquirrel.com,reject
 HOST-SUFFIX,stsdk.vivoglobal.com,reject

@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-28 04:01:03
-# Total Domains: 7,334
+# Last Updated: 2026-12-29 05:24:53
+# Total Domains: 7,343
 # ==========================================
 127.0.0.1 localhost
 ::1 localhost
@@ -1179,6 +1179,7 @@
 0.0.0.0 amazingcounters.com
 0.0.0.0 amazon-adsystem.com
 0.0.0.0 americash.com
+0.0.0.0 ams-howl.api.intl.miui.com
 0.0.0.0 amung.us
 0.0.0.0 analytics-api.samsunghealthcn.com
 0.0.0.0 analytics-attribution-va.tiktok.com
@@ -1312,6 +1313,7 @@
 0.0.0.0 api-id.play.heytapmobile.com
 0.0.0.0 api-id.theme.heytapmobi.com
 0.0.0.0 api-id.theme.heytapmobile.com
+0.0.0.0 api-partners.kindred.co
 0.0.0.0 api-rec.stellar.intl.miui.com
 0.0.0.0 api.accelerator.intl.miui.com
 0.0.0.0 api.ads.xiaomi.com
@@ -1346,6 +1348,7 @@
 0.0.0.0 api.mintbrs.intl.miui.com
 0.0.0.0 api.miui.security.xiaomi.com
 0.0.0.0 api.muc.intl.miui.com
+0.0.0.0 api.newsfeed.intl.miui.com
 0.0.0.0 api.rudderlabs.com
 0.0.0.0 api.runestone.samsung.com
 0.0.0.0 api.sec.miui.com
@@ -2774,6 +2777,7 @@
 0.0.0.0 events.data.trafficmanager.net
 0.0.0.0 events.hotjar.io
 0.0.0.0 events.miui.com
+0.0.0.0 events.viuing.io
 0.0.0.0 eventservice.trafficmanager.net
 0.0.0.0 everestads.net
 0.0.0.0 everesttech.net
@@ -3524,6 +3528,7 @@
 0.0.0.0 incognitosearches.com
 0.0.0.0 incoming-telemetry.thunderbird.net
 0.0.0.0 incoming.telemetry.mozilla.org
+0.0.0.0 ind-howl.api.intl.miui.com
 0.0.0.0 indexexchange.com
 0.0.0.0 indexstats.com
 0.0.0.0 indexww.com
@@ -3675,6 +3680,8 @@
 0.0.0.0 k-ring-fallback.msedge.net
 0.0.0.0 k-ring.msedge.net
 0.0.0.0 k.iinfo.cz
+0.0.0.0 kaikai-now.eu.cosmose.co
+0.0.0.0 kaikai-now.sg.cosmose.co
 0.0.0.0 kameleoon.eu
 0.0.0.0 kanoodle.com
 0.0.0.0 kargo.com
@@ -3993,6 +4000,7 @@
 0.0.0.0 log.byteoversea.com
 0.0.0.0 log.capcutapi.us
 0.0.0.0 log.logrocket.io
+0.0.0.0 log.lscreenc.com
 0.0.0.0 log.pinterest.com
 0.0.0.0 log.snssdk.com
 0.0.0.0 log.tiktokv.com
@@ -4489,8 +4497,6 @@
 0.0.0.0 mistat.xiaomi.com.download.ks-cdn.com
 0.0.0.0 mistat.xiaomi.com.mgslb.com
 0.0.0.0 mittencattle.com
-0.0.0.0 miui-l7-data-other-c3.pt.miui.com
-0.0.0.0 miui-l7-data-other.pt.miui.com
 0.0.0.0 miui.net
 0.0.0.0 mix2ads.com
 0.0.0.0 mixpanel.com
@@ -4644,6 +4650,7 @@
 0.0.0.0 moonwager.com
 0.0.0.0 mopub.com
 0.0.0.0 morefolks.com
+0.0.0.0 mos-howl.api.intl.miui.com
 0.0.0.0 motionlessmeeting.com
 0.0.0.0 motionspots.com
 0.0.0.0 mousestats.com
@@ -6062,6 +6069,7 @@
 0.0.0.0 sgee-log.byteoversea.com
 0.0.0.0 sgee-mcs.byteoversea.com
 0.0.0.0 sgp-api.xmpush.global.xiaomi.com
+0.0.0.0 sgp-howl.api.intl.miui.com
 0.0.0.0 sgtus1-excel-telemetry-vip.officeapps.live.com
 0.0.0.0 sgtus1-powerpoint-telemetry-vip.officeapps.live.com
 0.0.0.0 sgtus1-word-telemetry-vip.officeapps.live.com
@@ -6351,6 +6359,7 @@
 0.0.0.0 storygize.net
 0.0.0.0 strack.pubmatic.com
 0.0.0.0 straightnest.com
+0.0.0.0 stream.feedcoopapi.com
 0.0.0.0 stream.snssdk.com
 0.0.0.0 stretchsquirrel.com
 0.0.0.0 stsdk.vivoglobal.com

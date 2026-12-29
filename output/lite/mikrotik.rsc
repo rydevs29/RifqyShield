@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-28 04:01:03
-# Total Domains: 7,334
+# Last Updated: 2026-12-29 05:24:53
+# Total Domains: 7,343
 # ==========================================
 /ip dns static
 add name="0001-metrics1-data-hicloud-com.geac.dbankedge.cn" address=0.0.0.0
@@ -1178,6 +1178,7 @@ add name="am-rdx2-lgtvsdp-com.aws-prd.net" address=0.0.0.0
 add name="amazingcounters.com" address=0.0.0.0
 add name="amazon-adsystem.com" address=0.0.0.0
 add name="americash.com" address=0.0.0.0
+add name="ams-howl.api.intl.miui.com" address=0.0.0.0
 add name="amung.us" address=0.0.0.0
 add name="analytics-api.samsunghealthcn.com" address=0.0.0.0
 add name="analytics-attribution-va.tiktok.com" address=0.0.0.0
@@ -1311,6 +1312,7 @@ add name="api-id.game.heytapmobile.com" address=0.0.0.0
 add name="api-id.play.heytapmobile.com" address=0.0.0.0
 add name="api-id.theme.heytapmobi.com" address=0.0.0.0
 add name="api-id.theme.heytapmobile.com" address=0.0.0.0
+add name="api-partners.kindred.co" address=0.0.0.0
 add name="api-rec.stellar.intl.miui.com" address=0.0.0.0
 add name="api.accelerator.intl.miui.com" address=0.0.0.0
 add name="api.ads.xiaomi.com" address=0.0.0.0
@@ -1345,6 +1347,7 @@ add name="api.micloud.xiaomi.net" address=0.0.0.0
 add name="api.mintbrs.intl.miui.com" address=0.0.0.0
 add name="api.miui.security.xiaomi.com" address=0.0.0.0
 add name="api.muc.intl.miui.com" address=0.0.0.0
+add name="api.newsfeed.intl.miui.com" address=0.0.0.0
 add name="api.rudderlabs.com" address=0.0.0.0
 add name="api.runestone.samsung.com" address=0.0.0.0
 add name="api.sec.miui.com" address=0.0.0.0
@@ -2773,6 +2776,7 @@ add name="events.data.msn.com" address=0.0.0.0
 add name="events.data.trafficmanager.net" address=0.0.0.0
 add name="events.hotjar.io" address=0.0.0.0
 add name="events.miui.com" address=0.0.0.0
+add name="events.viuing.io" address=0.0.0.0
 add name="eventservice.trafficmanager.net" address=0.0.0.0
 add name="everestads.net" address=0.0.0.0
 add name="everesttech.net" address=0.0.0.0
@@ -3523,6 +3527,7 @@ add name="inclk.com" address=0.0.0.0
 add name="incognitosearches.com" address=0.0.0.0
 add name="incoming-telemetry.thunderbird.net" address=0.0.0.0
 add name="incoming.telemetry.mozilla.org" address=0.0.0.0
+add name="ind-howl.api.intl.miui.com" address=0.0.0.0
 add name="indexexchange.com" address=0.0.0.0
 add name="indexstats.com" address=0.0.0.0
 add name="indexww.com" address=0.0.0.0
@@ -3674,6 +3679,8 @@ add name="justwowjars.com" address=0.0.0.0
 add name="k-ring-fallback.msedge.net" address=0.0.0.0
 add name="k-ring.msedge.net" address=0.0.0.0
 add name="k.iinfo.cz" address=0.0.0.0
+add name="kaikai-now.eu.cosmose.co" address=0.0.0.0
+add name="kaikai-now.sg.cosmose.co" address=0.0.0.0
 add name="kameleoon.eu" address=0.0.0.0
 add name="kanoodle.com" address=0.0.0.0
 add name="kargo.com" address=0.0.0.0
@@ -3992,6 +3999,7 @@ add name="log.btopenworld.com" address=0.0.0.0
 add name="log.byteoversea.com" address=0.0.0.0
 add name="log.capcutapi.us" address=0.0.0.0
 add name="log.logrocket.io" address=0.0.0.0
+add name="log.lscreenc.com" address=0.0.0.0
 add name="log.pinterest.com" address=0.0.0.0
 add name="log.snssdk.com" address=0.0.0.0
 add name="log.tiktokv.com" address=0.0.0.0
@@ -4488,8 +4496,6 @@ add name="mistat.xiaomi.com" address=0.0.0.0
 add name="mistat.xiaomi.com.download.ks-cdn.com" address=0.0.0.0
 add name="mistat.xiaomi.com.mgslb.com" address=0.0.0.0
 add name="mittencattle.com" address=0.0.0.0
-add name="miui-l7-data-other-c3.pt.miui.com" address=0.0.0.0
-add name="miui-l7-data-other.pt.miui.com" address=0.0.0.0
 add name="miui.net" address=0.0.0.0
 add name="mix2ads.com" address=0.0.0.0
 add name="mixpanel.com" address=0.0.0.0
@@ -4643,6 +4649,7 @@ add name="mookie1.com" address=0.0.0.0
 add name="moonwager.com" address=0.0.0.0
 add name="mopub.com" address=0.0.0.0
 add name="morefolks.com" address=0.0.0.0
+add name="mos-howl.api.intl.miui.com" address=0.0.0.0
 add name="motionlessmeeting.com" address=0.0.0.0
 add name="motionspots.com" address=0.0.0.0
 add name="mousestats.com" address=0.0.0.0
@@ -6061,6 +6068,7 @@ add name="sgaws-mcs.byteoversea.com" address=0.0.0.0
 add name="sgee-log.byteoversea.com" address=0.0.0.0
 add name="sgee-mcs.byteoversea.com" address=0.0.0.0
 add name="sgp-api.xmpush.global.xiaomi.com" address=0.0.0.0
+add name="sgp-howl.api.intl.miui.com" address=0.0.0.0
 add name="sgtus1-excel-telemetry-vip.officeapps.live.com" address=0.0.0.0
 add name="sgtus1-powerpoint-telemetry-vip.officeapps.live.com" address=0.0.0.0
 add name="sgtus1-word-telemetry-vip.officeapps.live.com" address=0.0.0.0
@@ -6350,6 +6358,7 @@ add name="storetail.io" address=0.0.0.0
 add name="storygize.net" address=0.0.0.0
 add name="strack.pubmatic.com" address=0.0.0.0
 add name="straightnest.com" address=0.0.0.0
+add name="stream.feedcoopapi.com" address=0.0.0.0
 add name="stream.snssdk.com" address=0.0.0.0
 add name="stretchsquirrel.com" address=0.0.0.0
 add name="stsdk.vivoglobal.com" address=0.0.0.0

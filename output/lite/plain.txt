@@ -1173,6 +1173,7 @@ am-rdx2-lgtvsdp-com.aws-prd.net
 amazingcounters.com
 amazon-adsystem.com
 americash.com
+ams-howl.api.intl.miui.com
 amung.us
 analytics-api.samsunghealthcn.com
 analytics-attribution-va.tiktok.com
@@ -1306,6 +1307,7 @@ api-id.game.heytapmobile.com
 api-id.play.heytapmobile.com
 api-id.theme.heytapmobi.com
 api-id.theme.heytapmobile.com
+api-partners.kindred.co
 api-rec.stellar.intl.miui.com
 api.accelerator.intl.miui.com
 api.ads.xiaomi.com
@@ -1340,6 +1342,7 @@ api.micloud.xiaomi.net
 api.mintbrs.intl.miui.com
 api.miui.security.xiaomi.com
 api.muc.intl.miui.com
+api.newsfeed.intl.miui.com
 api.rudderlabs.com
 api.runestone.samsung.com
 api.sec.miui.com
@@ -2768,6 +2771,7 @@ events.data.msn.com
 events.data.trafficmanager.net
 events.hotjar.io
 events.miui.com
+events.viuing.io
 eventservice.trafficmanager.net
 everestads.net
 everesttech.net
@@ -3518,6 +3522,7 @@ inclk.com
 incognitosearches.com
 incoming-telemetry.thunderbird.net
 incoming.telemetry.mozilla.org
+ind-howl.api.intl.miui.com
 indexexchange.com
 indexstats.com
 indexww.com
@@ -3669,6 +3674,8 @@ justwowjars.com
 k-ring-fallback.msedge.net
 k-ring.msedge.net
 k.iinfo.cz
+kaikai-now.eu.cosmose.co
+kaikai-now.sg.cosmose.co
 kameleoon.eu
 kanoodle.com
 kargo.com
@@ -3987,6 +3994,7 @@ log.btopenworld.com
 log.byteoversea.com
 log.capcutapi.us
 log.logrocket.io
+log.lscreenc.com
 log.pinterest.com
 log.snssdk.com
 log.tiktokv.com
@@ -4483,8 +4491,6 @@ mistat.xiaomi.com
 mistat.xiaomi.com.download.ks-cdn.com
 mistat.xiaomi.com.mgslb.com
 mittencattle.com
-miui-l7-data-other-c3.pt.miui.com
-miui-l7-data-other.pt.miui.com
 miui.net
 mix2ads.com
 mixpanel.com
@@ -4638,6 +4644,7 @@ mookie1.com
 moonwager.com
 mopub.com
 morefolks.com
+mos-howl.api.intl.miui.com
 motionlessmeeting.com
 motionspots.com
 mousestats.com
@@ -6056,6 +6063,7 @@ sgaws-mcs.byteoversea.com
 sgee-log.byteoversea.com
 sgee-mcs.byteoversea.com
 sgp-api.xmpush.global.xiaomi.com
+sgp-howl.api.intl.miui.com
 sgtus1-excel-telemetry-vip.officeapps.live.com
 sgtus1-powerpoint-telemetry-vip.officeapps.live.com
 sgtus1-word-telemetry-vip.officeapps.live.com
@@ -6345,6 +6353,7 @@ storetail.io
 storygize.net
 strack.pubmatic.com
 straightnest.com
+stream.feedcoopapi.com
 stream.snssdk.com
 stretchsquirrel.com
 stsdk.vivoglobal.com
