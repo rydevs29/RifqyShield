@@ -1,6 +1,6 @@
 # Title: RifqyShield Lite
-# Last Updated: 2026-12-29 05:24:53
-# Total Domains: 7,343
+# Last Updated: 2026-12-30 04:20:26
+# Total Domains: 7,344
 # ==========================================
 /ip dns static
 add name="0001-metrics1-data-hicloud-com.geac.dbankedge.cn" address=0.0.0.0
@@ -6104,6 +6104,7 @@ add name="sidebar-apps-in.allawnos.com" address=0.0.0.0
 add name="sidebar-apps-sg.allawnos.com" address=0.0.0.0
 add name="signalayer.com" address=0.0.0.0
 add name="signalszone.com" address=0.0.0.0
+add name="sillyconfusion.com" address=0.0.0.0
 add name="sillyscrew.com" address=0.0.0.0
 add name="silvermob.com" address=0.0.0.0
 add name="simpleanalytics.io" address=0.0.0.0
