@@ -1,5 +1,5 @@
 ! Title: RifqyShield Lite
-! Last Updated: 2027-01-01 04:47:22
+! Last Updated: 2027-01-02 04:14:53
 ! Total Domains: 7,344
 ! ==========================================
 ||0001-metrics1-data-hicloud-com.geac.dbankedge.cn^
@@ -2527,6 +2527,7 @@
 ||directaclick.com^
 ||directorym.com^
 ||discountclick.com^
+||discover-tech.io^
 ||discreetfield.com^
 ||displayvertising.com^
 ||disqusads.com^
@@ -3880,7 +3881,6 @@
 ||linksoutside.com^
 ||linkstable.com^
 ||linkstorms.com^
-||linkswaper.com^
 ||linksynergy.com^
 ||linktarget.com^
 ||linkvertise.com^

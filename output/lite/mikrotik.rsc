@@ -1,5 +1,5 @@
 # Title: RifqyShield Lite
-# Last Updated: 2027-01-01 04:47:22
+# Last Updated: 2027-01-02 04:14:53
 # Total Domains: 7,344
 # ==========================================
 /ip dns static
@@ -2528,6 +2528,7 @@ add name="direct-promo.pro" address=0.0.0.0
 add name="directaclick.com" address=0.0.0.0
 add name="directorym.com" address=0.0.0.0
 add name="discountclick.com" address=0.0.0.0
+add name="discover-tech.io" address=0.0.0.0
 add name="discreetfield.com" address=0.0.0.0
 add name="displayvertising.com" address=0.0.0.0
 add name="disqusads.com" address=0.0.0.0
@@ -3881,7 +3882,6 @@ add name="links.zoopla.co.uk" address=0.0.0.0
 add name="linksoutside.com" address=0.0.0.0
 add name="linkstable.com" address=0.0.0.0
 add name="linkstorms.com" address=0.0.0.0
-add name="linkswaper.com" address=0.0.0.0
 add name="linksynergy.com" address=0.0.0.0
 add name="linktarget.com" address=0.0.0.0
 add name="linkvertise.com" address=0.0.0.0

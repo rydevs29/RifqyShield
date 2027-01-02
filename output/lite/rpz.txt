@@ -1,5 +1,5 @@
 # Title: RifqyShield Lite
-# Last Updated: 2027-01-01 04:47:22
+# Last Updated: 2027-01-02 04:14:53
 # Total Domains: 7,344
 # ==========================================
 0001-metrics1-data-hicloud-com.geac.dbankedge.cn CNAME .
@@ -2527,6 +2527,7 @@ direct-promo.pro CNAME .
 directaclick.com CNAME .
 directorym.com CNAME .
 discountclick.com CNAME .
+discover-tech.io CNAME .
 discreetfield.com CNAME .
 displayvertising.com CNAME .
 disqusads.com CNAME .
@@ -3880,7 +3881,6 @@ links.zoopla.co.uk CNAME .
 linksoutside.com CNAME .
 linkstable.com CNAME .
 linkstorms.com CNAME .
-linkswaper.com CNAME .
 linksynergy.com CNAME .
 linktarget.com CNAME .
 linkvertise.com CNAME .

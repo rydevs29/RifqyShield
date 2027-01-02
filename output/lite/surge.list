@@ -1,5 +1,5 @@
 # Title: RifqyShield Lite
-# Last Updated: 2027-01-01 04:47:22
+# Last Updated: 2027-01-02 04:14:53
 # Total Domains: 7,344
 # ==========================================
 DOMAIN-SUFFIX,0001-metrics1-data-hicloud-com.geac.dbankedge.cn,REJECT
@@ -2527,6 +2527,7 @@ DOMAIN-SUFFIX,direct-promo.pro,REJECT
 DOMAIN-SUFFIX,directaclick.com,REJECT
 DOMAIN-SUFFIX,directorym.com,REJECT
 DOMAIN-SUFFIX,discountclick.com,REJECT
+DOMAIN-SUFFIX,discover-tech.io,REJECT
 DOMAIN-SUFFIX,discreetfield.com,REJECT
 DOMAIN-SUFFIX,displayvertising.com,REJECT
 DOMAIN-SUFFIX,disqusads.com,REJECT
@@ -3880,7 +3881,6 @@ DOMAIN-SUFFIX,links.zoopla.co.uk,REJECT
 DOMAIN-SUFFIX,linksoutside.com,REJECT
 DOMAIN-SUFFIX,linkstable.com,REJECT
 DOMAIN-SUFFIX,linkstorms.com,REJECT
-DOMAIN-SUFFIX,linkswaper.com,REJECT
 DOMAIN-SUFFIX,linksynergy.com,REJECT
 DOMAIN-SUFFIX,linktarget.com,REJECT
 DOMAIN-SUFFIX,linkvertise.com,REJECT

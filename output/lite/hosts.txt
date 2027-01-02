@@ -1,5 +1,5 @@
 # Title: RifqyShield Lite
-# Last Updated: 2027-01-01 04:47:22
+# Last Updated: 2027-01-02 04:14:53
 # Total Domains: 7,344
 # ==========================================
 127.0.0.1 localhost
@@ -2529,6 +2529,7 @@
 0.0.0.0 directaclick.com
 0.0.0.0 directorym.com
 0.0.0.0 discountclick.com
+0.0.0.0 discover-tech.io
 0.0.0.0 discreetfield.com
 0.0.0.0 displayvertising.com
 0.0.0.0 disqusads.com
@@ -3882,7 +3883,6 @@
 0.0.0.0 linksoutside.com
 0.0.0.0 linkstable.com
 0.0.0.0 linkstorms.com
-0.0.0.0 linkswaper.com
 0.0.0.0 linksynergy.com
 0.0.0.0 linktarget.com
 0.0.0.0 linkvertise.com
